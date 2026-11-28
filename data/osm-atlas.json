@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 261,
-  "flags": 426,
+  "flags": 427,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -2138,7 +2138,7 @@
    "entry_price": "$362",
    "entry_price_terms": "Visitors Premium · per location per month, billed annually",
    "pricing_status": "public",
-   "price_note": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually. Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only. Emergency Notifications $2 per user per month. Reservations $5 per bookable resource per month. Screens $12 per device per month. Deliveries $250 per delivery location per month. All five amounts are unchanged since 1 August 2026, and the pricing page now publishes the Visitors Premium rate in JSON-LD with a billingDuration of one year. The line 'Price excludes platform fee' appears exactly four times, on Emergency Notifications, Reservations, Screens and Deliveries — not on the Visitors card. The platform page supplies the shape of that fee without its number: the platform is required to use Envoy products, it is 'priced as a flat annual fee', and it has its own Premium and Enterprise tiers that you choose before adding modules. That page also lists visitor management as one of the modules. Invoicing by ACH is offered only on Enterprise or with three or more Premium Yearly locations.",
+   "price_note": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually. Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only. Emergency Notifications $2 per user per month. Reservations $5 per bookable resource per month. Screens $12 per device per month. Deliveries $250 per delivery location per month. All five amounts are unchanged since 1 August 2026, and the pricing page now publishes the Visitors Premium rate in JSON-LD with a billingDuration of one year. The line 'Price excludes platform fee' appears exactly four times, on Emergency Notifications, Reservations, Screens and Deliveries — not on the Visitors card. The platform page supplies the shape of that fee without its number: the platform is required to use Envoy products, it is 'priced as a flat annual fee', and it has its own Premium and Enterprise tiers that you choose before adding modules. That page also lists visitor management as one of the modules. Invoicing by ACH is offered only on Enterprise or with three or more Premium Yearly locations. Re-read on 28 November 2026 (served HTML of envoy.com/pricing and envoy.com/llms.txt): every amount above is unchanged. Two things moved on the page. Emergency Notifications is now sold as Envoy Response, still $2 per user a month billed annually, and the Visitors ladder has a fourth tier, Critical, priced as custom above Enterprise, which adds approval workflows and denied-party screening. The Basic column of the comparison table also caps the employee directory at 50 people, next to the 100 entries a month. The page still prints no platform fee; envoy.com/llms.txt still gives Core Platform at $4,000 and Premium Platform at $8,000 a year.",
    "flags": [
     {
      "flag": "per_seat",
@@ -2146,7 +2146,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-04"
+     "verified_at": "2026-11-28"
     },
     {
      "flag": "usage_metered",
@@ -2154,11 +2154,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-04"
+     "verified_at": "2026-11-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-04",
+   "price_verified_at": "2026-11-28",
    "first_observed_at": "2026-08-29"
   },
   {
@@ -6903,7 +6903,7 @@
    "entry_price": "$399",
    "entry_price_terms": "Core · per month excluding tax, and it includes only 3 users and 100 sales…",
    "pricing_status": "public",
-   "price_note": "(prices read 2026-08-17 and re-read on 2026-10-04 on unleashedsoftware.com/pricing) Two bundles, in USD and excluding tax. Unleashed Core is $399 a month, or $4,389 a year which the page itself puts at $366 equivalent monthly. Unleashed Pro is $729 a month, or $8,019 a year at $668 equivalent monthly. The toggle promises “Save up to 10%”; the actual saving works out at 8.3% on Core and 8.4% on Pro. Both bundles come with a 14-day free trial with all features enabled and no credit card needed. What the headline covers is the part worth reading twice: Core includes 3 user licences, Pro 5, and both include just 100 sales orders a month and 250,000 or 500,000 API calls. Everything past that is priced separately. Extra users are $69 a month on Core and $89 on Pro. Sales-order upgrades run $70 (up to 500), $200 (up to 1,500), $320 (up to 3,000) or $490 (unlimited) a month. And support is a paid add-on at $99 a month for Standard or $239 for Premier. Onboarding is a one-off fee on top: $449 self-service, $799 standard, $5,549 full. Optional modules are priced on top: Advanced Inventory Manager $149 a month, Warehouse Management and Multi-Bin $149 plus $49 per warehouse device, B2B eCommerce from $129, Sales Growth from $119, Marketing Accelerator from $262 and CRM from $450.",
+   "price_note": "(prices read 2026-08-17 and re-read on 2026-10-04 on unleashedsoftware.com/pricing) Two bundles, in USD and excluding tax. Unleashed Core is $399 a month, or $4,389 a year which the page itself puts at $366 equivalent monthly. Unleashed Pro is $729 a month, or $8,019 a year at $668 equivalent monthly. The toggle promises “Save up to 10%”; the actual saving works out at 8.3% on Core and 8.4% on Pro. Both bundles come with a 14-day free trial with all features enabled and no credit card needed. What the headline covers is the part worth reading twice: Core includes 3 user licences, Pro 5, and both include just 100 sales orders a month and 250,000 or 500,000 API calls. Everything past that is priced separately. Extra users are $69 a month on Core and $89 on Pro. Sales-order upgrades run $70 (up to 500), $200 (up to 1,500), $320 (up to 3,000) or $490 (unlimited) a month. And support is a paid add-on at $99 a month for Standard or $239 for Premier. Onboarding is a one-off fee on top: $449 self-service, $799 standard, $5,549 full. Optional modules are priced on top: Advanced Inventory Manager $149 a month, Warehouse Management and Multi-Bin $149 plus $49 per warehouse device, B2B eCommerce from $129, Sales Growth from $119, Marketing Accelerator from $262 and CRM from $450. Re-read on 28 November 2026 (served HTML of unleashedsoftware.com/pricing): every list amount above is unchanged. The comparison table and module cards spell out what separates the bundles: Pro includes 5 basic integrations against 3 on Core (extra ones cost $39 a month each), and four modules that cost extra on Core are marked 'FREE on Unleashed Pro': Advanced Inventory Manager ($149 a month), Warehouse Management and Multi-Bin ($149), Access Analytics ($69) and Production & Manufacturing ($69). The FAQ lists two more charges: 10GB of extra file storage at $29 a month on top of the 10GB included, and extra API bundles at $159 (250k calls, Core) or $239 (500k, Pro). A monthly plan is cancelled with 30 days' notice in writing from the account owner; an annual plan only at the end of its 12-month term. Until 30 November 2026 the page runs a Black Friday offer for new customers: 90% off the first three months of Core or Pro (Core $40 instead of $399 a month, Pro $73 instead of $729) on an initial three-month contract that then rolls monthly, excluding optional modules and sales-order bundles. On annual billing it shows Core at $3,402 instead of $4,389 and Pro at $6,215 instead of $8,019.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -6911,11 +6911,19 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-04"
+     "verified_at": "2026-11-28"
+    },
+    {
+     "flag": "annual_lock",
+     "evidence": "On annual billing it shows Core at $3,402 instead of $4,389 and Pro at $6,215 instead of $8,019.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-04",
+   "price_verified_at": "2026-11-28",
    "first_observed_at": "2026-08-17"
   },
   {

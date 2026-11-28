@@ -116,8 +116,8 @@ Emergent,free_tier,"(re-verified 2026-10-17 on emergent.sh/pricing in the monthl
 Employment Hero,per_seat,"HR Essentials A$11 and HR Engage A$15 per employee per month, each A$1 more than on 6 October 2026 (A$10 and A$14); the cards print the bare amount with 'Conditions apply'.",2026-07,2026-11-20,
 Employment Hero,usage_metered,"Interview credits reset monthly, unused credits do not roll over, and overage is billed automatically with no hard cap.",2026-07,2026-11-20,
 Employment Hero,addons_extra,Managed Payroll is an add-on at A$21 per employee per month with a A$420 monthly minimum (A$20 and A$400 on 6 October).,2026-07,2026-11-20,
-Envoy,per_seat,Emergency Notifications $2 per user per month.,2026-07,2026-10-04,
-Envoy,usage_metered,"(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually.",2026-07,2026-10-04,
+Envoy,per_seat,Emergency Notifications $2 per user per month.,2026-07,2026-11-28,
+Envoy,usage_metered,"(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually.",2026-07,2026-11-28,
 Evolve,quote_only,"No public price list; the FAQ says pricing depends on the products you choose and the number of users, routed to a 'Book a demo' call (re-verified 23 Nov 2026)",2026-07,2026-11-23,
 ExpertEx,per_seat,"Lite is priced per seat with a minimum of 5 seats: $7 a seat a month for 1,000 credits per seat, $18 for 3,000 and $30 for 5,000.",2026-07,2026-11-25,
 ExpertEx,usage_metered,"On Monthly, Premium, Ultra and Professional each show a 3-Days Trial at $1 (1,000 credits), $2 (2,000) and $5 (5,000); Starter has no trial.",2026-07,2026-11-25,
@@ -392,7 +392,8 @@ Turbotic,per_seat,"The standalone Turbotic AI Assistant costs $25 per seat per m
 Turbotic,usage_metered,"The standalone Turbotic AI Assistant costs $25 per seat per month, with 1,500 credits per month and additional credits available.",2026-07,2026-11-21,https://turbotic.com/automation-ai
 Turbotic,free_tier,"(Read 21 November 2026 on Turbotic's product pages) Automation AI has a Free plan with up to 100 executions and up to 100 AI chats a month, and up to 3 automations.",2026-07,2026-11-21,https://turbotic.com/automation-ai
 UltaHost,renewal_jump,"The renewal rates have not moved since 1 October 2026: Starter $4.39, Basic $6.39, Business $12.29 and Pro $16.29 a month on monthly billing; on one year Starter $4.03, Business $12.08 and Pro $14.94; on two years $3.44, $5.18, $10.35 and $13.23; on three years $2.88, $4.37, $8.63 and $10.93.",2026-07,2026-11-28,https://ultahost.com/shared-hosting
-Unleashed Software,addons_extra,And support is a paid add-on at $99 a month for Standard or $239 for Premier.,2026-07,2026-10-04,
+Unleashed Software,addons_extra,And support is a paid add-on at $99 a month for Standard or $239 for Premier.,2026-07,2026-11-28,
+Unleashed Software,annual_lock,"On annual billing it shows Core at $3,402 instead of $4,389 and Pro at $6,215 instead of $8,019.",2026-07,2026-11-28,
 UPDF,usage_metered,"The AI Assistant is always a yearly subscription, also next to a lifetime licence, and it adds unlimited document AI (summarise, translate, chat with PDFs), 100 GB more cloud storage and 1,000 AI credits a month.",2026-07,2026-11-04,https://updf.com/pricing-individuals/
 UPDF,renewal_jump,"The most popular card bundles Pro with a 7-day trial of the AI Assistant: US$0 for the AI part today, then it renews at US$69 a year unless you cancel.",2026-07,2026-11-04,https://updf.com/pricing-individuals/
 UPDF,free_tier,"The free version lets you try everything, but edits, annotations and page changes get a trial watermark, conversion is limited to 2 files a day and OCR to 5 uses.",2026-07,2026-11-04,https://updf.com/pricing-individuals/
