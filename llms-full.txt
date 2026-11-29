@@ -489,8 +489,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## FreshBooks
 - Review: https://officesoftwaremarketplace.com/freshbooks-review.html
 - Hands-on: tested by us on 2026-09-07
-- Verdict: FreshBooks: The regular rates have not moved since 1 August 2026, Lite $23, Plus $43, Premium $70 a month. People cost extra on top at $11 each.
-- Price: (2026-10-07, read on their own pricing page) The regular rates have not moved since 1 August 2026 — Lite $23, Plus $43, Premium $70 a month — but the promotion in front of them changed. In August and September every tier showed 90% off for three months ($2.30, $4.30 and $7).
+- Verdict: FreshBooks, The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. People cost extra on top at $11 each.
+- Price: (read 29 November 2026 on freshbooks.com/pricing) The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. The promotion in front of them keeps changing.
 
 ## Freshservice
 - Review: https://officesoftwaremarketplace.com/freshservice-review.html
@@ -706,7 +706,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/melio-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Melio's Go plan is $0 with 5 free ACH payments a month, then $0.50 each. Core is $25/mo ($20 yearly) with 20 free ACH, and card payments cost 2.9%.
-- Price: (re-verified 2026-08-17 and 2026-10-07 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that. Core is $25/mo, or $20 billed annually, with 20 free ACH a month; Boost $55/mo, or $44 annually, with 50 free ACH; Unlimited $80/mo, or $64 annually, with unlimited users.
+- Price: (re-verified 2026-08-17, 2026-10-07 and 2026-11-29 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that. Core is $25/mo, or $20 billed annually, with 20 free ACH a month; Boost $55/mo, or $44 annually, with 50 free ACH; Unlimited $80/mo, or $64 annually, with unlimited users.
 
 ## Mera Work
 - Review: https://officesoftwaremarketplace.com/mera-work-review.html
@@ -784,7 +784,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/ngram-review.html
 - Hands-on: tested by us on 2026-09-30
 - Verdict: Ngram: Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off. Premium AI generation runs from 10 credits a second.
-- Price: (re-verified 2026-08-17 and 2026-10-07) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off. Free is a one-time 600-credit allocation capped at 60 seconds of premium AI generation and 720p exports.
+- Price: (read 29 November 2026 on ngram.com/pricing) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off. Free now comes with a monthly credit allowance instead of a one-time grant: the plan table and FAQ on the served page say 1,000 credits a month, while ngram's own llms-full.txt copy of the page says 600 a month, so the exact figure is not confirmed.
 
 ## Nifty
 - Review: https://officesoftwaremarketplace.com/nifty-review.html

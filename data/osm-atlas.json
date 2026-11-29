@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 262 Office, Finance and HR Tools, With Sources (data)",
+  "title": "Cost Traps in 263 Office, Finance and HR Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 262,
-  "flags": 430,
+  "tools": 263,
+  "flags": 432,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -134,6 +134,38 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-20",
    "first_observed_at": "2026-08-15"
+  },
+  {
+   "name": "AIIPWorld",
+   "category": "IT & Productivity",
+   "domain": "aiipworld.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/aiipworld-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "$19",
+   "entry_price_terms": "Starter · Starter $19 a month or $190 a year on aiipworld.com/pricing, read…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-11-29 on aiipworld.com/pricing, USD) Free: $0, 100 credits a month, 30 API requests per minute. Starter: $19 a month or $190 a year, 2,750 credits, 60 requests per minute. Pro: $59 a month or $590 a year, 10,000 credits, 180 requests per minute. Business: $149 a month or $1,490 a year, 30,000 credits, 600 requests per minute. Scale: $299 a month or $2,990 a year, 75,000 credits. Credit pack $10 for 1,400 credits that do not expire. A simple render costs 1 credit.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "(read 2026-11-29 on aiipworld.com/pricing, USD) Free: $0, 100 credits a month, 30 API requests per minute.",
+     "evidence_excerpt": null,
+     "source_url": "https://aiipworld.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-29"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-11-29 on aiipworld.com/pricing, USD) Free: $0, 100 credits a month, 30 API requests per minute.",
+     "evidence_excerpt": null,
+     "source_url": "https://aiipworld.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-29"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-11-29",
+   "first_observed_at": "2026-11-29"
   },
   {
    "name": "Airia",
@@ -2508,11 +2540,11 @@
    "category": "Financial Operations",
    "domain": "freshbooks.com",
    "review_url": "https://aibuildermarketplace.com/b2b/freshbooks-review/",
-   "from_price_usd_mo": null,
-   "entry_price": "$1",
-   "entry_price_terms": "per month for the first year on Lite, then $23/mo",
+   "from_price_usd_mo": 23.0,
+   "entry_price": "$23",
+   "entry_price_terms": "Lite · per month at the REGULAR rate",
    "pricing_status": "public",
-   "price_note": "(2026-10-07, read on their own pricing page) The regular rates have not moved since 1 August 2026 — Lite $23, Plus $43, Premium $70 a month — but the promotion in front of them changed. In August and September every tier showed 90% off for three months ($2.30, $4.30 and $7). On 7 October the page leads with 'The Solopreneur Offer: $1/month for your first year' on Lite ('Was $23.00 | Save $22.00'), while Plus is $8.60 and Premium $14.00 at 80% off for three months, with the page printing savings of $103.20 and $168.00. Lite allows 5 billable clients, Plus 50, Premium unlimited. Select is quote-only. Team members are $11 a month each on every tier, with 2 included on Select. Two add-ons sit in the fine print: Advanced Payments $20 a month (included on Select) and Payroll $40 a month plus $6 per user. A Yearly toggle marked 'Extra 10% Off' sits above the cards. Separately, there is a 30-day free trial, and FreshBooks promises a full refund if you contact them within 30 days of purchase.",
+   "price_note": "(read 29 November 2026 on freshbooks.com/pricing) The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. The promotion in front of them keeps changing. On 29 November the page leads with a 'Limited-time Black Friday deal': 90% off for four months on every tier, so Lite $2.30, Plus $4.30 and Premium $7.00 a month ('Was $23.00 | Save $82.80', 'Save $154.80' and 'Save $252.00', which is exactly four months of the difference), plus FreshBooks Payroll free for four months, 'a $160 savings value'. The countdown in the page's campaign data runs to 3 December 2026. In October Lite was $1 a month for the first year and Plus and Premium were 80% off for three months; in August and September every tier was 90% off for three months. Lite allows 5 billable clients, Plus 50, Premium unlimited. Select is quote-only. Team members are $11 a month each on every tier, with 2 included on Select. Two add-ons sit in the fine print: Advanced Payments $20 a month (included on Select) and Payroll $40 a month plus $6 per user. A Yearly toggle marked 'Extra 10% Off' sits above the cards; the page data puts Lite at $248.40 a year on that setting, which is 10% off twelve regular months. Separately, there is a 30-day free trial with no credit card, and FreshBooks promises a full refund if you contact them within 30 days of purchase.",
    "flags": [
     {
      "flag": "per_seat",
@@ -2520,15 +2552,15 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "renewal_jump",
-     "evidence": "The promotional rates end: Lite is $1 a month for the first year and $23 after that, and Plus and Premium are 80% off for three months only.",
+     "evidence": "The promotional rates end: on 29 November 2026 the page shows 90% off for four months (Lite $2.30, Plus $4.30, Premium $7 a month), after which you pay $23, $43 or $70.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "addons_extra",
@@ -2536,12 +2568,12 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
-   "first_observed_at": "2026-10-07"
+   "price_verified_at": "2026-11-29",
+   "first_observed_at": null
   },
   {
    "name": "Freshservice",
@@ -3786,7 +3818,7 @@
    "entry_price": "$20",
    "entry_price_terms": "per month billed annually ($25 monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and 2026-10-07 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that. Core is $25/mo, or $20 billed annually, with 20 free ACH a month; Boost $55/mo, or $44 annually, with 50 free ACH; Unlimited $80/mo, or $64 annually, with unlimited users. Go is limited to one user. The detail our earlier note missed: Core and Boost add $10 a month per additional user, or $8 on annual billing, so a three-person finance team on Core is $45 a month rather than $25. Card payments carry a flat 2.9% fee; a standard paper check is $1.50 and a wire $10 per payment, with faster options priced higher. Paid plans now start with 90 days free rather than the 30 days we noted earlier: the page offers 90 days of unlimited free ACH payments with no card, and an account that has not subscribed by then drops to Go, losing premium features and the data held in them.",
+   "price_note": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that. Core is $25/mo, or $20 billed annually, with 20 free ACH a month; Boost $55/mo, or $44 annually, with 50 free ACH; Unlimited $80/mo, or $64 annually, with unlimited users. Go is limited to one user. The detail our earlier note missed: Core and Boost add $10 a month per additional user, or $8 on annual billing, so a three-person finance team on Core is $45 a month rather than $25. Card payments carry a flat 2.9% fee; a standard paper check is $1.50 and a wire $10 per payment, with faster options priced higher. Paid plans now start with 90 days free rather than the 30 days we noted earlier: the page offers 90 days of unlimited free ACH payments with no card, and an account that has not subscribed by then drops to Go, losing premium features and the data held in them.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -3794,19 +3826,19 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 2026-08-17 and 2026-10-07 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that.",
+     "evidence": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29 on their own pricing page) A free Go plan, $0 forever, with 5 free ACH payments a month and $0.50 for each one after that.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-17"
   },
   {
@@ -4258,28 +4290,28 @@
    "entry_price": "$29",
    "entry_price_terms": "per month, or $23.20/mo billed annually ($278.40/yr)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and 2026-10-07) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off. Free is a one-time 600-credit allocation capped at 60 seconds of premium AI generation and 720p exports. Basic is $29/mo, or $23.20/mo billed annually at $278.40 a year, with 3,000 credits a month. Premium is $59/mo, or $47.20 annually at $566.40, with 10,000 credits a month. Ultimate is $299/mo, or $239.20 annually at $2,870.40, with 50,000 credits a month and up to three workspace users; every other plan has one. The credit allowance rather than the seat is what forces an upgrade. Premium and Ultimate monthly credits roll over for one billing cycle and annual-plan credits stay until renewal; Basic credits refresh monthly. Upgrades are charged pro rata straight away, and downgrades apply from the next billing date (pricing FAQ, read 7 October 2026).",
+   "price_note": "(read 29 November 2026 on ngram.com/pricing) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off. Free now comes with a monthly credit allowance instead of a one-time grant: the plan table and FAQ on the served page say 1,000 credits a month, while ngram's own llms-full.txt copy of the page says 600 a month, so the exact figure is not confirmed. Free is capped at one premium AI video a month of up to 60 seconds and cannot publish or download: 'Publishing, editing finished premium-model videos and MP4 downloads require Basic or higher.' Basic is $29/mo, or $23.20/mo billed annually at $278.40 a year, with 3,000 credits a month. Premium is $59/mo, or $47.20 annually at $566.40, with 10,000 credits a month. Ultimate is $299/mo, or $239.20 annually at $2,870.40, with 50,000 credits a month and up to five workspace users (three on 7 October 2026); every other plan has one. Annual plans issue the year's credits upfront (36,000 on Basic). Premium AI generation costs 10 credits a second; the llms-full.txt copy also lists a cheaper model at 3 credits a second that draws on the same balance, which would stretch Basic to about 1,000 seconds. Premium and Ultimate monthly credits roll over for one billing cycle and annual-plan credits stay until renewal; Basic and Free allowances refresh monthly. Upgrades are charged pro rata straight away, and downgrades apply from the next billing date (pricing FAQ, read 29 November 2026).",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 2026-08-17 and 2026-10-07) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off.",
+     "evidence": "(read 29 November 2026 on ngram.com/pricing) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "annual_lock",
-     "evidence": "(re-verified 2026-08-17 and 2026-10-07) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off.",
+     "evidence": "(read 29 November 2026 on ngram.com/pricing) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
-   "first_observed_at": "2026-08-17"
+   "price_verified_at": "2026-11-29",
+   "first_observed_at": null
   },
   {
    "name": "Nifty",
