@@ -717,8 +717,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## MindStudio
 - Review: https://officesoftwaremarketplace.com/mindstudio-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: The Free plan in the app lists 'One Agent' and '1,000 runs / month', but model usage is paid from a separate prepaid balance that starts at $0.00 on a new workspace (shown in red, 'Click to top up').…
-- Verdict: MindStudio: Free is $0/month plus usage and caps you at one agent and 1,000 runs a month. The no-markup model pass-through is fair.
-- Price: (prices re-verified 2026-09-18 and again 2026-10-05 on mindstudio.ai/pricing) The subscription is a floor, not the bill: every tier reads “+ usage”, so model calls are charged on top. Free is $0/month plus usage and caps you at one agent and 1,000 runs a month.
+- Verdict: MindStudio: The Free plan ($0 plus usage, one agent, 1,000 runs a month). The no-markup model pass-through is fair.
+- Price: (read 29 November 2026 on mindstudio.ai/pricing and goremy.ai/pricing) The pricing page now opens with 'MindStudio is now Remy'. Remy is a 30-day free trial, then $99 a month, or $79 a month billed once a year, for up to 5 builders on one account, unlimited projects and unlimited end users, with hosting, databases and authentication included.
 
 ## Miro
 - Review: https://officesoftwaremarketplace.com/miro-review.html
