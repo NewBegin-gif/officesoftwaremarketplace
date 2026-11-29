@@ -839,7 +839,7 @@
   "category": "Security",
   "desc": "Endpoint protection built around a cloud-delivered agent: antivirus, EDR and threat hunting.",
   "domain": "crowdstrike.com",
-  "link": "https://aibuildermarketplace.com/b2b/crowdstrike-review/",
+  "link": "https://officesoftwaremarketplace.com/crowdstrike-review.html",
   "name": "CrowdStrike"
  },
  {
@@ -996,7 +996,7 @@
   "category": "Security",
   "desc": "DMARC, SPF and DKIM monitoring to stop others sending email as your domain.",
   "domain": "easydmarc.com",
-  "link": "https://aibuildermarketplace.com/b2b/easydmarc-review/",
+  "link": "https://officesoftwaremarketplace.com/easydmarc-review.html",
   "name": "EasyDMARC"
  },
  {
@@ -1865,7 +1865,7 @@
   "category": "Business Operations",
   "desc": "Fleet management: ELD compliance, AI dash cams, vehicle tracking and driver safety scoring.",
   "domain": "gomotive.com",
-  "link": "https://aibuildermarketplace.com/b2b/motive-review/",
+  "link": "https://officesoftwaremarketplace.com/motive-review.html",
   "name": "Motive"
  },
  {
@@ -2929,7 +2929,7 @@
   "category": "Operations & Workflow",
   "domain": "tellent.com",
   "desc": "Modular people-management platform: applicant tracking (Recruitee), core HR and performance management with AI automation, for hiring and managing teams.",
-  "link": "https://aibuildermarketplace.com/b2b/tellent-review/",
+  "link": "https://officesoftwaremarketplace.com/tellent-review.html",
   "replaces": "BambooHR"
  },
  {
@@ -2978,7 +2978,7 @@
   "category": "Business Operations",
   "desc": "Platform for small service businesses that combines CRM, scheduling, invoicing, reviews and marketing.",
   "domain": "thryv.com",
-  "link": "https://aibuildermarketplace.com/b2b/thryv-review/",
+  "link": "https://officesoftwaremarketplace.com/thryv-review.html",
   "name": "Thryv"
  },
  {
@@ -3464,15 +3464,6 @@
   "platform": "shopify"
  },
  {
-  "name": "Helm",
-  "category": "Analytics",
-  "domain": "pactai.app",
-  "desc": "Shopify business-intelligence app (sold on the vendor's own site under the GrowGiant brand, by PactAI, LLC of Texas) that reads Shopify, QuickBooks Online, Meta Ads, Google Ads and GA4 together and flags what is costing money: discount and pricing drift, unexplained cost movements, inventory risk, ad performance deteriorating beyond normal variation, and sales anomalies against day, week, month and last year. Adds a drag-and-drop KPI dashboard, scenario modelling and a recurring management review. Integrations are read-only; the listing requests view permissions only. Launched 7 September 2026, still no reviews as of 16 Sep 2026.",
-  "link": "https://aibuildermarketplace.com/b2b/helm-review/",
-  "platform": "shopify",
-  "brand": "Helm (GrowGiant)"
- },
- {
   "name": "PhotoGenerator",
   "category": "Design & Content",
   "domain": "photogenerator.ai",
@@ -3715,7 +3706,7 @@
   "category": "Security",
   "domain": "storelock.app",
   "desc": "Shopify app (by Williams Web Services) that finds cloned storefronts, lookalike domains and stolen product photos, packages the evidence and sends DMCA and abuse reports from the app, with on-site copy protection and country blocking.",
-  "link": "https://aibuildermarketplace.com/b2b/storelock-review/",
+  "link": "https://officesoftwaremarketplace.com/storelock-review.html",
   "platform": "shopify"
  },
  {
@@ -5150,7 +5141,7 @@
   "category": "E-commerce",
   "domain": "apps.shopify.com",
   "desc": "Shopify app that hides prices behind an Add to quote button, lets merchants build quotes with custom prices and PO numbers, and converts them into draft orders.",
-  "link": "https://apps.shopify.com/"
+  "link": "https://aibuildermarketplace.com/b2b/bss-b2b-request-a-quote-review/"
  },
  {
   "name": "KeepCart",
@@ -5206,5 +5197,27 @@
   "domain": "pabbly.com",
   "desc": "Workflow automation tool that connects apps with webhooks, formatters and API steps. Only actions on outside apps count as tasks, and there is a free plan.",
   "link": "https://officesoftwaremarketplace.com/pabbly-connect-review.html"
+ },
+ {
+  "name": "Reviewers.com",
+  "category": "E-commerce",
+  "domain": "reviewers.com",
+  "desc": "Shopify app that gets video reviews from real US shoppers who order your product with a free code, with a free first campaign of up to 10 videos.",
+  "link": "https://aibuildermarketplace.com/b2b/reviewers-com-review/",
+  "platform": "shopify"
+ },
+ {
+  "name": "Guideflow",
+  "category": "Sales & CRM",
+  "domain": "guideflow.com",
+  "desc": "Interactive product demo builder: turn screenshots, video or slides into a clickable demo with hotspots, share it by link or embed, and add lead forms and analytics on paid plans.",
+  "link": "https://aibuildermarketplace.com/b2b/guideflow-review/"
+ },
+ {
+  "name": "WiseStamp",
+  "category": "IT & Productivity",
+  "domain": "wisestamp.com",
+  "desc": "Email signature maker for individuals and teams: design a branded signature from templates and install it in Gmail or Outlook, with directory sync and banners on team plans.",
+  "link": "https://officesoftwaremarketplace.com/wisestamp-review.html"
  }
 ]
