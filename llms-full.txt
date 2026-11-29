@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 234 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-11-29.
+> All 235 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-11-29.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -35,6 +35,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: ADP shows no public pricing for RUN anywhere on its site. The quote-only posture is normal in payroll.
 - Price: (2026-08-15, read on their own site) ADP shows no public pricing for RUN anywhere on its site, and we checked four places before saying so. /pricing returns a 404, and so does /pricing.md.
+
+## AIIPWorld
+- Review: https://officesoftwaremarketplace.com/aiipworld-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: AIIPWorld, Free: $0, 100 credits a month, 30 API requests per minute. We tested only dashboard renders on the free plan, not the API.
+- Price: (read 2026-11-29 on aiipworld.com/pricing, USD) Free: $0, 100 credits a month, 30 API requests per minute. Starter: $19 a month or $190 a year, 2,750 credits, 60 requests per minute.
 
 ## Airia
 - Review: https://officesoftwaremarketplace.com/airia-review.html

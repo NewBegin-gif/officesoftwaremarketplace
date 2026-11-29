@@ -1,5 +1,21 @@
 [
  {
+  "slug": "aiipworld",
+  "name": "AIIPWorld",
+  "review_url": "https://officesoftwaremarketplace.com/aiipworld-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/aiipworld.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#aiipworld",
+  "tested_on": "2026-11-27",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "2 confirmed",
+   "Data export: file opened, re-import not tested"
+  ],
+  "alt": "AIIPWorld hands-on test by Office Software Marketplace, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/aiipworld-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/aiipworld.svg\" width=\"340\" height=\"115\" alt=\"AIIPWorld hands-on test by Office Software Marketplace, 27 Nov 2026: Vendor claims checked 2; 2 confirmed; Data export: file opened, re-import not tested\"></a>"
+ },
+ {
   "slug": "alohi",
   "name": "Alohi",
   "review_url": "https://officesoftwaremarketplace.com/alohi-review.html",
