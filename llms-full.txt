@@ -352,7 +352,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/dify-review.html
 - Hands-on: tested by us on 2026-11-13. Measured 2026-11-13: Sandbox is free and asked for no card. It starts with 200 message credits.
 - Verdict: Dify: Source-available and free of a software fee to self-host. 'Free' self-hosting isn't free: you own the servers, updates and reliability.
-- Price: Source-available and free of a software fee to self-host — the Community Edition ships under the Dify Open Source License, a modified Apache 2.0 with additional conditions — while the managed Dify Cloud adds a free Sandbox, Professional at $59/mo ($590/yr) and Team at $159/mo ($1,590/yr), each priced per workspace (re-verified 2026-10-09 against dify.ai/pricing.md; the advertised ~17% annual saving checks out:…
+- Price: Source-available and free of a software fee to self-host — the Community Edition ships under the Dify Open Source License, a modified Apache 2.0 with additional conditions — while the managed Dify Cloud adds a free Sandbox, Professional at $59/mo ($590/yr) and Team at $159/mo ($1,590/yr), each priced per workspace (re-verified 2026-10-09 against dify.ai/pricing.md and 2026-11-29 against dify.ai/pricing; the…
 
 ## DigiParser
 - Review: https://officesoftwaremarketplace.com/digiparser-review.html
@@ -531,8 +531,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Guesty
 - Review: https://officesoftwaremarketplace.com/guesty-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Guesty Lite is $9/mo PER LISTING plus 1% per reservation in 34 named markets, for 1-3 listings. Built for hosts with 1-3 listings starting on Guesty Lite.
-- Price: (price re-verified 2026-09-22 against the vendor's own pricing page and the Guesty Lite package page, read from a Dutch exit) Guesty Lite is $9/mo PER LISTING plus 1% per reservation in 34 named markets, for 1-3 listings; Pro covers 4-199 listings and Enterprise 200+, both quote-only. 14-day free trial of Lite, no credit card.
+- Verdict: Guesty: Group2 (SA, KR, CZ) $20/$29. Pricing runs higher than leaner rivals, onboarding has a learning curve, and some users flag support.
+- Price: (price re-verified 2026-09-22 against the vendor's own pricing page and the Guesty Lite package page, read from a Dutch exit; re-read 2026-11-29 with the geo table and the three Lite cards unchanged, value for value) Guesty Lite is $9/mo PER LISTING plus 1% per reservation in 34 named markets, for 1-3 listings; Pro covers 4-199 listings and Enterprise 200+, both quote-only. 14-day free trial of Lite, no credit card.
 
 ## Gusto
 - Review: https://officesoftwaremarketplace.com/gusto-review.html
@@ -580,7 +580,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/hostinger-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Hostinger: Cloud Startup is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99. The headline price only holds if you prepay years up front.
-- Price: (re-verified 2026-10-09, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99.
+- Price: (re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99.
 
 ## HostPapa
 - Review: https://officesoftwaremarketplace.com/hostpapa-review.html
@@ -826,7 +826,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/oyster-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Oyster: Employer of Record USD 699 per employee per month, with annual discounts available. The two numbers that decide your bill are not on the price card.
-- Price: (re-verified 2026-10-09 on their own pricing page; the figures are unchanged since 2026-08-14) Employer of Record USD 699 per employee per month, with annual discounts available; Global Contractors free for 30 days, then USD 29 per contractor per month; People Partner Services USD 300 per hour, project-based. Creating an account is free, there is no minimum team size, and Oyster states there are no setup or…
+- Price: (re-verified 2026-10-09 and 2026-11-29 on their own pricing page; the figures are unchanged since 2026-08-14) Employer of Record USD 699 per employee per month, with annual discounts available; Global Contractors free for 30 days, then USD 29 per contractor per month; People Partner Services USD 300 per hour, project-based. Creating an account is free, there is no minimum team size, and Oyster states there are no…
 
 ## Pabbly Connect
 - Review: https://officesoftwaremarketplace.com/pabbly-connect-review.html
@@ -1036,7 +1036,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/servicem8-review.html
 - Hands-on: tested by us on 2026-10-30. Measured 2026-10-30: The trial runs 14 days with no card. The four-step setup asks for your industry, accounting software and branding, and the last two steps can be skipped.
 - Verdict: ServiceM8, Free $0: 1 user, 30 jobs a month, SMS at 10c each. Unlimited users on every paid tier is unusual in this category and worth saying first.
-- Price: (re-verified 2026-09-19 on their own pricing page, USD) Priced by jobs per month, with unlimited users on every paid tier. Free $0: 1 user, 30 jobs a month, SMS at 10c each.
+- Price: (re-verified 2026-09-19 and again on 2026-11-29 on their own pricing page, USD) Priced by jobs per month, with unlimited users on every paid tier. Free $0: 1 user, 30 jobs a month, SMS at 10c each.
 
 ## Shiftie
 - Review: https://officesoftwaremarketplace.com/shiftie-review.html

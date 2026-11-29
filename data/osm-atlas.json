@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 263,
-  "flags": 432,
+  "flags": 433,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1405,7 +1405,7 @@
    "entry_price": "$49",
    "entry_price_terms": "a month for one user",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-08-21 against the vendor's own pricing page, and now with the published limits rather than approximations) There are five plans, priced monthly. Personal is $49 for 1 user and up to 3 friends and family, and Start $179 for up to 3 users and 300 active clients. Grow is $299 for 6 users and 600 clients, and Scale $399 for 12 users and 1,200 clients. Enterprise is $599 for 24 users and 2,400 clients. Annual billing takes 20% off and is shown as a monthly equivalent on the four business tiers: $143.20, $239.20, $319.20 and $479.20. Every plan carries a 30-day free trial, the vendor states it charges no startup fees, and monthly plans have no long-term contract while annual plans require a one-year term. Re-verified unchanged on 10 October 2026; the page's yearly 'Save' badges ($429, $717, $957 and $1,437) match 20% of the monthly rate. Add-ons are priced per plan: one extra team member or 100 extra client slots costs $50 a month on Start, $40 on Grow, $30 on Scale and $20 on Enterprise, and Personal lists none.",
+   "price_note": "(price re-verified 2026-08-21 against the vendor's own pricing page, and now with the published limits rather than approximations) There are five plans, priced monthly. Personal is $49 for 1 user and up to 3 friends and family, and Start $179 for up to 3 users and 300 active clients. Grow is $299 for 6 users and 600 clients, and Scale $399 for 12 users and 1,200 clients. Enterprise is $599 for 24 users and 2,400 clients. Annual billing takes 20% off and is shown as a monthly equivalent on the four business tiers: $143.20, $239.20, $319.20 and $479.20. Every plan carries a 30-day free trial, the vendor states it charges no startup fees, and monthly plans have no long-term contract while annual plans require a one-year term. Re-verified unchanged on 10 October and 29 November 2026; the page's yearly 'Save' badges ($429, $717, $957 and $1,437) match 20% of the monthly rate. Add-ons are priced per plan: one extra team member or 100 extra client slots costs $50 a month on Start, $40 on Grow, $30 on Scale and $20 on Enterprise, and Personal lists none.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -1413,7 +1413,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "annual_lock",
@@ -1421,11 +1421,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-10",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-21"
   },
   {
@@ -1780,7 +1780,7 @@
    "entry_price": "$59",
    "entry_price_terms": "a month ($590/yr) per workspace",
    "pricing_status": "public",
-   "price_note": "Source-available and free of a software fee to self-host — the Community Edition ships under the Dify Open Source License, a modified Apache 2.0 with additional conditions — while the managed Dify Cloud adds a free Sandbox, Professional at $59/mo ($590/yr) and Team at $159/mo ($1,590/yr), each priced per workspace (re-verified 2026-10-09 against dify.ai/pricing.md; the advertised ~17% annual saving checks out: $590 against $708 and $1,590 against $1,908 at the monthly rate). Self-hosting still costs you infrastructure, model usage and any commercial licence those terms require. Cloud plans include message credits for supported model providers; once those run out you connect your own provider API key and pay that provider directly.",
+   "price_note": "Source-available and free of a software fee to self-host — the Community Edition ships under the Dify Open Source License, a modified Apache 2.0 with additional conditions — while the managed Dify Cloud adds a free Sandbox, Professional at $59/mo ($590/yr) and Team at $159/mo ($1,590/yr), each priced per workspace (re-verified 2026-10-09 against dify.ai/pricing.md and 2026-11-29 against dify.ai/pricing; the advertised ~17% annual saving checks out: $590 against $708 and $1,590 against $1,908 at the monthly rate). Self-hosting still costs you infrastructure, model usage and any commercial licence those terms require. Cloud plans include message credits for supported model providers; once those run out you connect your own provider API key and pay that provider directly. On 29 November 2026 the served page showed the same $59 and $159 monthly rates ($590 and $1,590 a year, 'Save 17%'), prices exclusive of taxes, and a Sandbox with a limit of 5,000 API requests a month, which Professional and Team do not have. Enterprise (quote only) is where the commercial licence, multiple workspaces and SSO sit.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1788,11 +1788,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": null
   },
   {
@@ -2846,19 +2846,19 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(price re-verified 2026-09-22 against the vendor's own pricing page and the Guesty Lite package page, read from a Dutch exit) Guesty Lite is $9/mo PER LISTING plus 1% per reservation in 34 named markets, for 1-3 listings; Pro covers 4-199 listings and Enterprise 200+, both quote-only. 14-day free trial of Lite, no credit card. NOTHING CHANGED in the geo table since 31 Aug 2026, value for value. READING NOTE: guesty.com/pricing shows no price at all in the served HTML -- the plan-price divs are empty and are filled in the browser from a geoPricing payload. That payload: a 34-country group (US, GB, AU, NZ, CA, MX, BE, CR, HR, DK, HU, IS, IE, JP, PH, SI, ZA, SE, TH, AR, PE, CO, CY, MT, VI, KY, AT, DE, BR, GR, IL, IT, ES, FR) at $9 annual AND $9 monthly, note '+1% per reservation | Including PriceOptimizer'; group2 (SA, KR, CZ) $20/$29; group3 (SK, RO, BG) $18/$26; group4 (LV, LT, EE, TR, SV, GT, HN, NI, PA, BO, CL, EC, GY, PY, SR, UY, VE, ID, MY, KH, LA, VN, IN, BZ) $16/$23; group1 $24/$34 with an EMPTY country list, so no country is priced into it; fallback for every unlisted country $27 annual / $39 monthly, and that fallback is the only entry carrying a sale tag ('Save 30%!'). The Netherlands is not named; Belgium is. SECOND, DIFFERENT PRICE SET on the same domain: guesty.com/packages/guesty-lite/ shows three static Lite cards -- 'Pay as you grow' from $9/mo per listing with 'Per listing + 1% per reservation' and PriceOptimizer included; 'Annual' from $20/mo per listing, tagline 'Save up to <s>30%</s> 50%' with a 'Limited time offer' flag; 'Monthly' from $29/mo per listing, '100% Flexibility'. Only the $9 card carries a percentage line. VENDOR SELF-CONTRADICTION, confirm before relying: the geo note reads '+1% per reservation | Including PriceOptimizer' while the feature table on the same page lists Guesty PriceOptimizer as an 'Add-on' on Lite, Pro and Enterprise alike; and the FAQ says 'The monthly plan is not discounted, so if you are looking to save, we recommend the annual plan' while the $9 group pays the same number either way. Add-ons rather than inclusions on Pro: Trust Accounting, GuestyPay, Fraud & Chargeback Management, GuestVerify, Damage Protection, Liability Coverage. Lite excludes owner management and the owners portal, rate strategies and promotions, phone support and a dedicated CSM, and processes payments through Stripe only. Also on the pricing page: a Guesty Ultimate bundle advertised at 'Save 40%' with 25% off Damage Protection and 25% off Guest Communication Services. Vendor's own numbers on the Lite page: hosts 'increase their revenue by an average of +28.5% in their first year', 500K+ listings managed.",
+   "price_note": "(price re-verified 2026-09-22 against the vendor's own pricing page and the Guesty Lite package page, read from a Dutch exit; re-read 2026-11-29 with the geo table and the three Lite cards unchanged, value for value) Guesty Lite is $9/mo PER LISTING plus 1% per reservation in 34 named markets, for 1-3 listings; Pro covers 4-199 listings and Enterprise 200+, both quote-only. 14-day free trial of Lite, no credit card. NOTHING CHANGED in the geo table since 31 Aug 2026, value for value. READING NOTE: guesty.com/pricing shows no price at all in the served HTML -- the plan-price divs are empty and are filled in the browser from a geoPricing payload. That payload: a 34-country group (US, GB, AU, NZ, CA, MX, BE, CR, HR, DK, HU, IS, IE, JP, PH, SI, ZA, SE, TH, AR, PE, CO, CY, MT, VI, KY, AT, DE, BR, GR, IL, IT, ES, FR) at $9 annual AND $9 monthly, note '+1% per reservation | Including PriceOptimizer'; group2 (SA, KR, CZ) $20/$29; group3 (SK, RO, BG) $18/$26; group4 (LV, LT, EE, TR, SV, GT, HN, NI, PA, BO, CL, EC, GY, PY, SR, UY, VE, ID, MY, KH, LA, VN, IN, BZ) $16/$23; group1 $24/$34 with an EMPTY country list, so no country is priced into it; fallback for every unlisted country $27 annual / $39 monthly, and that fallback is the only entry carrying a sale tag ('Save 30%!'). The Netherlands is not named; Belgium is. SECOND, DIFFERENT PRICE SET on the same domain: guesty.com/packages/guesty-lite/ shows three static Lite cards -- 'Pay as you grow' from $9/mo per listing with 'Per listing + 1% per reservation' and PriceOptimizer included; 'Annual' from $20/mo per listing, tagline 'Save up to <s>30%</s> 50%' with a 'Limited time offer' flag; 'Monthly' from $29/mo per listing, '100% Flexibility'. Only the $9 card carries a percentage line. VENDOR SELF-CONTRADICTION, confirm before relying: the geo note reads '+1% per reservation | Including PriceOptimizer' while the feature table on the same page lists Guesty PriceOptimizer as an 'Add-on' on Lite, Pro and Enterprise alike; and the FAQ (rewritten by 29 November 2026) now says 'The annual plan costs less' while the $9 group pays the same number either way. Add-ons rather than inclusions on Pro: Trust Accounting, GuestyPay, Fraud & Chargeback Management, GuestVerify, Damage Protection, Liability Coverage. Lite excludes owner management and the owners portal, rate strategies and promotions, phone support and a dedicated CSM, and processes payments through Stripe only. Also on the pricing page: a Guesty Ultimate bundle advertised at 'Save 40%' with 25% off Damage Protection and 25% off Guest Communication Services. Vendor's own numbers on the Lite page: hosts 'increase their revenue by an average of +28.5% in their first year', 500K+ listings managed. FAQ as read 29 November 2026: every plan includes a channel manager with real-time sync to Airbnb, Vrbo and Booking.com, a multi-calendar, a unified inbox with ReplyAI guest messaging, a direct booking website builder and automation workflows; Pro adds 70+ booking channels (the plan card says 60+), revenue management and dynamic pricing, an owner portal, task management and 24/7 support. The FAQ also says Guesty 'doesn't charge percentage-based fees on reservations or cancellations made through its direct booking engine', that 'Your core software price doesn't change mid-contract' and that you are never required to add add-ons over time. How that fits the '+1% per reservation' on the $9 Lite price is not stated: the page does not say whether the 1% applies only to channel bookings.",
    "flags": [
     {
      "flag": "addons_extra",
-     "evidence": "VENDOR SELF-CONTRADICTION, confirm before relying: the geo note reads '+1% per reservation | Including PriceOptimizer' while the feature table on the same page lists Guesty PriceOptimizer as an 'Add-on' on Lite, Pro and Enterprise alike; and the FAQ says 'The monthly plan is not discounted, so if you are looking to save, we recommend the annual plan' while the $9 group pays the same number either way.",
+     "evidence": "VENDOR SELF-CONTRADICTION, confirm before relying: the geo note reads '+1% per reservation | Including PriceOptimizer' while the feature table on the same page lists Guesty PriceOptimizer as an 'Add-on' on Lite, Pro and Enterprise alike; and the FAQ (rewritten by 29 November 2026) now says 'The annual plan costs less' while the $9 group pays the same number either way.",
      "evidence_excerpt": "VENDOR SELF-CONTRADICTION, confirm before relying: the geo note reads '+1% per reservation | Including PriceOptimizer' while the feature table on the same page lists Guesty PriceOptimizer as an 'Add-…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-22"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-22",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-09-22"
   },
   {
@@ -3132,7 +3132,7 @@
    "entry_price": "$2.99",
    "entry_price_terms": "a month (48-month prepaid term, $143.52 upfront), renews at $10.99/mo",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99. Unlimited is $3.99 ($191.52, regular $911.52; unlimited websites, 50 GB NVMe, daily backups) renewing at $16.99. Cloud Startup is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99. The Business tier we listed in August is no longer on the page. VPS is a separate ladder on a 24-month term — KVM 1 at $6.49/mo (1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth) renewing at $11.99, then KVM 2 $8.99 renewing $14.99, KVM 4 $12.99 renewing $28.99 and KVM 8 $25.99 renewing $49.99. Every plan is paid upfront for the whole term, the monthly figure being the total divided by the months, and every plan is sold with a 30-day money-back guarantee whose conditions sit in the refund policy: the free domain is not refunded, and a VPS refund needs 180 days since your last one. Both the shared plans and the VPS plans include a free domain for one year; the shared plans' mailboxes are free for one year.",
+   "price_note": "(re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99. Unlimited is $3.99 ($191.52, regular $911.52; unlimited websites, 50 GB NVMe, daily backups) renewing at $16.99. Cloud Startup is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99. The Business tier we listed in August is no longer on the page. VPS is a separate ladder on a 24-month term — KVM 1 at $6.49/mo (1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth) renewing at $11.99, then KVM 2 $8.99 renewing $14.99, KVM 4 $12.99 renewing $28.99 and KVM 8 $25.99 renewing $49.99. Every plan is paid upfront for the whole term, the monthly figure being the total divided by the months, and every plan is sold with a 30-day money-back guarantee whose conditions sit in the refund policy: the free domain is not refunded, and a VPS refund needs 180 days since your last one. Both the shared plans and the VPS plans include a free domain for one year; the shared plans' mailboxes are free for one year. On 29 November 2026, during the Black Friday sale, the same pages showed Premium at $1.99 a month ($95.52 for 48 months, list price $12.99), Unlimited at $2.79 ($133.92, list $18.99) and Cloud Startup unchanged at $7.99 ($383.52, list $27.99), all three still renewing at $10.99, $16.99 and $25.99. A countdown on the page showed about 14 hours left when we read it, so these are sale prices for a few more hours, not the new baseline. On VPS, KVM 1 stayed at $6.49 ($155.76 for 24 months) and KVM 4 and KVM 8 at $12.99 and $25.99, while KVM 2 read $8.79 ($210.96 for 24 months) where the October reading had $8.99; renewals $11.99, $14.99, $28.99 and $49.99 were unchanged.",
    "flags": [
     {
      "flag": "renewal_jump",
@@ -3140,11 +3140,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-10-09"
   },
   {
@@ -4554,15 +4554,15 @@
    "entry_price": "$699",
    "entry_price_terms": "per employee a month",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 on their own pricing page; the figures are unchanged since 2026-08-14) Employer of Record USD 699 per employee per month, with annual discounts available; Global Contractors free for 30 days, then USD 29 per contractor per month; People Partner Services USD 300 per hour, project-based. Creating an account is free, there is no minimum team size, and Oyster states there are no setup or onboarding fees. Two costs still carry no figure anywhere: Oyster requires a refundable deposit for EOR team members, and charges a currency-conversion fee when you pay in a currency other than the contract currency (it accepts USD, EUR, GBP and CAD). Oyster Shell, listed as an add-on to Global Contractors with no published price, carries aggregate misclassification protection up to USD $500,000.",
+   "price_note": "(re-verified 2026-10-09 and 2026-11-29 on their own pricing page; the figures are unchanged since 2026-08-14) Employer of Record USD 699 per employee per month, with annual discounts available; Global Contractors free for 30 days, then USD 29 per contractor per month; People Partner Services USD 300 per hour, project-based. Creating an account is free, there is no minimum team size, and Oyster states there are no setup or onboarding fees. Two costs sit outside the price card. Oyster requires a refundable deposit for EOR team members: the pricing page gives no amount, but the customer terms (version 8.1, read 29 November 2026, section 5.4) set the initial deposit at Oyster's discretion and 'in no case less than an amount equal to one month of the Fees owed' under the agreement. It also charges a currency-conversion fee when you pay in a currency other than the contract currency (it accepts USD, EUR, GBP and CAD), and no rate is published. Oyster Shell, listed as an add-on to Global Contractors with no published price, carries aggregate misclassification protection up to USD $500,000.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "So the honest position is that $699 is the floor, and the real per-employee cost depends on a deposit and a spread you have to ask for.",
+     "evidence": "So the honest position is that $699 is the floor, and the real per-employee cost depends on a deposit above that minimum and a spread you have to ask for.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "addons_extra",
@@ -4570,11 +4570,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-10-09"
   },
   {
@@ -5532,7 +5532,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(re-verified 2026-09-19 on their own pricing page, USD) Priced by jobs per month, with unlimited users on every paid tier. Free $0: 1 user, 30 jobs a month, SMS at 10c each. Starter $29: unlimited users, 50 jobs. Growing $79: 150 jobs. Premium $149: 500 jobs. Premium Plus $349: 1,500+ jobs, with additional jobs at 20c each — the only tier where the page prices an overage. Text messaging is listed as free on all four paid tiers, but the FAQ states there is an overage fee per SMS above each plan's monthly SMS cap, and neither the caps nor that fee are printed. Going over the job ceiling is not a hard stop: the FAQ gives seven further days of normal use, after which you either reach your monthly reset or are prompted to upgrade. A 14-day free trial with full feature access is offered and needs no card; there are no lock-ins and changes are pro-rata. The AI Smart Helper is listed as available on All Plans and the page prints no daily usage cap for it (our August reading recorded ten uses a day on Free; that limit no longer appears on this page). The full app is iOS; Android is served by the cut-down ServiceM8 Lite.",
+   "price_note": "(re-verified 2026-09-19 and again on 2026-11-29 on their own pricing page, USD) Priced by jobs per month, with unlimited users on every paid tier. Free $0: 1 user, 30 jobs a month, SMS at 10c each. Starter $29: unlimited users, 50 jobs. Growing $79: 150 jobs. Premium $149: 500 jobs. Premium Plus $349: 1,500+ jobs, with additional jobs at 20c each — the only tier where the page prices an overage. Text messaging is listed as free on all four paid tiers, but the FAQ states there is an overage fee per SMS above each plan's monthly SMS cap, and neither the caps nor that fee are printed. Going over the job ceiling is not a hard stop: the FAQ gives seven further days of normal use, after which you either reach your monthly reset or are prompted to upgrade. A 14-day free trial with full feature access is offered and needs no card; there are no lock-ins and changes are pro-rata. The comparison table read on 29 November 2026 caps AI Helper assists (its example is Auto Write) at 10 a day on Free and leaves them unlimited on every paid tier, the same limit we recorded in August. New rows since September: Office Agent Standard is included on every paid tier, Office Agent Pro is a $39 a month add-on on each of them, and email and chat support is self-serve on Free and 24/7 on the paid tiers; the page does not describe what the Office Agent does. A phone add-on is listed from $19 a month, free for the first month with any standard subscription. On mobile, the FAQ now says the Android app is almost identical to the iOS app (jobs, schedules, client messages, quotes, invoices and contactless payment), where in September the page described a cut-down ServiceM8 Lite for Android.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -5540,7 +5540,15 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-19"
+     "verified_at": "2026-11-29"
+    },
+    {
+     "flag": "addons_extra",
+     "evidence": "A phone add-on is listed from $19 a month, free for the first month with any standard subscription.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "free_tier",
@@ -5548,11 +5556,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-19"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-19",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-09-19"
   },
   {
