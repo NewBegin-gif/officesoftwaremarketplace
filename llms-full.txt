@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 230 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-11-28.
+> All 233 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-11-29.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -738,6 +738,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Verdict: Momence: Quote-only since September 2026. The last public ladder (6 September) made the 'free' plan the most expensive one at real volume.
 - Price: Quote-only since September 2026. Re-read 25 September 2026, momence.com/pricing (now www.momence.com/pricing/, with the footer reading 'Xplor Momence') no longer shows plan cards: it carries three customer quotes and a 'Let's talk pricing' form asking first and last name, business name, business website and email, with no amount, commission rate or processing fee anywhere on the page.
 
+## Motive
+- Review: https://officesoftwaremarketplace.com/motive-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Gomotive.com/pricing resolves to a lead-capture form at /get-in-touch/?id=pricing. A pricing page with a form where the prices should be.
+- Price: (2026-08-30 and 2026-10-04, read on their own pricing page) No prices are shown. gomotive.com/pricing resolves to a lead-capture form at /get-in-touch/?id=pricing — a four-step email capture before any figure appears, preceded by a geolocation prompt offering the UK site.
+
 ## Murf
 - Review: https://officesoftwaremarketplace.com/murf-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: The script stayed in one sub-block. The default voice was Ruby (US English) in the 'Angry' style, and the meter started at 00:10:00.
@@ -1128,6 +1134,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Verdict: Softr: A free plan with unlimited apps, up to 3 builders, 5 app users, 5,000 database records, 500 workflow actions and 5 AI credits a month.
 - Price: (re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan with unlimited apps, up to 3 builders, 5 app users, 5,000 database records, 500 workflow actions and 5 AI credits a month. Paid on yearly billing: Basic $19/month, Pro $99/month and Business $329/month, with Enterprise on custom limits; the pricing page opens on the Yearly tab and advertises two months off, so month-to-month costs more: the plan…
 
+## StoreLock
+- Review: https://officesoftwaremarketplace.com/storelock-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: StoreLock: Enterprise is $399 a month, also with a 3-day trial, and is fully managed. Be clear about which half of the app you are paying for.
+- Price: (read 2026-11-17 on apps.shopify.com/storelock and in our own test that day; earlier: re-read 2026-10-27 and re-verified unchanged 2026-11-12 on apps.shopify.com/storelock, storelock.app/pricing and the StoreLock FAQ) Two plans are on sale today. Premium is $19 a month with a 3-day free trial and covers storefront protection, country blocking, copy protection for text and images, domain squatter detection,…
+
 ## Sucuri
 - Review: https://officesoftwaremarketplace.com/sucuri-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
@@ -1223,6 +1235,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: TheTop publishes prices again. Transparency moves between $150 and $500 a month with your AI spend, Governance is metered per million tokens.
 - Price: (read 23 November 2026 on thetop.com/pricing) TheTop publishes prices again. On 19 September 2026 that URL returned a 404 and every button said Book a demo; it now carries a full rate card, priced on your AI spend and on the tokens that pass through TheTop.
+
+## Thryv
+- Review: https://officesoftwaremarketplace.com/thryv-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Thryv: The toggle opens on Monthly, where Starter is $99 a month and Signature $399. Two published tiers, $85 and $340, and nothing between them.
+- Price: (read 2026-09-19 on thryv.com/pricing in a real browser with the billing toggle switched both ways; the page refuses plain HTTP clients with a 403) Two published tiers and a quote-only third. The toggle opens on Monthly, where Starter is $99 a month and Signature $399.
 
 ## Todoist
 - Review: https://officesoftwaremarketplace.com/todoist-review.html

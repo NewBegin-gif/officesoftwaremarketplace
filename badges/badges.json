@@ -1257,6 +1257,23 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/softr-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/softr.svg\" width=\"340\" height=\"81\" alt=\"Softr hands-on test by Office Software Marketplace, 21 Oct 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "storelock",
+  "name": "StoreLock",
+  "review_url": "https://officesoftwaremarketplace.com/storelock-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/storelock.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#storelock",
+  "tested_on": "2026-11-27",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review",
+   "Vendor claims checked: 3",
+   "1 confirmed · 2 contradicted",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "StoreLock sign-up attempt by Office Software Marketplace, 27 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 1 confirmed · 2 contradicted; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/storelock-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/storelock.svg\" width=\"340\" height=\"132\" alt=\"StoreLock sign-up attempt by Office Software Marketplace, 27 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 1 confirmed · 2 contradicted; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "sunsama",
   "name": "Sunsama",
   "review_url": "https://officesoftwaremarketplace.com/sunsama-review.html",
