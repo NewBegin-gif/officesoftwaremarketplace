@@ -1,6 +1,6 @@
 # Office Software Marketplace
 
-> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 233 full reviews live here as the canonical version, 96 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-11-29.
+> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 234 full reviews live here as the canonical version, 96 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-11-29.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -120,7 +120,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [FreshBooks](https://officesoftwaremarketplace.com/freshbooks-review.html): tested 2026-09-07
 - [Glide](https://officesoftwaremarketplace.com/glide-review.html): tested 2026-09-07
 
-## Reviews (233) — canonical versions
+## Reviews (234) — canonical versions
 - [1Password Review (2026): No Free Tier, From $3.99/mo Yearly](https://officesoftwaremarketplace.com/1password-review.html): 1Password: Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. For a business, that's usually worth it.
 - [accessiBe Review (2026): Widget Pricing, Free Scanner Tested](https://officesoftwaremarketplace.com/accessibe-review.html) (tested hands-on): accessiBe: $490 is the first figure a visitor sees. The thing you most need to know about this product is not on its pricing page, it is on the FTC’s.
 - [AccuWeb Hosting Review (2026): Cheap VPS That Renews at 2-4x](https://officesoftwaremarketplace.com/accuweb-hosting-review.html): AccuWeb Hosting: VPS Edge is €4.42 a month and renews at €8.91. The money-back guarantee is 7 days, shorter than many hosts offer.
@@ -340,6 +340,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Velora Review (2026): Three Products, One Invoice](https://officesoftwaremarketplace.com/velora-review.html): Joinvelora.com (read in a browser on 5 September 2026) has no pricing page and no amount anywhere. Costs also stack per product and per contact count.
 - [VideoScribe Review (2026): Whiteboard Animation From €13.75](https://officesoftwaremarketplace.com/videoscribe-review.html) (tested hands-on): VideoScribe: Lite is €34.00 a month billed monthly, or €13.75 a month billed annually at €165.00. Payments are non-refundable according to the help ce
 - [Wing Assistant Review (2026): From $699/mo, Checked Nov 2026](https://officesoftwaremarketplace.com/wing-assistant-review.html): Wing Assistant: General Virtual Assistant part-time is $699 a month for 80 hours and full-time $999 a month for 160 hours.
+- [WiseStamp Review (2026): Email Signatures, Tested](https://officesoftwaremarketplace.com/wisestamp-review.html): WiseStamp, Pro+: $9 a month, $108 a year, 1 team member, extra members $2 a month. The trial let us design a signature but not get it out.
 - [Wondershare PDFelement Review (2026): $79.99/yr or $129.99 Once](https://officesoftwaremarketplace.com/wondershare-pdfelement-review.html): Wondershare PDFelement: The 2-Year Plan is US$109.99 (list US$149) and renews manually. A perpetual licence covers PDFelement 13, not later major vers
 - [WordPerfect Office Review (2026): One-Time Licence, Windows Only](https://officesoftwaremarketplace.com/wordperfect-office-review.html): WordPerfect Office: On 22 October 2026 the full version download was $99.99 for Home & Student, $249.99 for Standard and $399.99 for Professional.
 - [World Businesses for Sale Review (Tested 2026): 3%, 2% or 1%](https://officesoftwaremarketplace.com/world-businesses-for-sale-review.html) (tested hands-on): World Businesses for Sale: Browsing is free for buyers. If you want no commission at all, the pay-as-you-go plans start at £49 a month.

@@ -1508,6 +1508,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/videoscribe-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/videoscribe.svg\" width=\"340\" height=\"115\" alt=\"VideoScribe hands-on test by Office Software Marketplace, 2 Nov 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "wisestamp",
+  "name": "WiseStamp",
+  "review_url": "https://officesoftwaremarketplace.com/wisestamp-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/wisestamp.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#wisestamp",
+  "tested_on": "2026-11-27",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "WiseStamp hands-on test by Office Software Marketplace, 27 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/wisestamp-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/wisestamp.svg\" width=\"340\" height=\"115\" alt=\"WiseStamp hands-on test by Office Software Marketplace, 27 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "world-businesses-for-sale",
   "name": "World Businesses for Sale",
   "review_url": "https://officesoftwaremarketplace.com/world-businesses-for-sale-review.html",
