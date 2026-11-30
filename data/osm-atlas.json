@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 263,
-  "flags": 434,
+  "flags": 436,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1349,7 +1349,7 @@
    "entry_price": "$12",
    "entry_price_terms": "a month, billed annually ($20 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 28 September 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month. Pro: $20 a month billed monthly, or $12 a month billed annually ($144 a year), with unlimited Pro messages, 15 Deep reviews a month and 500 API and MCP uses included, then $0.05 a use up to 1,000. Deep: $65 monthly, or $45 a month billed annually ($540 a year), with 200 Deep reviews and 2,000 API and MCP uses, then $0.05 a use up to 10,000. Students and faculty with a school email and US healthcare professionals with an NPI number can get up to 40% off. Team and Enterprise carry no amount on the page; the vendor's machine-readable pricing file puts Team at up to 200 seats with 50 Deep searches per seat and Enterprise on contract, and on 28 September it still gave Free 15 Pro messages where the rendered page said 10; re-read on 21 October 2026, that file has been aligned at 10 Pro messages and 3 Deep Searches a month, and it describes the student discount as 40% off for 12 months with a verified .edu or student email. The unit that matters is Deep reviews rather than seats. Correction: our earlier reading, which we could not confirm at the time, put Pro at about $15 a month or roughly $10 annually. The paid amounts are rendered in the browser from Stripe and could not be re-read on 21 October 2026 without one, so the dollar figures above still date from 28 September.",
+   "price_note": "(re-verified 28 September and 30 November 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month. Pro: $20 a month billed monthly, or $12 a month billed annually ($144 a year), with unlimited Pro messages, 15 Deep reviews a month and '5x API & MCP usage', then '$0.05/credit for additional usage'. Deep: $65 monthly, or $45 a month billed annually ($540 a year), with 200 Deep reviews and '20x API & MCP usage' at the same $0.05 a credit beyond it. Students and faculty with a school email and US healthcare professionals with an NPI number can get up to 40% off. Team and Enterprise carry no amount on the page; the vendor's machine-readable pricing file puts Team at up to 200 seats with 50 Deep searches per seat and Enterprise on contract, and on 28 September it still gave Free 15 Pro messages where the rendered page said 10; re-read on 21 October 2026, that file has been aligned at 10 Pro messages and 3 Deep Searches a month, and it describes the student discount as 40% off for 12 months with a verified .edu or student email. The unit that matters is Deep reviews rather than seats. Correction: our earlier reading, which we could not confirm at the time, put Pro at about $15 a month or roughly $10 annually. The paid amounts are rendered in the browser from Stripe and could not be re-read on 21 October 2026 without one, so the dollar figures above dated from 28 September. Re-read 30 November 2026 in a rendered browser on both tabs: all four paid amounts are unchanged, and the annual tab now spells out the saving, 'Saving $96/yr' on Pro and 'Saving $240/yr' on Deep, which matches twelve monthly payments ($240 and $780) against the annual price. What changed is how API and MCP use is described: on 28 September the page gave Pro 500 uses with paid overage up to 1,000 and Deep 2,000 uses up to 10,000; on 30 November it gives Free 'API & MCP usage to try it out', Pro '5x' and Deep '20x' usage with no absolute count, and the MCP rate-limit table in llms-full.txt now says the same ('Enough to try it out', '5x usage', '20x usage', Teams '5x usage'). That file still gives the per-search paper cap: 300 on Free, Pro and Teams, 750 on Deep, 1,000 on Enterprise, with every 100 papers counted as one search.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1357,19 +1357,27 @@
      "evidence_excerpt": "Team and Enterprise carry no amount on the page; the vendor's machine-readable pricing file puts Team at up to 200 seats with 50 Deep searches per seat and Enterprise on contract, and on 28 September…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-28"
+     "verified_at": "2026-11-30"
+    },
+    {
+     "flag": "usage_metered",
+     "evidence": "What changed is how API and MCP use is described: on 28 September the page gave Pro 500 uses with paid overage up to 1,000 and Deep 2,000 uses up to 10,000; on 30 November it gives Free 'API & MCP usage to try it out', Pro '5x' and Deep '20x' usage with no absolute count, and the MCP rate-limit table in llms-full.txt now says the same ('Enough to try it out', '5x usage', '20x usage', Teams '5x usage').",
+     "evidence_excerpt": "What changed is how API and MCP use is described: on 28 September the page gave Pro 500 uses with paid overage up to 1,000 and Deep 2,000 uses up to 10,000; on 30 November it gives Free 'API & MCP us…",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 28 September 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month.",
+     "evidence": "(re-verified 28 September and 30 November 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-28"
+     "verified_at": "2026-11-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-28",
+   "price_verified_at": "2026-11-30",
    "first_observed_at": null
   },
   {
@@ -2239,6 +2247,14 @@
     {
      "flag": "usage_metered",
      "evidence": "On Monthly, Premium, Ultra and Professional each show a 3-Days Trial at $1 (1,000 credits), $2 (2,000) and $5 (5,000); Starter has no trial.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-25"
+    },
+    {
+     "flag": "renewal_jump",
+     "evidence": "In our test on 27 November 2026 the $2 Ultra trial was set to renew at $75 a month, not the $45 shown on the plans page.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
@@ -5030,7 +5046,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "Process Street publishes no prices. Re-verified 2026-08-17, 2026-09-30 and 2026-10-06: every tier on their pricing page, Startup included, shows Contact sales rather than a figure, and our monthly captures from July and August 2026 are byte-for-byte identical and contain no amount. What the page does publish are the limits. Startup is capped at 5 users and 10 guests, with 5,000 Data Set records, 10 automation apps, 100 automation actions a month and a public API limited to 50 calls a month. The page describes it as a simplified Pro plan for startups. Pro comes with a 14-day free trial that needs no credit card. Figures quoted elsewhere — roughly $100 a month for Startup, the $1,500 range for Pro, per-member rates around $12.50 to $15 — do not come from Process Street and we could not verify any of them. The FAQ on the same page adds one lever the plan cards do not show: discounts for registered non-profits, arranged through sales.",
+   "price_note": "Process Street publishes no prices. Re-verified 2026-08-17, 2026-09-30 and 2026-10-06: every tier on their pricing page, Startup included, shows Contact sales rather than a figure, and our monthly captures from July and August 2026 are byte-for-byte identical and contain no amount. What the page does publish are the limits. Startup is capped at 5 users and 10 guests, with 5,000 Data Set records, 10 automation apps, 100 automation actions a month and a public API limited to 50 calls a month. The page describes it as a simplified Pro plan for startups. Pro comes with a 14-day free trial that needs no credit card. Figures quoted elsewhere — roughly $100 a month for Startup, the $1,500 range for Pro, per-member rates around $12.50 to $15 — do not come from Process Street and we could not verify any of them. The FAQ on the same page adds one lever the plan cards do not show: discounts for registered non-profits, arranged through sales. Re-read 30 November 2026 in a rendered browser and in the served HTML: Startup, Pro and Enterprise all still end in 'Contact sales' with no amount; the limits are the same (Startup 5 users, 10 guests, 5,000 Data Set records, 10 automation apps, 100 automation actions, 50 public API calls; Pro up to 10,000 records), Pro still carries the 14-day free trial with no credit card, and the FAQ still limits Startup to businesses with fewer than 15 employees and under $2 million in revenue and offers non-profit discounts.",
    "flags": [
     {
      "flag": "quote_only",
@@ -5038,7 +5054,7 @@
      "evidence_excerpt": "Re-verified 2026-08-17, 2026-09-30 and 2026-10-06: every tier on their pricing page, Startup included, shows Contact sales rather than a figure, and our monthly captures from July and August 2026 are…",
      "source_url": "https://www.process.st/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-06"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "per_seat",
@@ -5046,11 +5062,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.process.st/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-06"
+     "verified_at": "2026-11-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-06",
+   "price_verified_at": "2026-11-30",
    "first_observed_at": null
   },
   {
