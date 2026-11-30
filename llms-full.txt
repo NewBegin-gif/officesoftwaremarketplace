@@ -933,8 +933,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Plansom
 - Review: https://officesoftwaremarketplace.com/plansom-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Plansom: The old /pricing URL returns 404, and still did when re-checked on 24 September 2026. The thing you cannot check is the price.
-- Price: No public price. plansom.com (read in a browser on 5 September 2026) has no pricing page, no pricing link in the navigation and no amount anywhere on the site; the only routes off the homepage are 'Create plan' and the app login.
+- Verdict: Plansom, Free Plan: $0, 'Full access, free forever. The price is now public, but what it buys is not fully spelled out.
+- Price: Read 30 November 2026 on plansom.com/pricing.html, both billing toggles, in a rendered browser and in the served HTML. Free Plan: $0, 'Full access, free forever.
 
 ## Plesk
 - Review: https://officesoftwaremarketplace.com/plesk-review.html
@@ -1323,7 +1323,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Velora
 - Review: https://officesoftwaremarketplace.com/velora-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Joinvelora.com (read in a browser on 5 September 2026) has no pricing page and no amount anywhere. Costs also stack per product and per contact count.
+- Verdict: Velora: Raisely Pro at US$119 a month or US$714 a year. Velora is three acquired products (Keela, Aplos, Raisely) being unified into one platform.
 - Price: (read 25 September 2026 on joinvelora.com, which has no pricing page, and on the pricing pages of the products it is built on) Quote-only. joinvelora.com (read in a browser on 5 September 2026) has no pricing page and no amount anywhere; every call to action is 'Talk to sales'.
 
 ## VideoScribe
