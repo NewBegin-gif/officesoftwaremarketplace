@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 237 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-11-30.
+> All 238 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-01.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -1132,7 +1132,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/smartsuite-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: SmartSuite, No free plan: a 14-day trial of Professional with no credit card. One gate comes before all of that.
-- Price: (re-verified 2026-11-16 and 2026-11-23 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with no credit card, and the page states there is no automatic charge when it ends. Team is $15 per seat a month billed annually, or $20 billed monthly, with a minimum of 3 billable users, 5,000 records per solution, 50GB of storage and a…
+- Price: (re-verified 2026-11-16, 2026-11-23 and 2026-11-30 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with no credit card, and the page states there is no automatic charge when it ends. Team is $15 per seat a month billed annually, or $20 billed monthly, with a minimum of 3 billable users, 5,000 records per solution, 50GB of storage…
 
 ## SMTP.com
 - Review: https://officesoftwaremarketplace.com/smtp-com-review.html
@@ -1168,7 +1168,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/sunsama-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Settings, Billing shows Sunsama Free Trial, 1 seat, 14 days remaining, and the upgrade page says Your trial ends Thursday, Dec 3.
 - Verdict: Sunsama: Pro costs $22 a month per person billed monthly, or $17 a month billed yearly ($204 a year), with unlimited usage and integrations.
-- Price: (re-read 19 and 23 November 2026 on sunsama.com/pricing and sunsama.com/llms.txt) Pro costs $22 a month per person billed monthly, or $17 a month billed yearly ($204 a year), with unlimited usage and integrations; Enterprise is quote-only. There is a 14-day free trial with no card required and no free plan after it.
+- Price: (re-read 19, 23 and 30 November 2026 on sunsama.com/pricing and sunsama.com/llms.txt) Pro costs $22 a month per person billed monthly, or $17 a month billed yearly ($204 a year), with unlimited usage and integrations; Enterprise is quote-only. There is a 14-day free trial with no card required and no free plan after it.
 
 ## SurveyMonkey
 - Review: https://officesoftwaremarketplace.com/surveymonkey-review.html
@@ -1265,6 +1265,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: A new account started at '0 projects' with a 'Free' label; the Inbox does not count as a project.
 - Verdict: Todoist: Pro $5 a month billed annually ($60 a year) or $7 billed monthly, with 300 personal projects, custom reminders. The free plan's 5-project cap.
 - Price: (re-verified 27 November 2026 on todoist.com/pricing, prices in USD, both billing cycles; every amount the same as on 25 September 2026) Free Beginner plan: 5 personal projects, 3 filter views, 5 MB uploads, one week of activity history and one automatic reminder per task. Pro $5 a month billed annually ($60 a year) or $7 billed monthly, with 300 personal projects, custom reminders, calendar layout, task…
+
+## Toggl
+- Review: https://officesoftwaremarketplace.com/toggl-review.html
+- Hands-on: tested by us on 2026-10-28. Measured 2026-10-28: Signing up at track.toggl.com put us in the new Toggl Focus app. After three onboarding screens a dialog said 'The whole product is unlocked for 31 days' and 'No credit card needed'; the pricing page we…
+- Verdict: Toggl: Free is $0 and the page calls it free forever. Toggl's honesty problem is the good kind: the free tier is so capable that many teams never need to pay.
+- Price: (re-verified 2026-09-09 and again 2026-10-01 on toggl.com/track/pricing, which now redirects to toggl.com/pricing) Free is $0 and the page calls it free forever; the pricing FAQ read 22 October 2026 sets its limit at up to 3 users. Starter is $9 per user a month billed annually and $12 monthly; Premium is $16 annually and $24 monthly; Enterprise is quoted.
 
 ## Top Echelon
 - Review: https://officesoftwaremarketplace.com/top-echelon-review.html

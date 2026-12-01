@@ -1444,6 +1444,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/todoist-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/todoist.svg\" width=\"340\" height=\"81\" alt=\"Todoist hands-on test by Office Software Marketplace, 20 Oct 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "toggl",
+  "name": "Toggl",
+  "review_url": "https://officesoftwaremarketplace.com/toggl-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/toggl.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#toggl",
+  "tested_on": "2026-10-28",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "1 not comparable · 1 not testable",
+   "Data export: file opened, re-import not tested"
+  ],
+  "alt": "Toggl hands-on test by Office Software Marketplace, 28 Oct 2026: Vendor claims checked 2; 1 not comparable · 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/toggl-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/toggl.svg\" width=\"340\" height=\"115\" alt=\"Toggl hands-on test by Office Software Marketplace, 28 Oct 2026: Vendor claims checked 2; 1 not comparable · 1 not testable; Data export: file opened, re-import not tested\"></a>"
+ },
+ {
   "slug": "top-echelon",
   "name": "Top Echelon",
   "review_url": "https://officesoftwaremarketplace.com/top-echelon-review.html",
