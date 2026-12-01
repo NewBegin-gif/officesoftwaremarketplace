@@ -668,7 +668,7 @@
    "entry_price": "$9.99",
    "entry_price_terms": "Premium, for individuals · billed monthly",
    "pricing_status": "public",
-   "price_note": "(corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, unlimited lead capture with email enrichment, and the AI Notetaker with notes from the last 30 days. Premium is $9.99 a month billed monthly or $7.33 billed annually, for up to five custom-branded cards without Blinq branding. A Pro plan for individuals now sits above it at $22.49 a month billed monthly or $16.58 billed annually, adding advanced enrichment with phone numbers, the unlimited AI Notetaker, CSV export, and MCP and API access. Business for teams is $6.99 per card a month billed monthly or $4.99 per card billed annually, from five cards, adding CRM sync, templates, the admin platform and team analytics; custom reporting sits on Enterprise, which is custom. Capturing leads no longer costs anything per lead: the help centre says capture and AI enrichment of captured leads are included, subject to fair use. What is charged is Campaigns, the workspace for one event, at $500 per campaign on pay as you go (help centre and Event Lead Capture page, read 24 November 2026; on 21 November the help centre said $750). The Event Lead Capture page now prices three event packages, each with unlimited lead capture and enrichment: Flex at $500 per event with Business seats billed separately; Launch at $2,999 a year for 5 events and 10 Business seats, then $500 per additional event and $4.99 a month per additional user; and Unlimited at $4,999 a year for unlimited events and 25 Business seats, then $4.99 a month per additional user. The pricing page sums that up as '$500 /event or $4,999 /unlimited'. Bulk enrichment of an uploaded list is priced case by case. The page advertises up to 30% off for annual billing; our own arithmetic gives 27% on Premium, 26% on Pro and 29% on Business. Note the individual plans cost more per person than the team plan: if there are five of you, the team tier is both cheaper per head and more capable.",
+   "price_note": "(corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, unlimited lead capture with email enrichment, and the AI Notetaker with notes from the last 30 days. Premium is $9.99 a month billed monthly or $7.33 billed annually, for up to five custom-branded cards without Blinq branding. A Pro plan for individuals now sits above it at $22.49 a month billed monthly or $16.58 billed annually, adding advanced enrichment with phone numbers, the unlimited AI Notetaker, CSV export, and MCP and API access. Business for teams is $6.99 per card a month billed monthly or $4.99 per card billed annually, from five cards, adding CRM sync, templates, the admin platform and team analytics; custom reporting sits on Enterprise, which is custom. Capturing leads no longer costs anything per lead: the help centre says capture and AI enrichment of captured leads are included, subject to fair use. What is charged is Campaigns, the workspace for one event, at $500 per campaign on pay as you go (help centre and Event Lead Capture page, read 24 November 2026; on 21 November the help centre said $750). The Event Lead Capture page now prices three event packages, each with unlimited lead capture and enrichment: Flex at $500 per event with Business seats billed separately; Launch at $2,999 a year for 5 events and 10 Business seats, then $500 per additional event and $4.99 a month per additional user; and Unlimited at $4,999 a year for unlimited events and 25 Business seats, then $4.99 a month per additional user. The pricing page sums that up as '$500 /event or $4,999 /unlimited'. Bulk enrichment of an uploaded list is priced case by case. The page advertises up to 30% off for annual billing; our own arithmetic gives 27% on Premium, 26% on Pro and 29% on Business. Note the individual plans cost more per person than the team plan: if there are five of you, the team tier is both cheaper per head and more capable. Re-read 1 December 2026 on blinq.me/pricing and the Event Lead Capture page: Premium $9.99 ($7.33 annually), Pro $22.49 ($16.58), Business $6.99 per card ($4.99 annually) from 5 cards, and the event packages (Flex $500 per event plus $4.99 a month per Business seat, Launch $2,999 a year, Unlimited $4,999 a year) are all unchanged. The plan buttons offer a 7-day free trial on Premium and Pro and a 30-day free trial on Business.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -676,7 +676,7 @@
      "evidence_excerpt": "The core product is honestly cheap: the cost that grows sits in events, at $500 per Campaign on pay as you go, or $2,999 a year for five events, on top of the Business seats (read 24 November 2026; t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "annual_lock",
@@ -684,7 +684,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "free_tier",
@@ -692,11 +692,11 @@
      "evidence_excerpt": "(corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, u…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-11-21"
   },
   {
@@ -1176,7 +1176,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Core, per user · per month, billed yearly",
    "pricing_status": "public",
-   "price_note": "(corrected 2026-11-21, read on clickup.com/pricing in a rendered browser) ClickUp has rebuilt its plan ladder since our 30 September reading. Free Forever stays at $0 with unlimited tasks, unlimited free members and 60MB of storage. The paid plans are now Core at $9 per user/month billed yearly (the card strikes through a regular price of $12), Business at $17 billed yearly (regular price $25), Enterprise on quote, and a new Max plan at $100 per user/month billed yearly (regular price $120). The page says yearly billing saves up to 33%; the month-to-month figures did not render when we switched the billing tab, so we do not quote them. AI now sits inside the paid plans instead of on top: Core carries a Brain² trial with 1,000 AI credits per user a month, Business 1,500, Enterprise 3,000 and Max 10,000, pooled across the Workspace, with extra credits at $10 per 10,000. An upgrade covers every member of the Workspace, and the refund window is 30 days. Re-read 24 November 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, the same pooled AI credits (1K, 1.5K, 3K and 10K per user) and extra credits at $10 per 10K; unchanged.",
+   "price_note": "(corrected 2026-11-21, read on clickup.com/pricing in a rendered browser) ClickUp has rebuilt its plan ladder since our 30 September reading. Free Forever stays at $0 with unlimited tasks, unlimited free members and 60MB of storage. The paid plans are now Core at $9 per user/month billed yearly (the card strikes through a regular price of $12), Business at $17 billed yearly (regular price $25), Enterprise on quote, and a new Max plan at $100 per user/month billed yearly (regular price $120). The page says yearly billing saves up to 33%; the month-to-month figures did not render when we switched the billing tab, so we do not quote them. AI now sits inside the paid plans instead of on top: Core carries a Brain² trial with 1,000 AI credits per user a month, Business 1,500, Enterprise 3,000 and Max 10,000, pooled across the Workspace, with extra credits at $10 per 10,000. An upgrade covers every member of the Workspace, and the refund window is 30 days. Re-read 24 November 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, the same pooled AI credits (1K, 1.5K, 3K and 10K per user) and extra credits at $10 per 10K; unchanged. Re-read 1 December 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, the pooled AI credits (1K, 1.5K, 3K and 10K per user), extra credits at $10 per 10K and the FAQ's full refund within 30 days are unchanged. The page still says yearly billing saves up to 33%; the month-to-month figures did not render in our reader, so that claim remains unchecked.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1184,7 +1184,7 @@
      "evidence_excerpt": "The paid plans are now Core at $9 per user/month billed yearly (the card strikes through a regular price of $12), Business at $17 billed yearly (regular price $25), Enterprise on quote, and a new Max…",
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "usage_metered",
@@ -1192,7 +1192,7 @@
      "evidence_excerpt": "AI now sits inside the paid plans instead of on top: Core carries a Brain² trial with 1,000 AI credits per user a month, Business 1,500, Enterprise 3,000 and Max 10,000, pooled across the Workspace, …",
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "free_tier",
@@ -1200,11 +1200,11 @@
      "evidence_excerpt": null,
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-11-21"
   },
   {
