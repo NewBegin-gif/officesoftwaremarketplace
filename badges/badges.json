@@ -1037,6 +1037,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/proton-drive-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/proton-drive.svg\" width=\"340\" height=\"115\" alt=\"Proton Drive hands-on test by Office Software Marketplace, 27 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: file opened, re-import not tested\"></a>"
  },
  {
+  "slug": "qoyod",
+  "name": "Qoyod",
+  "review_url": "https://officesoftwaremarketplace.com/qoyod-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/qoyod.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#qoyod",
+  "tested_on": "2026-12-01",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "2 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Qoyod hands-on test by Office Software Marketplace, 1 Dec 2026: Vendor claims checked 2; 2 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/qoyod-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/qoyod.svg\" width=\"340\" height=\"115\" alt=\"Qoyod hands-on test by Office Software Marketplace, 1 Dec 2026: Vendor claims checked 2; 2 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "quickbooks-uk",
   "name": "QuickBooks UK",
   "review_url": "https://officesoftwaremarketplace.com/quickbooks-uk-review.html",
