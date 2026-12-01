@@ -1342,7 +1342,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/wing-assistant-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Wing Assistant: General Virtual Assistant part-time is $699 a month for 80 hours and full-time $999 a month for 160 hours.
-- Price: (re-verified 2026-11-21 and 2026-11-24 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time and $999 full-time unchanged) (re-verified 2026-08-17 and again on 2026-09-28 against Wing's homepage plan cards and its machine-readable llms.txt; wingassistant.com/pricing/ itself now redirects to a call-booking page) This is a managed assistant service, not software. General Virtual Assistant…
+- Price: (price re-verified 2026-12-01 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time, $999 full-time, Executive Assistant $1,299 and Super Assistant $4,999 unchanged) (re-verified 2026-11-21 and 2026-11-24 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time and $999 full-time unchanged) (re-verified 2026-08-17 and again on 2026-09-28 against Wing's homepage plan…
 
 ## WiseStamp
 - Review: https://officesoftwaremarketplace.com/wisestamp-review.html
