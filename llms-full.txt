@@ -508,7 +508,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/freshservice-review.html
 - Hands-on: tested by us on 2026-10-08
 - Verdict: Freshservice: The page's own plan data still carries $139 annual and $167 monthly for it. The $19 headline rarely survives contact with a real deployment.
-- Price: (price re-verified 2026-11-24 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', Freddy AI Copilot $29 and Day Passes from $3 unchanged) (price re-verified 2026-11-21 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent and Enterprise 'Custom' unchanged) (price re-verified 2026-09-29 against…
+- Price: (price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 on annual billing, $35 in the plan data's monthly field; orchestration packs $250; MCP action packs $15; e-signature $90; project management $15; Business Agent $49; connector tasks $80) unchanged) (price re-verified…
 
 ## GCheck
 - Review: https://officesoftwaremarketplace.com/gcheck-review.html
