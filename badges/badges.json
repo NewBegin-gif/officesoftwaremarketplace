@@ -1492,6 +1492,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/top-echelon-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/top-echelon.svg\" width=\"340\" height=\"115\" alt=\"Top Echelon hands-on test by Office Software Marketplace, 31 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
+  "slug": "tradify",
+  "name": "Tradify",
+  "review_url": "https://officesoftwaremarketplace.com/tradify-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/tradify.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#tradify",
+  "tested_on": "2026-10-29",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "1 confirmed · 1 not testable",
+   "Data export: file opened, re-import tested"
+  ],
+  "alt": "Tradify hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: file opened, re-import tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/tradify-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/tradify.svg\" width=\"340\" height=\"115\" alt=\"Tradify hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: file opened, re-import tested\"></a>"
+ },
+ {
   "slug": "tresorit",
   "name": "Tresorit",
   "review_url": "https://officesoftwaremarketplace.com/tresorit-review.html",
