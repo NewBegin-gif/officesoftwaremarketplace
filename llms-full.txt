@@ -177,8 +177,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Bright Data
 - Review: https://officesoftwaremarketplace.com/bright-data-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Bright Data: The $2.50/GB rate the overview page leads with is the $1,999/month tier, not the entry price. The bigger honest note is compliance.
-- Price: Usage-based (re-verified 2026-10-02): residential proxies start at $4.00/GB with no commitment, against a struck-through $8 — the $2.50/GB rate the overview page leads with is the $1,999/month tier, not the entry price. The committed residential tiers read $3.50/GB at $499/month (141 GB included), $3.00/GB at $999 (332 GB) and $2.50/GB at $1,999 (798 GB).
+- Verdict: Bright Data: The site menu now lists Scraper APIs from $0.75/1k records against a struck $1, a rate the Scraper API pricing page itself does not show.
+- Price: (price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $2.50/GB at $499, $999 and $1,999 a month with 141, 332 and 798 GB included; the datacenter and ISP ladders; and the Scraper API at $1.50/1k records pay-as-you-go, 5K free records a month and the $499 Scale plan with 384,000…
 
 ## Browse.ai
 - Review: https://officesoftwaremarketplace.com/browse-ai-review.html
@@ -297,8 +297,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Database Mart
 - Review: https://officesoftwaremarketplace.com/database-mart-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Database Mart: Windows VPS, which includes the Microsoft licence, runs from $8.99 to $63.99 at regular monthly rates. Every server is in Dallas, Texas.
-- Price: (read 2026-11-25 on databasemart.com/pricing and its Black Friday page) Windows VPS, which includes the Microsoft licence, runs from $8.99 to $63.99 at regular monthly rates. Linux VPS starts at $2.99 a month for Express (2 cores, 4GB RAM, 60GB SSD).
+- Verdict: Database Mart: Express Plus Linux is marked 'save 35%' at $6.49 where we recorded $7.99. Database Mart is cheap partly because the hardware is older.
+- Price: (price re-verified 2026-12-02 on databasemart.com/pricing during the Cyber Monday sale, whose banner says up to 80% off: rows marked 'save N%' are sale prices, for example the Lite dedicated server at $19.60 against a regular $49, the Express GPU VPS at $11.60 against $29.00 and the A100 40GB server at $399.50 against $799. Unmarked rows that match our 25 November read: Express Linux VPS $2.99, Basic Plus Linux…
 
 ## Databox
 - Review: https://officesoftwaremarketplace.com/databox-review.html
@@ -454,7 +454,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/filevine-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Filevine, What the page does name now is a free way in: LOIS Explore, described as a free tier of LOIS for AI-powered legal research and drafting.
-- Price: (2026-08-29 to 2026-10-06, read on their own pricing page) No prices are shown. Their own wording: all packages are custom built for your team's needs.
+- Price: (re-verified 2026-12-02: filevine.com/pricing still says all packages are custom built and sends you to sales for a quote; LOIS Explore is still offered as the free way in with no credit card) (2026-08-29 to 2026-10-06, read on their own pricing page) No prices are shown. Their own wording: all packages are custom built for your team's needs.
 
 ## Finale Inventory
 - Review: https://officesoftwaremarketplace.com/finale-inventory-review.html
@@ -483,8 +483,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Flippa
 - Review: https://officesoftwaremarketplace.com/flippa-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Text we checked: "Entry $29". What we saw: The pricing page shows Entry at $29 for a sub-$10K asset with a 10% success fee. The term line was partly covered by the cookie banner and only the end of the…
-- Verdict: Flippa: From $50K it is $129, $399 or $699. The real cost is the success fee, and it's a flat bracket rate on the whole sale price, not marginal.
-- Price: (re-verified 2026-09-03 on their own pricing page, USD, and unchanged band by band on 2026-09-29) Sellers pay an upfront listing fee plus a success fee when the business sells, and BOTH change with the asking-price band. The success fee is 10% on every band up to $499.9K, then 9% from $500K, 8% from $1M, 7% from $5M, 6% from $10M and 5% at $50M+.
+- Verdict: Flippa: What changed is the $100K to $999.9K range. The real cost is the success fee, and it's a flat bracket rate on the whole sale price, not marginal.
+- Price: (price re-verified 2026-12-02 on flippa.com/pricing, band by band: the listing fees below $100K, every success-fee step and the buyer subscription at $49 a month or $490 a year are unchanged; the monthly card now shows 7 days free first. What changed is the $100K to $999.9K range, which now offers a seller-led sale for a one-time listing fee next to the broker route, described below.
 
 ## Forwardly
 - Review: https://officesoftwaremarketplace.com/forwardly-review.html
@@ -760,7 +760,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/motive-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Gomotive.com/pricing resolves to a lead-capture form at /get-in-touch/?id=pricing. A pricing page with a form where the prices should be.
-- Price: (2026-08-30 and 2026-10-04, read on their own pricing page) No prices are shown. gomotive.com/pricing resolves to a lead-capture form at /get-in-touch/?id=pricing — a four-step email capture before any figure appears, preceded by a geolocation prompt offering the UK site.
+- Price: (re-verified 2026-12-02: gomotive.com/pricing still redirects to the get-in-touch lead form and publishes no price) (2026-08-30 and 2026-10-04, read on their own pricing page) No prices are shown. gomotive.com/pricing resolves to a lead-capture form at /get-in-touch/?id=pricing — a four-step email capture before any figure appears, preceded by a geolocation prompt offering the UK site.
 
 ## Murf
 - Review: https://officesoftwaremarketplace.com/murf-review.html
@@ -1400,7 +1400,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## xTiles
 - Review: https://officesoftwaremarketplace.com/xtiles-review.html
-- Hands-on: tested by us on 2026-10-21. Measured 2026-10-21: Sign-up runs through a required questionnaire for 'Daily Brief by xTiles' and three 'Your stack' steps that each need a choice; going straight to the workspace sent us back. 'I don't need a daily brief' is…
+- Hands-on: tested by us on 2026-12-02. Measured 2026-12-02: Sign-up runs through a required questionnaire for 'Daily Brief by xTiles' and three 'Your stack' steps that each need a choice; going straight to the workspace sent us back. 'I don't need a daily brief' is…
 - Verdict: xTiles: Plus at $19 or $12.42 and Pro at $35 or $24.92 per user are unchanged. Only annual Plus can be upgraded to Pro with a credit for what you paid.
 - Price: (re-read 2026-11-22 in a headless browser in both billing views: Plus at $19 or $12.42 and Pro at $35 or $24.92 per user are unchanged. The Pro card lists the two onboarding sessions only in the annual view.
 
