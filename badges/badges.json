@@ -1694,5 +1694,21 @@
   ],
   "alt": "zastech hands-on test by Office Software Marketplace, 18 Nov 2026: Vendor claims checked 13; 6 confirmed · 1 not comparable · 6 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/zastech-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/zastech.svg\" width=\"340\" height=\"115\" alt=\"zastech hands-on test by Office Software Marketplace, 18 Nov 2026: Vendor claims checked 13; 6 confirmed · 1 not comparable · 6 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "zenfolio",
+  "name": "Zenfolio",
+  "review_url": "https://officesoftwaremarketplace.com/zenfolio-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/zenfolio.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#zenfolio",
+  "tested_on": "2026-12-02",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Zenfolio hands-on test by Office Software Marketplace, 2 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/zenfolio-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/zenfolio.svg\" width=\"340\" height=\"115\" alt=\"Zenfolio hands-on test by Office Software Marketplace, 2 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
  }
 ]
