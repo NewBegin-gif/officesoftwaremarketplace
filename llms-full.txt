@@ -255,7 +255,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## CloudTask
 - Review: https://officesoftwaremarketplace.com/cloudtask-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: CloudTask: Two hiring models, both published, plus one deposit. The $299 is the honest part and also the small part.
+- Verdict: CloudTask: Two hiring models, both published, plus a deposit per hire. The $299 is the honest part and also the small part.
 - Price: (re-verified 2026-12-03, read on their own pricing page and FAQ) Two hiring models, both published, plus a deposit per hire. A $299 deposit starts the search, and it is charged per hire: asked “Do you charge a monthly platform fee?” the pricing page FAQ answers “No.
 
 ## Cloudways
