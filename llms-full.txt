@@ -1408,7 +1408,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/xero-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Xero: The standard monthly prices are now Early $27 (was $25), Growing $59 (was $55) and Established $97 (was $90). Read the second number, not the first.
-- Price: (re-verified 2026-10-09 in a browser render of their own US pricing page) The 1 October price increase the page announced in September has happened. The standard monthly prices are now Early $27 (was $25), Growing $59 (was $55) and Established $97 (was $90).
+- Price: (re-verified 2026-12-03 on xero.com/us/pricing-plans, every amount unchanged; earlier reading: re-verified 2026-10-09 in a browser render of their own US pricing page) The 1 October price increase the page announced in September has happened. The standard monthly prices are now Early $27 (was $25), Growing $59 (was $55) and Established $97 (was $90).
 
 ## xTiles
 - Review: https://officesoftwaremarketplace.com/xtiles-review.html
