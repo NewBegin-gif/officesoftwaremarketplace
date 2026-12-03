@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 265 Office, Finance and HR Tools, With Sources (data)",
+  "title": "Cost Traps in 266 Office, Finance and HR Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 265,
-  "flags": 441,
+  "tools": 266,
+  "flags": 442,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -6665,7 +6665,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(re-verified 2026-10-09 on the vendor's own pricing page; USD per user/month billed annually, excluding tax) The line-up was rebuilt after our July reading and now starts at free; nothing on it moved between 18 August and 9 October 2026. Free is $0 forever with no credit card, Pro $5 (billed annually at $60), Business $10 (billed annually at $120), Enterprise quoted. Annual billing gives two months free. Monthly billing is $6 per user for Pro or $12 per user for Business. The free plan is real but deliberately narrow: 5 active snippets out of an unlimited library, one snippet swap every two weeks, 3 teams, 5 team members and no snippet activity history at all. That history — what lets you see changes and restore deleted snippets — is 24 hours on Pro, 7 days on Business and unlimited only on Enterprise. Team members stay capped at 5 on Free and Pro; unlimited members start on Business, which is also the first tier with single sign-on (Google SSO on Business, all providers plus SCIM on Enterprise). New accounts get a 30-day preview of the paid features; when it ends the account moves to Free automatically, all Snippets are kept and 5 stay active. The pricing note for international customers, readable on 9 October 2026, says the USD prices exclude tax, that buyers in VAT or GST countries including the EU, UK and Australia may see an estimated 20% increase, and that the total is converted to local currency by Paddle at checkout.",
+   "price_note": "(re-verified 2026-12-03 on textexpander.com/pricing and its FAQ, every amount unchanged; earlier reading: re-verified 2026-10-09 on the vendor's own pricing page; USD per user/month billed annually, excluding tax) The line-up was rebuilt after our July reading and now starts at free; nothing on it moved between 18 August and 9 October 2026. Free is $0 forever with no credit card, Pro $5 (billed annually at $60), Business $10 (billed annually at $120), Enterprise quoted. Annual billing gives two months free. Monthly billing is $6 per user for Pro or $12 per user for Business. The free plan is real but deliberately narrow: 5 active snippets out of an unlimited library, one snippet swap every two weeks, 3 teams, 5 team members and no snippet activity history at all. That history — what lets you see changes and restore deleted snippets — is 24 hours on Pro, 7 days on Business and unlimited only on Enterprise. Team members stay capped at 5 on Free and Pro; unlimited members start on Business, which is also the first tier with single sign-on (Google SSO on Business, all providers plus SCIM on Enterprise). New accounts get a 30-day preview of the paid features; when it ends the account moves to Free automatically, all Snippets are kept and 5 stay active. The pricing note for international customers, readable on 9 October 2026, says the USD prices exclude tax, that buyers in VAT or GST countries including the EU, UK and Australia may see an estimated 20% increase, and that the total is converted to local currency by Paddle at checkout. Re-read on 3 December 2026: the pricing FAQ still gives Pro at $5 and Business at $10 per user per month billed annually ($60 and $120 a year), with monthly billing also available, the Free plan at 5 active Snippets and 5 team members, and the 30-day preview of paid features; the USD prices still exclude tax. The comparison table now lists a row for MCP access for AI agents; which plans include it did not survive our text reading, so we do not state it.",
    "flags": [
     {
      "flag": "per_seat",
@@ -6673,7 +6673,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "annual_lock",
@@ -6681,7 +6681,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -6689,12 +6689,12 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
-   "first_observed_at": "2026-10-09"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "TheTop",
@@ -7715,6 +7715,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-27",
    "first_observed_at": "2026-11-27"
+  },
+  {
+   "name": "Zenfolio",
+   "category": "Operations & Workflow",
+   "domain": "zenfolio.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/zenfolio-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "€6",
+   "entry_price_terms": "Basic · Basic EUR 6 a month billed yearly (regular EUR 9)…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-03 on zenfolio.com/pricing, European Union prices in EUR per month, billed yearly; the page shows a regular price next to each promotional price) Basic: EUR 6 (regular EUR 9), 15 GB, about 4,500 photos, 500 text messages a month, unlimited client galleries, favorites and comments. Professional: EUR 10.50 (regular EUR 20), 150 GB, about 60,000 photos, 2,500 text messages a month, selling digitals and prints, branded store, lab fulfilment. Advanced: EUR 20 (regular EUR 36), unlimited JPEG and 150 GB video, 4K, 5,000 text messages a month, bookings included. Booking and scheduling: EUR 10 a month extra on Basic and Professional. AI culling (PhotoRefine): EUR 7 a month extra on Basic and Professional. A 14-day trial is offered.",
+   "flags": [
+    {
+     "flag": "renewal_jump",
+     "evidence": "(read 2026-12-03 on zenfolio.com/pricing, European Union prices in EUR per month, billed yearly; the page shows a regular price next to each promotional price) Basic: EUR 6 (regular EUR 9), 15 GB, about 4,500 photos, 500 text messages a month, unlimited client galleries, favorites and comments.",
+     "evidence_excerpt": "(read 2026-12-03 on zenfolio.com/pricing, European Union prices in EUR per month, billed yearly; the page shows a regular price next to each promotional price) Basic: EUR 6 (regular EUR 9), 15 GB, ab…",
+     "source_url": "https://zenfolio.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Zenind",

@@ -1258,7 +1258,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/textexpander-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: TextExpander: Free is $0 forever with no credit card, Pro $5 (billed annually at $60), Business $10 (billed annually at $120), Enterprise quoted.
-- Price: (re-verified 2026-10-09 on the vendor's own pricing page; USD per user/month billed annually, excluding tax) The line-up was rebuilt after our July reading and now starts at free; nothing on it moved between 18 August and 9 October 2026. Free is $0 forever with no credit card, Pro $5 (billed annually at $60), Business $10 (billed annually at $120), Enterprise quoted.
+- Price: (re-verified 2026-12-03 on textexpander.com/pricing and its FAQ, every amount unchanged; earlier reading: re-verified 2026-10-09 on the vendor's own pricing page; USD per user/month billed annually, excluding tax) The line-up was rebuilt after our July reading and now starts at free; nothing on it moved between 18 August and 9 October 2026. Free is $0 forever with no credit card, Pro $5 (billed annually at $60),…
 
 ## TheTop
 - Review: https://officesoftwaremarketplace.com/thetop-review.html
