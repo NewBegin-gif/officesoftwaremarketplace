@@ -96,6 +96,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/atto-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/atto.svg\" width=\"340\" height=\"98\" alt=\"Atto hands-on test by Office Software Marketplace, 23 Oct 2026: Vendor claims checked 1; 1 not comparable\"></a>"
  },
  {
+  "slug": "backlog",
+  "name": "Backlog",
+  "review_url": "https://officesoftwaremarketplace.com/backlog-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/backlog.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#backlog",
+  "tested_on": "2026-12-02",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Backlog hands-on test by Office Software Marketplace, 2 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/backlog-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/backlog.svg\" width=\"340\" height=\"115\" alt=\"Backlog hands-on test by Office Software Marketplace, 2 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "backupmaster",
   "name": "BackupMaster",
   "review_url": "https://officesoftwaremarketplace.com/backupmaster-review.html",
@@ -689,6 +705,22 @@
   ],
   "alt": "InVideo hands-on test by Office Software Marketplace, 22 Nov 2026: No claim or export checks recorded",
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/invideo-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/invideo.svg\" width=\"340\" height=\"81\" alt=\"InVideo hands-on test by Office Software Marketplace, 22 Nov 2026: No claim or export checks recorded\"></a>"
+ },
+ {
+  "slug": "jobber",
+  "name": "Jobber",
+  "review_url": "https://officesoftwaremarketplace.com/jobber-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/jobber.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#jobber",
+  "tested_on": "2026-12-02",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Jobber hands-on test by Office Software Marketplace, 2 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/jobber-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/jobber.svg\" width=\"340\" height=\"115\" alt=\"Jobber hands-on test by Office Software Marketplace, 2 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "joiin",
