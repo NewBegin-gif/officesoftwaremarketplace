@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 263 Office, Finance and HR Tools, With Sources (data)",
+  "title": "Cost Traps in 265 Office, Finance and HR Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 263,
-  "flags": 437,
+  "tools": 265,
+  "flags": 440,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -477,6 +477,38 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-19",
    "first_observed_at": "2026-09-24"
+  },
+  {
+   "name": "Backlog",
+   "category": "Operations & Workflow",
+   "domain": "backlog.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/backlog-review/",
+   "from_price_usd_mo": 35.0,
+   "entry_price": "$35",
+   "entry_price_terms": "Starter · Starter $35 a month billed monthly on nulab.com/pricing/backlog, read…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent) Free: $0, up to 10 users, 1 project, 100 MB storage, Git and Subversion, Board. Starter: $35, up to 30 users, 5 projects, 1 GB, subtasks. Standard: $100, unlimited users, 100 projects, 30 GB, Gantt chart with 6-month view, burndown chart, issue templates. Premium: $175, unlimited users and projects, 100 GB, AI assistant, unlimited Gantt view, cross-project Gantt, custom fields, dedicated support. Enterprise: on request. AI credit packages: Light $60 a month for 2,000 credits, Basic $130 for 5,000, Advanced $210 for 9,000.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "AI credit packages: Light $60 a month for 2,000 credits, Basic $130 for 5,000, Advanced $210 for 9,000.",
+     "evidence_excerpt": null,
+     "source_url": "https://nulab.com/pricing/backlog/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent) Free: $0, up to 10 users, 1 project, 100 MB storage, Git and Subversion, Board.",
+     "evidence_excerpt": null,
+     "source_url": "https://nulab.com/pricing/backlog/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "BackupMaster",
@@ -3505,6 +3537,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-09-25",
    "first_observed_at": "2026-09-25"
+  },
+  {
+   "name": "Jobber",
+   "category": "Operations & Workflow",
+   "domain": "getjobber.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/jobber-review/",
+   "from_price_usd_mo": 29.0,
+   "entry_price": "$29",
+   "entry_price_terms": "Core · Core $29 a month billed yearly ($49 billed monthly) for 1 user…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-02 on getjobber.com/pricing in a real browser, USD per month, each plan for 1 user; the site blocked a later automated re-read) Core: $29 billed yearly, $49 billed monthly; online booking, quotes, invoices, website. Connect: $99 billed yearly, $139 billed monthly; adds automatic reminders, online payments, checklists. Grow: $149 billed yearly, $199 billed monthly; adds rich quotes, time tracking, job costing, text messages, workflows. Add-ons: Marketing Tools $99 a month, Receptionist $99 a month. A 14-day free trial is offered and the page says no credit card is required.",
+   "flags": [
+    {
+     "flag": "addons_extra",
+     "evidence": "Add-ons: Marketing Tools $99 a month, Receptionist $99 a month.",
+     "evidence_excerpt": null,
+     "source_url": "https://getjobber.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-02"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-02",
+   "first_observed_at": "2026-12-02"
   },
   {
    "name": "Joiin",
