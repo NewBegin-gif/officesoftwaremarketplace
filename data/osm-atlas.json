@@ -2601,7 +2601,7 @@
    "entry_price": "$23",
    "entry_price_terms": "Lite · per month at the REGULAR rate",
    "pricing_status": "public",
-   "price_note": "(read 29 November 2026 on freshbooks.com/pricing) The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. The promotion in front of them keeps changing. On 29 November the page leads with a 'Limited-time Black Friday deal': 90% off for four months on every tier, so Lite $2.30, Plus $4.30 and Premium $7.00 a month ('Was $23.00 | Save $82.80', 'Save $154.80' and 'Save $252.00', which is exactly four months of the difference), plus FreshBooks Payroll free for four months, 'a $160 savings value'. The countdown in the page's campaign data runs to 3 December 2026. In October Lite was $1 a month for the first year and Plus and Premium were 80% off for three months; in August and September every tier was 90% off for three months. Lite allows 5 billable clients, Plus 50, Premium unlimited. Select is quote-only. Team members are $11 a month each on every tier, with 2 included on Select. Two add-ons sit in the fine print: Advanced Payments $20 a month (included on Select) and Payroll $40 a month plus $6 per user. A Yearly toggle marked 'Extra 10% Off' sits above the cards; the page data puts Lite at $248.40 a year on that setting, which is 10% off twelve regular months. Separately, there is a 30-day free trial with no credit card, and FreshBooks promises a full refund if you contact them within 30 days of purchase.",
+   "price_note": "(re-read 4 December 2026 on freshbooks.com/pricing; earlier reading 29 November 2026) The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. The promotion in front of them keeps changing. On 4 December 2026 the page leads with 'End 2026 with a gift from FreshBooks': 80% off for three months on every tier, so Lite $4.60, Plus $8.60 and Premium $14.00 a month ('Was $23.00 | Save $55.20', 'Save $103.20' and 'Save $168.00', which is exactly three months of the difference). The page data dates this campaign from 2 December 2026 to 6 January 2027, with no countdown shown. With the Yearly toggle the same campaign prints $198.72, $371.52 and $604.80 for the first year ('Was $276.00', '$516.00', '$840.00'), which is the 10% yearly discount applied on top of three discounted months. It replaced a Black Friday deal read on 29 November (90% off for four months, $2.30, $4.30 and $7.00, plus Payroll free for four months, ending 3 December); the Payroll bonus is not on the page now. In October Lite was $1 a month for the first year and Plus and Premium were 80% off for three months; in August and September every tier was 90% off for three months. Lite allows 5 billable clients, Plus 50, Premium unlimited. Select is quote-only. Team members are $11 a month each on every tier, with 2 included on Select. Two add-ons sit in the fine print: Advanced Payments $20 a month (included on Select) and Payroll $40 a month plus $6 per user. A Yearly toggle marked 'Extra 10% Off' sits above the cards; the page data puts Lite at $248.40 a year on that setting, which is 10% off twelve regular months. Separately, there is a 30-day free trial with no credit card, and FreshBooks promises a full refund if you contact them within 30 days of purchase.",
    "flags": [
     {
      "flag": "per_seat",
@@ -2609,15 +2609,15 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "renewal_jump",
-     "evidence": "The promotional rates end: on 29 November 2026 the page shows 90% off for four months (Lite $2.30, Plus $4.30, Premium $7 a month), after which you pay $23, $43 or $70.",
+     "evidence": "The promotional rates end: on 4 December 2026 the page shows 80% off for three months (Lite $4.60, Plus $8.60, Premium $14 a month), after which you pay $23, $43 or $70.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "addons_extra",
@@ -2625,11 +2625,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-29",
+   "price_verified_at": "2026-12-04",
    "first_observed_at": null
   },
   {
@@ -5534,7 +5534,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(read 2026-10-10 on samsara.com/pricing and samsara.com/resources/plans, US site) No prices are shown. The pricing page opens a form that first asks how many vehicles or assets you have (1-5, 6-29, 30-499, 500-4,999 or 5,000+) and prints no figure. The Pricing and Plans page names seven packages: Safety Premier and Safety Enterprise, Telematics Premier and Telematics Enterprise, Standard Visibility and Advanced Tracking for trailers and equipment, and the Fleet Application Suite. Every one of them ends in a Get pricing button; none carries a per-vehicle rate, a hardware cost or a contract length.",
+   "price_note": "(re-verified 2026-12-04 on samsara.com/pricing and samsara.com/resources/plans, every amount we could read unchanged; earlier reading: read 2026-10-10 on samsara.com/pricing and samsara.com/resources/plans, US site) No prices are shown. The pricing page opens a form that first asks how many vehicles or assets you have (1-5, 6-29, 30-499, 500-4,999 or 5,000+) and prints no figure. The Pricing and Plans page names seven packages: Safety Premier and Safety Enterprise, Telematics Premier and Telematics Enterprise, Standard Visibility and Advanced Tracking for trailers and equipment, and the Fleet Application Suite. Every one of them ends in a Get pricing button; none carries a per-vehicle rate, a hardware cost or a contract length. Re-read on 4 December 2026: still no price anywhere. The pricing page opens the same fleet-size question (1-5, 6-29, 30-499, 500-4,999 or 5,000+), and the plans page lists the same seven packages, each with a Get pricing button and no amount.",
    "flags": [
     {
      "flag": "quote_only",
@@ -5542,12 +5542,12 @@
      "evidence_excerpt": null,
      "source_url": "https://www.samsara.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-10",
-   "first_observed_at": "2026-10-10"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "SaneBox",
@@ -5724,20 +5724,20 @@
    "entry_price": "$97",
    "entry_price_terms": "per year, or $9/mo (50 digital scans/mo)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 Aug 2026, allowances and overage rates changed) Four plans, each quoted both yearly and monthly: Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users, 3 years of digital scan storage); Pro $297/yr or $29/mo (250 digital scans/mo, 50 paper scans/mo, 1 Magic Envelope per quarter, Gmail receipt sync, QuickBooks Online/Xero, 5 users); Plus $797/yr or $79/mo (1,000 digital scans/mo, 150 paper scans/mo, 1 Magic Envelope/mo, 10 users); Paper Plus $1,997/yr or $179/mo (5,000 digital scans/mo, 300 paper scans/mo, 2 envelopes/mo, 10 users). Pro and up store digital scans 'forever (while your account is active)'. Overages by tier: $0.19/$0.09/$0.09/$0.07 per digital scan, $2.00/$0.97/$0.87/$0.77 per paper scan, $9 per extra envelope. Unlimited mileage tracking on every plan. The page labels the yearly saving 11%, 17% and 19%; recomputed against twelve monthly payments it is 10.2% on Starter ($97 against $108), 14.7% on Pro ($297 against $348), 15.9% on Plus ($797 against $948) and 7.0% on Paper Plus ($1,997 against $2,148) -- the page's figures are how much more monthly costs, not how much yearly saves. On 11 October 2026 the page also showed a banner reading 'Your 25% off for 3 months is locked in', without printed terms. A 30-day money-back guarantee rather than a free trial -- the card is charged at signup, and the vendor asks you not to claim the refund once a Magic Envelope has shipped.",
+   "price_note": "(re-verified 2026-12-04 on shoeboxed.com/pricing, every amount we could read unchanged; earlier reading: price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 Aug 2026, allowances and overage rates changed) Four plans, each quoted both yearly and monthly: Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users, 3 years of digital scan storage); Pro $297/yr or $29/mo (250 digital scans/mo, 50 paper scans/mo, 1 Magic Envelope per quarter, Gmail receipt sync, QuickBooks Online/Xero, 5 users); Plus $797/yr or $79/mo (1,000 digital scans/mo, 150 paper scans/mo, 1 Magic Envelope/mo, 10 users); Paper Plus $1,997/yr or $179/mo (5,000 digital scans/mo, 300 paper scans/mo, 2 envelopes/mo, 10 users). Pro and up store digital scans 'forever (while your account is active)'. Overages by tier: $0.19/$0.09/$0.09/$0.07 per digital scan, $2.00/$0.97/$0.87/$0.77 per paper scan, $9 per extra envelope. Unlimited mileage tracking on every plan. The page labels the yearly saving 11%, 17% and 19%; recomputed against twelve monthly payments it is 10.2% on Starter ($97 against $108), 14.7% on Pro ($297 against $348), 15.9% on Plus ($797 against $948) and 7.0% on Paper Plus ($1,997 against $2,148) -- the page's figures are how much more monthly costs, not how much yearly saves. On 11 October 2026 the page also showed a banner reading 'Your 25% off for 3 months is locked in', without printed terms. A 30-day money-back guarantee rather than a free trial -- the card is charged at signup, and the vendor asks you not to claim the refund once a Magic Envelope has shipped. Re-read on 4 December 2026: all four plans, the yearly and monthly prices, the scan and envelope allowances, the user counts and the overage rates are unchanged, and the page still labels the yearly savings 11%, 17% and 19%. The 30-day money-back guarantee and the request not to claim it once a Magic Envelope has shipped also stand. On that date the page showed two banners without printed terms, \"Your 25% off for 3 months is locked in\" and \"Your 10% off from your friend is saved\", and the yearly toggle reads \"Save an additional 11%+\".",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 Aug 2026, allowances and overage rates changed) Four plans, each quoted both yearly and monthly: Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users, 3 years of digital scan storage); Pro $297/yr or $29/mo (250 digital scans/mo, 50 paper scans/mo, 1 Magic Envelope per quarter, Gmail receipt sync, QuickBooks Online/Xero, 5 users); Plus $797/yr or $79/mo (1,000 digital scans/mo, 150 paper scans/mo, 1 Magic Envelope/mo, 10 users); Paper Plus $1,997/yr or $179/mo (5,000 digital scans/mo, 300 paper scans/mo, 2 envelopes/mo, 10 users).",
-     "evidence_excerpt": "(price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 Aug 2026, allowances and overage rates changed) Four plans, each quoted both yearly and monthly: Starter…",
+     "evidence": "(re-verified 2026-12-04 on shoeboxed.com/pricing, every amount we could read unchanged; earlier reading: price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 Aug 2026, allowances and overage rates changed) Four plans, each quoted both yearly and monthly: Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users, 3 years of digital scan storage); Pro $297/yr or $29/mo (250 digital scans/mo, 50 paper scans/mo, 1 Magic Envelope per quarter, Gmail receipt sync, QuickBooks Online/Xero, 5 users); Plus $797/yr or $79/mo (1,000 digital scans/mo, 150 paper scans/mo, 1 Magic Envelope/mo, 10 users); Paper Plus $1,997/yr or $179/mo (5,000 digital scans/mo, 300 paper scans/mo, 2 envelopes/mo, 10 users).",
+     "evidence_excerpt": "(re-verified 2026-12-04 on shoeboxed.com/pricing, every amount we could read unchanged; earlier reading: price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-11"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-11",
-   "first_observed_at": "2026-10-11"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "Shopmonkey",

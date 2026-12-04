@@ -508,7 +508,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/freshbooks-review.html
 - Hands-on: tested by us on 2026-09-07
 - Verdict: FreshBooks, The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. People cost extra on top at $11 each.
-- Price: (read 29 November 2026 on freshbooks.com/pricing) The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. The promotion in front of them keeps changing.
+- Price: (re-read 4 December 2026 on freshbooks.com/pricing; earlier reading 29 November 2026) The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. The promotion in front of them keeps changing.
 
 ## Freshservice
 - Review: https://officesoftwaremarketplace.com/freshservice-review.html
@@ -1036,7 +1036,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/samsara-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Samsara: The Pricing and Plans page names seven packages. The pricing page asks how many vehicles you run and leads to a sales form.
-- Price: (read 2026-10-10 on samsara.com/pricing and samsara.com/resources/plans, US site) No prices are shown. The pricing page opens a form that first asks how many vehicles or assets you have (1-5, 6-29, 30-499, 500-4,999 or 5,000+) and prints no figure.
+- Price: (re-verified 2026-12-04 on samsara.com/pricing and samsara.com/resources/plans, every amount we could read unchanged; earlier reading: read 2026-10-10 on samsara.com/pricing and samsara.com/resources/plans, US site) No prices are shown. The pricing page opens a form that first asks how many vehicles or assets you have (1-5, 6-29, 30-499, 500-4,999 or 5,000+) and prints no figure.
 
 ## SaneBox
 - Review: https://officesoftwaremarketplace.com/sanebox-review.html
@@ -1078,7 +1078,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/shoeboxed-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Shoeboxed: Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users, 3 years of digital scan storage).
-- Price: (price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 Aug 2026, allowances and overage rates changed) Four plans, each quoted both yearly and monthly: Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users, 3 years of digital scan storage); Pro $297/yr or $29/mo (250 digital scans/mo, 50 paper scans/mo, 1 Magic Envelope per quarter,…
+- Price: (re-verified 2026-12-04 on shoeboxed.com/pricing, every amount we could read unchanged; earlier reading: price re-verified 2026-10-11 against the vendor's own pricing page; prices unchanged since 31 Aug 2026, allowances and overage rates changed) Four plans, each quoted both yearly and monthly: Starter $97/yr or $9/mo (50 digital scans/mo, 20 paper scans/yr, 1 Magic Envelope/yr, 3 users, 3 years of digital scan…
 
 ## Shopmonkey
 - Review: https://officesoftwaremarketplace.com/shopmonkey-review.html
