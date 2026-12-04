@@ -1540,6 +1540,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/tradify-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/tradify.svg\" width=\"340\" height=\"115\" alt=\"Tradify hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: file opened, re-import tested\"></a>"
  },
  {
+  "slug": "trainerize",
+  "name": "Trainerize",
+  "review_url": "https://officesoftwaremarketplace.com/trainerize-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/trainerize.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#trainerize",
+  "tested_on": "2026-10-30",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 3",
+   "2 confirmed · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Trainerize hands-on test by Office Software Marketplace, 30 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/trainerize-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/trainerize.svg\" width=\"340\" height=\"115\" alt=\"Trainerize hands-on test by Office Software Marketplace, 30 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "tresorit",
   "name": "Tresorit",
   "review_url": "https://officesoftwaremarketplace.com/tresorit-review.html",
