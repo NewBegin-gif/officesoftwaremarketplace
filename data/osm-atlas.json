@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 266,
-  "flags": 442,
+  "flags": 443,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -344,7 +344,7 @@
    "entry_price": "$79",
    "entry_price_terms": "Lite · billed monthly, as published for all three tiers",
    "pricing_status": "public",
-   "price_note": "(2026-10-13, read on their own pricing page and in their help centre) Three published tiers, billed monthly: Lite at $79/month, Core at $129 and Advanced at $229, plus a fourth Custom tier with tailored pricing aimed at organisations above $1 million in annual revenue. Advanced is framed as a quote rather than a checkout: the card reads \"Customized solutions start at $229/month\" and the button asks for a demo. A promotion was running when we re-read the page on 13 October 2026 — 50% off for three months with code FALL26, showing Lite at $39.50 and Core at $64.50 — and the footnote dates it: new customers only, ending 31 October. On 10 September the same FALL26 offer was dated to 30 September, and in August it ran as SUMMER26 to 31 August, so the deadline moves. What matters is still what you pay in month four. The trial is 15 days and takes no credit card. Lite and Core each include 2 users; Advanced includes 3. Aplos's help centre ('How to Manage Your Subscription', read 13 October 2026) adds what the plan cards leave out: all platform subscriptions include two users and further users cost $20 per month per user; the base subscription includes up to 500 contacts and the price rises $20 a month for each additional 1,000; and annual billing receives a 10% discount.",
+   "price_note": "(re-verified 2026-12-04 on aplos.com/pricing; earlier reading: 2026-10-13, read on their own pricing page and in their help centre) Three published tiers, billed monthly: Lite at $79/month, Core at $129 and Advanced at $229, plus a fourth Custom tier with tailored pricing aimed at organisations above $1 million in annual revenue. Advanced is framed as a quote rather than a checkout: the card reads \"Customized solutions start at $229/month\" and the button asks for a demo. A promotion was running when we re-read the page on 4 December 2026: 50% off for three months with code YEAREND26, showing Lite at $39.50 and Core at $64.50, new customers only, ending 31 December. On 13 October the same offer ran as FALL26 to 31 October, on 10 September to 30 September, and in August as SUMMER26 to 31 August, so the deadline moves. What matters is still what you pay in month four. The trial is 15 days and takes no credit card. On 4 December 2026 all three cards read \"Includes 2 Users\" (on 13 October the Advanced card read 3). Aplos's help centre ('How to Manage Your Subscription', read 13 October 2026) adds what the plan cards leave out: all platform subscriptions include two users and further users cost $20 per month per user; the base subscription includes up to 500 contacts and the price rises $20 a month for each additional 1,000; and annual billing receives a 10% discount. Re-read on 4 December 2026: Lite $79, Core $129 and Advanced from $229 a month, the 15-day trial without a card and the Custom tier for organisations above $1 million are unchanged; the Advanced card now says it suits organisations with 250K or more in annual revenue. The help-centre rules on users, contacts and annual billing were not re-read.",
    "flags": [
     {
      "flag": "per_seat",
@@ -352,7 +352,7 @@
      "evidence_excerpt": "Aplos's help centre ('How to Manage Your Subscription', read 13 October 2026) adds what the plan cards leave out: all platform subscriptions include two users and further users cost $20 per month per…",
      "source_url": "https://www.aplos.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "annual_lock",
@@ -360,12 +360,12 @@
      "evidence_excerpt": "Aplos's help centre ('How to Manage Your Subscription', read 13 October 2026) adds what the plan cards leave out: all platform subscriptions include two users and further users cost $20 per month per…",
      "source_url": "https://www.aplos.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
-   "first_observed_at": "2026-10-13"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "Arbor",
@@ -979,7 +979,7 @@
    "entry_price": "$42",
    "entry_price_terms": "per month (5 members)",
    "pricing_status": "public",
-   "price_note": "Standard $42/mo billed yearly or $50 month-to-month (5 members, 10 GB), Studio $67 or $80 (10 members, 25 GB), Premium $125 or $150 (25 members, 50 GB), plus a custom tier quoted as \"Let's talk\" — all with unlimited projects and unlimited client users; annual billing reads $500/$800/$1,500 a year (\"two months free\"), extra members $8 per user billed monthly or $6.60 billed annually ($80 a year each). Free trial; 60-day money-back guarantee; data export via CSV, XML and JSON on every plan. Prices in US dollars excluding applicable taxes (re-verified 13 October 2026 on bugherd.com/pricing; unchanged since our July read). MCP and auto-title generation sit in every plan, auto-tagging and similar task detection in Premium and up, all still marked beta.",
+   "price_note": "Standard $42/mo billed yearly or $50 month-to-month (5 members, 10 GB), Studio $67 or $80 (10 members, 25 GB), Premium $125 or $150 (25 members, 50 GB), plus a custom tier quoted as \"Let's talk\" — all with unlimited projects and unlimited client users; annual billing reads $500/$800/$1,500 a year (\"two months free\"), extra members $8 per user billed monthly or $6.60 billed annually ($80 a year each). Free trial; 60-day money-back guarantee; data export via CSV, XML and JSON on every plan. Prices in US dollars excluding applicable taxes (re-verified 4 December 2026 on bugherd.com/pricing, every amount unchanged since our July read; previously re-verified 13 October 2026). MCP and auto-title generation sit in every plan, auto-tagging and similar task detection in Premium and up, all still marked beta. Re-read on 4 December 2026: Standard, Studio and Premium at $50, $80 and $150 a month or $42, $67 and $125 billed yearly ($500, $800 and $1,500 a year), 5, 10 and 25 members, extra members at $8 a month or $6.60 billed annually ($80 a year), the 60-day money-back guarantee and export via CSV, XML and JSON are unchanged. The Standard card now also lists suggested text edits and video feedback.",
    "flags": [
     {
      "flag": "per_seat",
@@ -987,7 +987,7 @@
      "evidence_excerpt": "Standard $42/mo billed yearly or $50 month-to-month (5 members, 10 GB), Studio $67 or $80 (10 members, 25 GB), Premium $125 or $150 (25 members, 50 GB), plus a custom tier quoted as \"Let's talk\" — al…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "annual_lock",
@@ -995,11 +995,11 @@
      "evidence_excerpt": "Standard $42/mo billed yearly or $50 month-to-month (5 members, 10 GB), Studio $67 or $80 (10 members, 25 GB), Premium $125 or $150 (25 members, 50 GB), plus a custom tier quoted as \"Let's talk\" — al…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-04",
    "first_observed_at": null
   },
   {
@@ -5748,20 +5748,20 @@
    "entry_price": "$215",
    "entry_price_terms": "Basic · per month billed annually, 3 user licences",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-11 on shopmonkey.io/pricing, USD) Three published plans for auto repair shops and a Multi-Shop plan on quote. Billed annually, which the page says saves up to 10%: Basic $215 a month, Clever $359, Genius $449. Billed monthly: $239, $399 and $499. Basic includes 3 user licences, Clever 4 and Genius 5, and each additional user is $20 a month on all three. Basic covers two-way text and email, unlimited estimates and invoices, a calendar with automated reminders, 2 digital vehicle inspection templates, electronic signatures, integrated payments, parts lookup and ordering and the mobile app. Clever adds a customisable workflow, unlimited inspections, labor guides, inventory management, purchase orders, time clock tracking and the built-in QuickBooks Online and ALLDATA integrations. Genius adds a Google reviews manager, diagrams and procedures, automated estimate follow-ups, inactive work orders, a coupons manager, audit logs and what the page calls the lowest payment rates. A one-time $500 data migration fee applies. The card reader is $299 plus $10 a month per device, with a further $10 a month per device for cellular, and online and in-person payment fees are listed as 'Call for Pricing' on every plan. QuickBooks Desktop integration is an additional fee. Paid add-ons for any plan: CRM Essentials and Bookkeeping at $314 a month each billed annually ($349 monthly), Accounting at $89 ($99), and Heavy Duty on custom pricing. Every plan button on the page leads to a demo request; there is no self-serve signup or free trial on the pricing page.",
+   "price_note": "(re-verified 2026-12-04 on shopmonkey.io/pricing; earlier reading: read 2026-10-11 on shopmonkey.io/pricing, USD) Three published plans for auto repair shops and a Multi-Shop plan on quote. Billed annually, which the page says saves up to 10%: Basic $215 a month, Clever $359, Genius $449. Billed monthly: $239, $399 and $499. Basic includes 3 user licences, Clever 4 and Genius 5, and each additional user is $20 a month on all three. Basic covers two-way text and email, unlimited estimates and invoices, a calendar with automated reminders, 2 digital vehicle inspection templates, electronic signatures, integrated payments, parts lookup and ordering and the mobile app. Clever adds a customisable workflow, unlimited inspections, labor guides, inventory management, purchase orders, time clock tracking and the built-in QuickBooks Online and ALLDATA integrations. Genius adds a Google reviews manager, diagrams and procedures, automated estimate follow-ups, inactive work orders, a coupons manager, oil stickers, audit logs and what the page calls the lowest payment rates. A one-time $500 data migration fee applies. The card reader is $299 plus $10 a month per device, with a further $10 a month per device for cellular, and online and in-person payment fees are listed as 'Call for Pricing' on every plan. QuickBooks Desktop integration is an additional fee. Paid add-ons for any plan: Concierge, an assistant that answers calls, books appointments and handles questions, at $134 a month billed annually ($149 monthly); Reviews Manager at $89 ($99); CRM Essentials, which bundles Concierge, Reviews Manager and Campaigns (Campaigns is sold only in the bundle), and Bookkeeping at $314 each ($349 monthly); Accounting at $89 ($99); and Heavy Duty on custom pricing. Every plan button on the page leads to a demo request; there is no self-serve signup or free trial on the pricing page. Re-read on 4 December 2026: Basic $215, Clever $359 and Genius $449 a month billed annually, $239, $399 and $499 billed monthly, the user licences (3, 4, 5) and the $20 a month for each extra user, the card reader at $299 plus $10 a month per device and the one-time $500 data migration fee are unchanged, and every plan button still leads to a demo request. What changed is the add-on list: Concierge and Reviews Manager are now sold on their own, and the page notes that Campaigns is exclusive to the CRM Essentials bundle.",
    "flags": [
     {
      "flag": "addons_extra",
-     "evidence": "Paid add-ons for any plan: CRM Essentials and Bookkeeping at $314 a month each billed annually ($349 monthly), Accounting at $89 ($99), and Heavy Duty on custom pricing.",
-     "evidence_excerpt": null,
+     "evidence": "Paid add-ons for any plan: Concierge, an assistant that answers calls, books appointments and handles questions, at $134 a month billed annually ($149 monthly); Reviews Manager at $89 ($99); CRM Essentials, which bundles Concierge, Reviews Manager and Campaigns (Campaigns is sold only in the bundle), and Bookkeeping at $314 each ($349 monthly); Accounting at $89 ($99); and Heavy Duty on custom pricing.",
+     "evidence_excerpt": "Paid add-ons for any plan: Concierge, an assistant that answers calls, books appointments and handles questions, at $134 a month billed annually ($149 monthly); Reviews Manager at $89 ($99); CRM Esse…",
      "source_url": "https://www.shopmonkey.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-11"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-11",
-   "first_observed_at": "2026-10-11"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "ShopRaise Workplace Giving",
@@ -6449,7 +6449,7 @@
    "entry_price": "$249",
    "entry_price_terms": "a year (multi-user access, 250 free TIN matches)",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-08, re-read 2026-10-01 and 2026-10-12 on tax1099.com/tax-1099-efile-pricing) Filing is graduated volume pricing, not a flat rate that falls: each band is billed at its own rate and the bill is the sum across bands. The Tiered Pricing Charts on the page, with the form-type selector on IRS eFile 1099, 1098, 1095, W-2, W-2C, W-2G, list the first 20 forms at $2.99 each, forms 21-150 at $2.59, 151-250 at $1.99, 251-500 at $1.42 and 501-1,000 at $0.72, with 1,000+ on request. On those bands 30 forms come to $85.70 and 600 forms to $1,022.50, about $1.70 a form. The worked 600-form example that used to sit higher up the page, with middle rates the chart does not show, is gone on 12 October 2026. Three eFiling plans: Essential is free, Teams (formerly eFile Plus) is $249 a year and adds multi-user access and 250 free TIN matches, and Scale (formerly Enterprise) is $349 a year and adds workflow, user and action management, API access and Notice Management (otherwise $199 a unit). TIN matching is not free on Essential: real-time is $1.00 a request and bulk $150 per 10,000 records; the 24-hour option at $0.37 that the page listed on 1 October is no longer on it. Other add-ons: eDelivery $0.50 a unit (it was $0.25 on 1 October), print and mail $1.95 a form (was $1.90) (plus a $1 rush fee in the last five days of the season through 2 February), foreign mail $4.99 a form, state reconciliation $4.99 a payer, and W-9/W-8 requests at $1.00 for one, $7.00 for 25, $45.00 for 200 and $95.00 for 1,000.",
+   "price_note": "(re-verified 2026-12-04 on tax1099.com/tax-1099-efile-pricing; earlier reading: read 2026-09-08, re-read 2026-10-01 and 2026-10-12 on tax1099.com/tax-1099-efile-pricing) Filing is graduated volume pricing, not a flat rate that falls: each band is billed at its own rate and the bill is the sum across bands. The Tiered Pricing Charts on the page, with the form-type selector on IRS eFile 1099, 1098, 1095, W-2, W-2C, W-2G, list the first 20 forms at $2.99 each, forms 21-150 at $2.59, 151-250 at $1.99, 251-500 at $1.42 and 501-1,000 at $0.72, with 1,000+ on request. On those bands 30 forms come to $85.70 and 600 forms to $1,022.50, about $1.70 a form. The worked 600-form example that used to sit higher up the page, with middle rates the chart does not show, is gone on 12 October 2026. Three eFiling plans: Essential is free, Teams (formerly eFile Plus) is $249 a year and adds multi-user access and 250 free TIN matches, and Scale (formerly Enterprise) is $349 a year and adds workflow, user and action management, API access and Notice Management (otherwise $199 a unit). TIN matching is not free on Essential: real-time is $1.00 a request and bulk $150 per 10,000 records; a 24-hour option at $0.37 a unit is listed again (it was missing on 12 October). Other add-ons: eDelivery $0.50 a unit (it was $0.25 on 1 October), print and mail $1.95 a form (was $1.90) (plus a $1 rush fee in the last five days of the season through 1 February 2027), foreign mail $4.99 a form, state reconciliation $4.99 a payer, and W-9/W-8 requests at $1.00 for one, $7.00 for 25, $45.00 for 200 and $95.00 for 1,000. Re-read on 4 December 2026: the tier chart ($2.99, $2.59, $1.99, $1.42, $0.72), Essential free, Teams $249 and Scale $349 a year, real-time TIN match $1.00, bulk $150 per 10,000, eDelivery $0.50, print and mail $1.95, foreign mail $4.99, Notice Management $199 and the W-9/W-8 request prices are unchanged. The page also shows a Tax Remittance product at $39.99 a quarter or $149.99 a year, a state add-on at $14.99 a quarter or $49.99 a year and $2.99 per transaction. The Tax Transcript plans stay at $0, $16 and $42 a month billed annually ($19 and $49 monthly).",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6457,20 +6457,28 @@
      "evidence_excerpt": null,
      "source_url": "https://www.tax1099.com/tax-1099-efile-pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-12"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "addons_extra",
-     "evidence": "Other add-ons: eDelivery $0.50 a unit (it was $0.25 on 1 October), print and mail $1.95 a form (was $1.90) (plus a $1 rush fee in the last five days of the season through 2 February), foreign mail $4.99 a form, state reconciliation $4.99 a payer, and W-9/W-8 requests at $1.00 for one, $7.00 for 25, $45.00 for 200 and $95.00 for 1,000.",
-     "evidence_excerpt": "Other add-ons: eDelivery $0.50 a unit (it was $0.25 on 1 October), print and mail $1.95 a form (was $1.90) (plus a $1 rush fee in the last five days of the season through 2 February), foreign mail $4…",
+     "evidence": "Other add-ons: eDelivery $0.50 a unit (it was $0.25 on 1 October), print and mail $1.95 a form (was $1.90) (plus a $1 rush fee in the last five days of the season through 1 February 2027), foreign mail $4.99 a form, state reconciliation $4.99 a payer, and W-9/W-8 requests at $1.00 for one, $7.00 for 25, $45.00 for 200 and $95.00 for 1,000.",
+     "evidence_excerpt": "Other add-ons: eDelivery $0.50 a unit (it was $0.25 on 1 October), print and mail $1.95 a form (was $1.90) (plus a $1 rush fee in the last five days of the season through 1 February 2027), foreign ma…",
      "source_url": "https://www.tax1099.com/tax-1099-efile-pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-12"
+     "verified_at": "2026-12-04"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "The Tax Transcript plans stay at $0, $16 and $42 a month billed annually ($19 and $49 monthly).",
+     "evidence_excerpt": null,
+     "source_url": "https://www.tax1099.com/tax-1099-efile-pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-12",
-   "first_observed_at": "2026-09-08"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "TaxCycle",

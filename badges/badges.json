@@ -1556,6 +1556,23 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/trainerize-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/trainerize.svg\" width=\"340\" height=\"115\" alt=\"Trainerize hands-on test by Office Software Marketplace, 30 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "trainual",
+  "name": "Trainual",
+  "review_url": "https://officesoftwaremarketplace.com/trainual-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/trainual.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#trainual",
+  "tested_on": "2026-11-12",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review",
+   "Vendor claims checked: 2",
+   "1 not comparable · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Trainual sign-up attempt by Office Software Marketplace, 12 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 2; 1 not comparable · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/trainual-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/trainual.svg\" width=\"340\" height=\"132\" alt=\"Trainual sign-up attempt by Office Software Marketplace, 12 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 2; 1 not comparable · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "tresorit",
   "name": "Tresorit",
   "review_url": "https://officesoftwaremarketplace.com/tresorit-review.html",

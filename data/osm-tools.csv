@@ -10,7 +10,7 @@ Airwallex,Finance,airwallex.com,12.0,usage_metered,https://aibuildermarketplace.
 Alohi,Operations & Workflow,alohi.com,6.99,per_seat|usage_metered|addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/alohi-review/,2026-07,$6.99,a month billed annually ($83.99/yr),public,2026-11-19
 Alvys,Operations & Workflow,alvys.com,,per_seat|usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/alvys-review/,2026-07,,,see_details,2026-11-23
 AML Watcher,Financial Operations,amlwatcher.com,,usage_metered,https://aibuildermarketplace.com/b2b/aml-watcher-review/,2026-07,,,see_details,2026-11-07
-Aplos,Finance & Accounting,aplos.com,79.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/aplos-review/,2026-07,$79,"Lite · billed monthly, as published for all three tiers",public,2026-10-13
+Aplos,Finance & Accounting,aplos.com,79.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/aplos-review/,2026-07,$79,"Lite · billed monthly, as published for all three tiers",public,2026-12-04
 Arbor,Financial Operations,joinarbor.com,,,https://aibuildermarketplace.com/b2b/arbor-review/,2026-07,,,see_details,2026-10-09
 Aspire,Financial Operations,aspireapp.com,,free_tier,https://aibuildermarketplace.com/b2b/aspire-review/,2026-07,S$15,a month (SGD),public,2026-11-28
 Assembly,Business Operations,assembly.com,29.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/assembly-review/,2026-07,$29,"a month, billed annually ($49 billed monthly)",public,2026-11-27
@@ -33,7 +33,7 @@ Breezy HR,Operations & Workflow,breezy.hr,157.0,usage_metered|addons_extra,https
 Bright Data,IT & Productivity,brightdata.com,,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/bright-data-review/,2026-07,,,see_details,2026-12-02
 Browse.ai,IT & Productivity,browse.ai,19.0,usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/browse-ai-review/,2026-07,$19,"a month billed annually (12,000 credits/yr), or $48/mo billed monthly",public,2026-11-27
 BuddyPunch,Operations & Workflow,buddypunch.com,5.99,per_seat|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/buddypunch-review/,2026-07,$5.99,per user a month plus $19/mo base fee,public,2026-11-19
-BugHerd,Operations & Workflow,bugherd.com,42.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/bugherd-review/,2026-07,$42,per month (5 members),public,2026-10-13
+BugHerd,Operations & Workflow,bugherd.com,42.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/bugherd-review/,2026-07,$42,per month (5 members),public,2026-12-04
 BulkCertPDF,IT & Productivity,bulkcertpdf.com,,free_tier,https://aibuildermarketplace.com/b2b/bulkcertpdf-review/,2026-07,,,see_details,2026-11-18
 Bybit,Financial Operations,bybit.com,,,https://aibuildermarketplace.com/b2b/bybit-review/,2026-07,,,see_details,2026-10-16
 Cal.com,Operations & Workflow,cal.com,12.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/cal-com-review/,2026-07,$12,"Teams (billed yearly) · per month, first paid plan per user on cal.com/pricing, billed yearly",public,2026-11-22
@@ -196,7 +196,7 @@ ServiceM8,Operations & Workflow,servicem8.com,,usage_metered|addons_extra|free_t
 Shiftie,Operations & Workflow,shiftie.co,,,https://aibuildermarketplace.com/b2b/shiftie-review/,2026-07,£2.75,per employee per month,public,2026-09-24
 Shippo,Operations & Workflow,goshippo.com,19.0,usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/shippo-review/,2026-07,$19,"per month for 1-200 labels, or $205/yr",public,2026-11-27
 Shoeboxed,Financial Operations,shoeboxed.com,,usage_metered,https://aibuildermarketplace.com/b2b/shoeboxed-review/,2026-07,$97,"per year, or $9/mo (50 digital scans/mo)",public,2026-12-04
-Shopmonkey,Operations & Workflow,shopmonkey.io,215.0,addons_extra,https://aibuildermarketplace.com/b2b/shopmonkey-review/,2026-07,$215,"Basic · per month billed annually, 3 user licences",public,2026-10-11
+Shopmonkey,Operations & Workflow,shopmonkey.io,215.0,addons_extra,https://aibuildermarketplace.com/b2b/shopmonkey-review/,2026-07,$215,"Basic · per month billed annually, 3 user licences",public,2026-12-04
 ShopRaise Workplace Giving,HR & People,shopraise.com,2.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/shopraise-workplace-giving-review/,2026-07,$2,per employee per month,public,2026-11-18
 Shore,Operations & Workflow,shore.com,,,https://aibuildermarketplace.com/b2b/shore-review/,2026-07,€49.90,"per month billed yearly, €59.90 monthly (Booking, up to 5 staff)",public,2026-11-27
 Shortcut Chat,IT & Productivity,shortcutchat.com,20.0,usage_metered|annual_lock,https://aibuildermarketplace.com/b2b/shortcut-chat-review/,2026-07,$20,Pro · Pro billed monthly,public,2026-11-15
@@ -220,7 +220,7 @@ SurvIQ,IT & Productivity,surviqapp.com,9.0,usage_metered|free_tier,https://aibui
 Switcher Studio,Operations & Workflow,switcherstudio.com,65.0,annual_lock,https://aibuildermarketplace.com/b2b/switcher-studio-review/,2026-07,$65,"a month month-to-month, or $45 a month billed annually",public,2026-11-17
 Synthesia,Operations & Workflow,synthesia.io,19.0,usage_metered|renewal_jump|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/synthesia-review/,2026-07,$19,Starter · billed monthly,public,2026-12-01
 Tally,Productivity,tally.so,,free_tier,https://aibuildermarketplace.com/b2b/tally-review/,2026-07,€20,"Pro · per month, Pro billed yearly, as the pricing page and the in-app upgrade screen…",public,2026-11-21
-Tax1099,Financial Operations,tax1099.com,,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/tax1099-review/,2026-07,$249,"a year (multi-user access, 250 free TIN matches)",public,2026-10-12
+Tax1099,Financial Operations,tax1099.com,,usage_metered|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/tax1099-review/,2026-07,$249,"a year (multi-user access, 250 free TIN matches)",public,2026-12-04
 TaxCycle,Financial Operations,taxcycle.com,,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/taxcycle-review/,2026-07,C$618,a year,public,2026-10-13
 Team Pulse,Operations & Workflow,goteampulse.io,29.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/team-pulse-review/,2026-07,$29,per month billed annually ($39 monthly),public,2026-11-18
 Tellent,Operations & Workflow,tellent.com,,quote_only|usage_metered|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/tellent-review/,2026-07,,,quote_only,2026-11-30
