@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Cost Traps in 266 Office, Finance and HR Tools, With Sources (data)",
+  "title": "Cost Traps in 267 Office, Finance and HR Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 266,
+  "tools": 267,
   "flags": 443,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
@@ -2474,11 +2474,11 @@
    "entry_price": "1.49%",
    "entry_price_terms": "per card transaction, no monthly subscription (POS plans 1.69% plus an up-front fee)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-24 on Flatpay’s UK pricing page and price list. POS Pro now shows GBP 1,995 on both pages) Flatpay charges one rate per transaction on every card type, with no monthly subscription. The card terminal is 1.49% and costs GBP 0 to start. The three point-of-sale tiers all run at 1.69% and differ only in what you pay up front for onboarding and installation: GBP 995 for mobile POS, GBP 1,995 for POS Pro and GBP 2,495 for POS Premium. The published rates apply below GBP 200,000 in annual card turnover. Above that threshold, Flatpay offers custom pricing to some businesses. Included on all plans: 24/7 support, daily payouts and a customer portal. The part that needs reading is the price list, linked from the footer rather than from the pricing page. It sets a minimum monthly turnover, GBP 1,100 incl. VAT on 14 October 2026 (it read GBP 995 in August and September 2026), and charges GBP 39 in any month you fall short -- assessed annually, so seasonal businesses are explicitly in scope. It also lists GBP 410 for a replacement terminal, GBP 25 to re-onboard after a change in business registration, and hardware separately: tablet GBP 495, printer GBP 495, cash drawer GBP 200. The page footnote says all prices exclude VAT; the turnover minimum is the one line labelled incl. VAT. Both pages now list GBP 1,995 for POS Pro.",
+   "price_note": "(re-verified 2026-12-05 and 2026-11-24 on Flatpay’s UK pricing page and price list. POS Pro now shows GBP 1,995 on both pages) Flatpay charges one rate per transaction on every card type, with no monthly subscription. The card terminal is 1.49% and costs GBP 0 to start. The three point-of-sale tiers all run at 1.69% and differ only in what you pay up front for onboarding and installation: GBP 995 for mobile POS, GBP 1,995 for POS Pro and GBP 2,495 for POS Premium. The published rates apply below GBP 200,000 in annual card turnover. Above that threshold, Flatpay offers custom pricing to some businesses. Included on all plans: 24/7 support, daily payouts and a customer portal. The part that needs reading is the price list, linked from the footer rather than from the pricing page. It sets a minimum monthly turnover, GBP 1,100 incl. VAT on 14 October 2026 (it read GBP 995 in August and September 2026), and charges GBP 39 in any month you fall short -- assessed annually, so seasonal businesses are explicitly in scope. It also lists GBP 595 incl. VAT for a replacement terminal (GBP 410 on our earlier readings), GBP 25 to re-onboard after a change in business registration, and hardware separately: tablet GBP 495, printer GBP 495, cash drawer GBP 200. The page footnote says all prices exclude VAT; the turnover minimum is the one line labelled incl. VAT. Both pages now list GBP 1,995 for POS Pro. On 5 December 2026 the price list also carries a Payouts block for merchants onboarded with Adyen: instant payouts listed at +1.95% and weekend payouts at +1.49%. Daily payouts stay included on every plan. Rates, onboarding fees, the GBP 200,000 threshold, the GBP 1,100 incl. VAT minimum turnover and the GBP 39 shortfall fee were all unchanged on that reading.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
-   "first_observed_at": "2026-11-24"
+   "price_verified_at": "2026-12-05",
+   "first_observed_at": "2026-12-05"
   },
   {
    "name": "FlexiQuiz",
@@ -3084,6 +3084,21 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-19",
    "first_observed_at": null
+  },
+  {
+   "name": "HireHawk",
+   "category": "HR & People",
+   "domain": "hirehawk.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/hirehawk-review/",
+   "from_price_usd_mo": null,
+   "entry_price": null,
+   "entry_price_terms": null,
+   "pricing_status": "see_details",
+   "price_note": "(read 2026-12-05 on hirehawk.com/pricing, USD) Two models. Global talent: starting at $12 an hour, one monthly fee, all-inclusive of recruiting, payroll, compliance and support, month to month, hired from Latin America, the Philippines, South Africa, Eastern Europe and Canada; HireHawk employs the person. Example on the page: Executive Assistant from $2,600 a month, against $5,833 a month in salary alone for the same role in the US. Local talent (United States, direct hire): 12.5 percent of first-year salary plus a $995 retainer, or 15 percent with nothing upfront and the fee billed at placement; on the page's $70,000 example that is $8,750 or $10,500, against $14,000 to $21,000 at a traditional agency (20 to 30 percent). Pricing varies by role, seniority and scope; other roles are quoted. Referral credit: under HireHawk's referral program terms (version dated October 27, 2026, section 8A; read 30 Nov 2026), a new business client referred through a partner link and accepted by HireHawk is eligible for a one-time $500 promotional credit toward HireHawk service fees. The credit is applied to the first service invoice issued after a 90-day period that begins when the client signs its services agreement, and it has no cash value. Source: hirehawk.com/referral-program-terms/. The homepage title and call form mention $1,000 off a first hire with no conditions or end date; we do not treat that as an offer.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-05",
+   "first_observed_at": "2026-12-05"
   },
   {
    "name": "Hive",
@@ -6489,7 +6504,7 @@
    "entry_price": "C$618",
    "entry_price_terms": "a year",
    "pricing_status": "public",
-   "price_note": "Prices are published on www.taxcycle.com/pricing (Canadian dollars before tax, per year, single user). Read 27 September 2026, after the September sale ended on the 24th: Tax Basics 2026 $1,655 (reg. $1,680) with additional users at $540; the Complete Tax Suite $2,700 (reg. $2,800) with extra users at $756; the Complete Tax Suite plus TaxFolder $2,852 (reg. $3,102) with extra users at $944. Those are still discounts, of $25, $100 and $250, under a banner that read 'Sale Ends Dec 18' on 27 September and reads 'Only Until Dec 17' on 13 October, with a 12-month payment plan offered only during the sale. On 9 September, in the deeper September sale, the same three were $1,600, $2,625 and $2,752. The page also states that all software is licensed per calendar year, not as an ongoing subscription; on 13 October it adds that software purchased that day is licensed through 31 December 2027. Every module is also priced separately: TaxCycle T1 $618 (+$238/user), T2 $1,102 (+$248), T3 $532 (+$211), T5013 $516 (+$211), T2202 $558 (+$211), T3010 $268 (+$86), Forms $270 (+$27), and the slip modules T4/T4A, T5, T5018, NR4 and RL $268 each (+$27). TaxFolder is $375 (+$215) and licensed to the end of 2027; DoxCycle $280 (+$167); Data Mining a $242 site licence; Québec TP1 a $198 site licence. Three-user and ten-user tiers are listed on their own tabs. The module prices were unchanged on 27 September 2026, and every package and module price was unchanged again on 13 October 2026.",
+   "price_note": "Prices are published on www.taxcycle.com/pricing (Canadian dollars before tax, per year, single user). Read 27 September 2026, after the September sale ended on the 24th: Tax Basics 2026 $1,655 (reg. $1,680) with additional users at $540; the Complete Tax Suite $2,700 (reg. $2,800) with extra users at $756; the Complete Tax Suite plus TaxFolder $2,852 (reg. $3,102) with extra users at $944. Those are still discounts, of $25, $100 and $250, under a banner that read 'Sale Ends Dec 18' on 27 September and reads 'Only Until Dec 17' on 13 October, with a 12-month payment plan offered only during the sale. On 9 September, in the deeper September sale, the same three were $1,600, $2,625 and $2,752. The page also states that all software is licensed per calendar year, not as an ongoing subscription; on 13 October it adds that software purchased that day is licensed through 31 December 2027. Every module is also priced separately: TaxCycle T1 $618 (+$238/user), T2 $1,102 (+$248), T3 $532 (+$211), T5013 $516 (+$211), T2202 $558 (+$211), T3010 $268 (+$86), Forms $270 (+$27), and the slip modules T4/T4A, T5, T5018, NR4 and RL $268 each (+$27). TaxFolder is $375 (+$215) and licensed to the end of 2027; DoxCycle $280 (+$167); Data Mining a $242 site licence; Québec TP1 a $198 site licence. Three-user and ten-user tiers are listed on their own tabs. The module prices were unchanged on 27 September 2026, and every package and module price was unchanged again on 13 October 2026. Re-read on 5 December 2026: every one-user package, extra-user and module price above is unchanged, the banner now reads 'Sale ends Dec 17' beside 'Get our Lowest Price of the year', the 12-month payment plan is still offered only during the sale, and software bought now is still licensed through 31 December 2027.",
    "flags": [
     {
      "flag": "per_seat",
@@ -6497,7 +6512,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.taxcycle.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-05"
     },
     {
      "flag": "addons_extra",
@@ -6505,11 +6520,11 @@
      "evidence_excerpt": "Every module is also priced separately: TaxCycle T1 $618 (+$238/user), T2 $1,102 (+$248), T3 $532 (+$211), T5013 $516 (+$211), T2202 $558 (+$211), T3010 $268 (+$86), Forms $270 (+$27), and the slip m…",
      "source_url": "https://www.taxcycle.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-05"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": null
   },
   {

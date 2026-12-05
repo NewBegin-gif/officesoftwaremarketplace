@@ -478,7 +478,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/flatpay-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Flatpay charges one rate per transaction on every card type, with no monthly subscription. “Zero monthly fees” is the headline, and there is no subscription.
-- Price: (re-verified 2026-11-24 on Flatpay’s UK pricing page and price list. POS Pro now shows GBP 1,995 on both pages) Flatpay charges one rate per transaction on every card type, with no monthly subscription.
+- Price: (re-verified 2026-12-05 and 2026-11-24 on Flatpay’s UK pricing page and price list. POS Pro now shows GBP 1,995 on both pages) Flatpay charges one rate per transaction on every card type, with no monthly subscription.
 
 ## FlexiQuiz
 - Review: https://officesoftwaremarketplace.com/flexiquiz-review.html
