@@ -406,7 +406,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/easybrise-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: EasyBrise: Global Launch is $295 one-time plus the state fee, listed as $104 for Wyoming and $143 for Delaware. Refunds stop once documents go to the state.
-- Price: (read 2026-10-15 on easybrise.com/pricing, its terms of service and refund policy; the terms say all fees are in US dollars) EasyBrise sells US company formation to founders abroad. Global Launch is $295 one-time plus the state fee, listed as $104 for Wyoming and $143 for Delaware, and includes formation, an EIN, the first year of registered agent and virtual business address, and lifetime access to a document vault.
+- Price: (re-verified 2026-12-05 on easybrise.com/pricing, see the note at the end; earlier reading 2026-10-15 on easybrise.com/pricing, its terms of service and refund policy; the terms say all fees are in US dollars) EasyBrise sells US company formation to founders abroad. Global Launch is $295 one-time plus the state fee, listed as $104 for Wyoming and $143 for Delaware, and includes formation, an EIN, the first year…
 
 ## EasyDMARC
 - Review: https://officesoftwaremarketplace.com/easydmarc-review.html
@@ -639,8 +639,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Inbox Zero
 - Review: https://officesoftwaremarketplace.com/inbox-zero-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Inbox Zero: Starter is $18 per user a month billed annually or $20 monthly. Pricing is per user, and a second mailbox needs Plus.
-- Price: (read 2026-10-15 in a live browser on getinboxzero.com/pricing with its comparison table and FAQ, the home page, the terms of service dated 16 July 2023 and the privacy policy) Three plans priced per user, plus Enterprise. Starter is $18 per user a month billed annually or $20 monthly: labelling and sorting every email, drafted replies in your voice, a cold-email blocker, bulk unsubscribe and archive, email…
+- Verdict: Inbox Zero: In October Starter was $18 per user a month billed annually or $20 monthly. Pricing is per user; two mailboxes are included.
+- Price: (re-verified 2026-12-05 on getinboxzero.com/pricing and the home page, see the note at the end for what changed; earlier reading 2026-10-15 in a live browser on getinboxzero.com/pricing with its comparison table and FAQ, the home page, the terms of service dated 16 July 2023 and the privacy policy) Three plans priced per user, plus Enterprise. In October Starter was $18 per user a month billed annually or $20…
 
 ## Increff
 - Review: https://officesoftwaremarketplace.com/increff-review.html
