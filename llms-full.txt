@@ -184,7 +184,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/bright-data-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Bright Data: The site menu now lists Scraper APIs from $0.75/1k records against a struck $1, a rate the Scraper API pricing page itself does not show.
-- Price: (price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $2.50/GB at $499, $999 and $1,999 a month with 141, 332 and 798 GB included; the datacenter and ISP ladders; and the Scraper API at $1.50/1k records pay-as-you-go, 5K free records a month and the $499 Scale plan with 384,000…
+- Price: (price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $2.50/GB at $499, $999 and $1,999 a month with 141, 332 and 798 GB included; the datacenter and ISP ladders; and the Scraper API at $1.50/1k records pay-as-you-go, 5,000 free credits a month (the plan card on the same page…
 
 ## Browse.ai
 - Review: https://officesoftwaremarketplace.com/browse-ai-review.html
