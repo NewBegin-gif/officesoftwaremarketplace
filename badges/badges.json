@@ -1069,6 +1069,20 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/proton-drive-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/proton-drive.svg\" width=\"340\" height=\"115\" alt=\"Proton Drive hands-on test by Office Software Marketplace, 27 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: file opened, re-import not tested\"></a>"
  },
  {
+  "slug": "proton-pass",
+  "name": "Proton Pass",
+  "review_url": "https://officesoftwaremarketplace.com/proton-pass-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/proton-pass.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#proton-pass",
+  "tested_on": "2026-12-07",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Proton Pass hands-on test by Office Software Marketplace, 7 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/proton-pass-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/proton-pass.svg\" width=\"340\" height=\"81\" alt=\"Proton Pass hands-on test by Office Software Marketplace, 7 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "qoyod",
   "name": "Qoyod",
   "review_url": "https://officesoftwaremarketplace.com/qoyod-review.html",
