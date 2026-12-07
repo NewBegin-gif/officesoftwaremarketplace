@@ -645,8 +645,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Increff
 - Review: https://officesoftwaremarketplace.com/increff-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Increff's own /pricing URL still returns a 404. For a small or mid seller, it's likely more platform (and cost and implementation) than the problem warrants.
-- Price: No public pricing, re-verified 2026-10-02 and consistent across every reading we have. Increff's own /pricing URL still returns a 404, and our monthly captures of the site from July to September 2026 produced no amount at all.
+- Verdict: Increff's pricing policy gives no amounts or plan table, its product pages offer a demo. For a scaling omnichannel brand, it's built for exactly that.
+- Price: No public pricing, re-verified 2026-12-07. Increff's pricing policy gives no amounts or plan table, its product pages offer a demo, and /pricing returns 404.
 
 ## Insightful
 - Review: https://officesoftwaremarketplace.com/insightful-review.html
@@ -729,8 +729,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Make
 - Review: https://officesoftwaremarketplace.com/make-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Schedule settings with At regular intervals says Must be higher than or equal to 15. The webhook scenario ran Immediately as data arrives, five runs between 13:50:23 and 13:50:32, so the 15 minutes apply…
-- Verdict: Make, Free: $0, 1,000 credits a month, 15-minute minimum interval. Billing is by credits and the price moves with the slider.
-- Price: (read 2026-11-18 on make.com/pricing, US dollars a month, credit slider at 10,000 credits) Free: $0, 1,000 credits a month, 15-minute minimum interval. Core: $15 ($11 a month billed yearly).
+- Verdict: Make: Free costs $0 for 1,000 credits a month, with a 15-minute minimum scheduling interval. Billing is by credits and the price moves with the slider.
+- Price: Read 7 December 2026 on make.com/pricing. Free costs $0 for 1,000 credits a month, with a 15-minute minimum scheduling interval.
 
 ## Melio
 - Review: https://officesoftwaremarketplace.com/melio-review.html
@@ -760,7 +760,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/miro-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: A new free team opened with a ready-made 'My First Board' and a 'Free plan' label, so one board already counts toward the limit before you start.
 - Verdict: Miro, Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table.
-- Price: (price re-verified 2026-09-23 and again 2026-11-17 on miro.com/pricing/) Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table, which the FAQ puts at 10 credits a month. Starter $8/member/mo and Business $20/member/mo, both billed yearly; Enterprise custom priced from 30 members.
+- Price: (Pricing re-verified 2026-12-07 on miro.com/pricing/) Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table, which the FAQ puts at 10 credits a month. Starter $8/member/mo and Business $20/member/mo, both billed yearly; Enterprise custom priced from 30 members.
 
 ## Modge
 - Review: https://officesoftwaremarketplace.com/modge-review.html
@@ -1191,8 +1191,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## SurveyMonkey
 - Review: https://officesoftwaremarketplace.com/surveymonkey-review.html
 - Hands-on: tested by us on 2026-11-05. Measured 2026-11-05: Checkout total says VAT included, but the renewal sentence says plus applicable taxes. Future tax basis is unresolved.
-- Verdict: SurveyMonkey: Euro storefronts read €360 and €900 a user a year, shown on the page as €30 and €75 a month. Branding and customisation are limited.
-- Price: (re-verified 2026-10-01 in surveymonkey.com/pricing.md, whose header now dates the content 2026-09-22, and on surveymonkey.com/pricing/ as served to a euro storefront) Team plans are billed annually and need three or more users; pricing.md no longer lists any monthly Team variant. Every Team seat costs the same, the first one included: in the US table Team Advantage Annual is $360 a user a year and Team Premier…
+- Verdict: SurveyMonkey: $0.15 a response in dollar countries, €0.10 in euro countries, £0.15 in sterling. Built for teams that need research-grade survey logic.
+- Price: (re-verified 2026-10-01 in surveymonkey.com/pricing.md, whose header now dates the content 2026-09-22, and on surveymonkey.com/pricing/ as served to a euro storefront) US Team plans are billed annually and need three or more users. The current pricing table lists a monthly Team Advantage option only for Canada.
 
 ## Survicate
 - Review: https://officesoftwaremarketplace.com/survicate-review.html
