@@ -96,11 +96,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.acronis.com/en/products/true-image/purchasing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-14"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-14",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-11-02"
   },
   {
@@ -867,20 +867,20 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $2.50/GB at $499, $999 and $1,999 a month with 141, 332 and 798 GB included; the datacenter and ISP ladders; and the Scraper API at $1.50/1k records pay-as-you-go, 5K free records a month and the $499 Scale plan with 384,000 records and $1.30/1k beyond, all unchanged. The site menu now lists Scraper APIs from $0.75/1k records against a struck $1, a rate the Scraper API pricing page itself does not show, so we keep $1.50 as the entry rate) Usage-based (re-verified 2026-10-02): residential proxies start at $4.00/GB with no commitment, against a struck-through $8 — the $2.50/GB rate the overview page leads with is the $1,999/month tier, not the entry price. The committed residential tiers read $3.50/GB at $499/month (141 GB included), $3.00/GB at $999 (332 GB) and $2.50/GB at $1,999 (798 GB). Per-IP products are laddered the same way, and the headline rates are volume floors rather than starting points: datacenter runs $1.40/IP at 10 IPs, $1.00 at 100, $0.95 at 500 and $0.90 at 1,000, while ISP runs $1.80, $1.45, $1.40 and $1.30 across the same steps — so the real minimum is $14/month for ten datacenter IPs, not the $0.90 on the nav. API side: Unlocker, Crawl and SERP APIs from $1/1k requests (free tiers available), Scraper APIs $1.50/1k records pay-as-you-go with a 5K/month free tier and a $499 Scale plan bundling 384,000 records at $1.30/1k overage, Data Firehose $0.20/1k, Datasets from $250/100k records; managed offerings from $1,500/mo (Managed Data Acquisition) and Retail Insights from $2,000/mo.",
+   "price_note": "(price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $2.50/GB at $499, $999 and $1,999 a month with 141, 332 and 798 GB included; the datacenter and ISP ladders; and the Scraper API at $1.50/1k records pay-as-you-go, 5,000 free credits a month (the plan card on the same page labels them 5K records) and the $499 Scale plan with 384,000 records and $1.30/1k beyond, all unchanged. The site menu now lists Scraper APIs from $0.75/1k records against a struck $1, a rate the Scraper API pricing page itself does not show, so we keep $1.50 as the entry rate) Usage-based (first read 2026-10-02, re-verified 2026-12-02): residential proxies start at $4.00/GB with no commitment, against a struck-through $8 — the $2.50/GB rate the overview page leads with is the $1,999/month tier, not the entry price. The committed residential tiers read $3.50/GB at $499/month (141 GB included), $3.00/GB at $999 (332 GB) and $2.50/GB at $1,999 (798 GB). Per-IP products are laddered the same way, and the headline rates are volume floors rather than starting points: datacenter runs $1.40/IP at 10 IPs, $1.00 at 100, $0.95 at 500 and $0.90 at 1,000, while ISP runs $1.80, $1.45, $1.40 and $1.30 across the same steps — so the real minimum is $14/month for ten datacenter IPs, not the $0.90 on the nav. API side: one free tier of 5,000 credits a month shared across Unlocker, SERP, Web Scraper API and Scraper Studio (no rollover); Unlocker, Crawl and SERP APIs from $1/1k requests; Browser API from $5/GB; Scraper Studio from $1/1k; the residential coupon RESIGB50 gives the $4.00/GB and can end (list $8/GB), Scraper APIs $1.50/1k records pay-as-you-go and a $499 Scale plan (optional; about 333K records at $1.50 buys the same) bundling 384,000 records at $1.30/1k overage, Data Firehose $0.20/1k, Datasets from $250/100k records; managed offerings from $1,500/mo (Managed Data Acquisition) and Retail Insights from $2,000/mo.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "The site menu now lists Scraper APIs from $0.75/1k records against a struck $1, a rate the Scraper API pricing page itself does not show, so we keep $1.50 as the entry rate) Usage-based (re-verified 2026-10-02): residential proxies start at $4.00/GB with no commitment, against a struck-through $8 — the $2.50/GB rate the overview page leads with is the $1,999/month tier, not the entry price.",
-     "evidence_excerpt": "The site menu now lists Scraper APIs from $0.75/1k records against a struck $1, a rate the Scraper API pricing page itself does not show, so we keep $1.50 as the entry rate) Usage-based (re-verified …",
+     "evidence": "(price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $2.50/GB at $499, $999 and $1,999 a month with 141, 332 and 798 GB included; the datacenter and ISP ladders; and the Scraper API at $1.50/1k records pay-as-you-go, 5,000 free credits a month (the plan card on the same page labels them 5K records) and the $499 Scale plan with 384,000 records and $1.30/1k beyond, all unchanged.",
+     "evidence_excerpt": "(price re-verified 2026-12-02 on brightdata.com/pricing/proxy-network and brightdata.com/pricing/web-scraper: residential $4.00/GB pay-as-you-go against a struck $8, then $3.50, $3.00 and $2.50/GB at…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-12-02"
     },
     {
      "flag": "free_tier",
-     "evidence": "API side: Unlocker, Crawl and SERP APIs from $1/1k requests (free tiers available), Scraper APIs $1.50/1k records pay-as-you-go with a 5K/month free tier and a $499 Scale plan bundling 384,000 records at $1.30/1k overage, Data Firehose $0.20/1k, Datasets from $250/100k records; managed offerings from $1,500/mo (Managed Data Acquisition) and Retail Insights from $2,000/mo.",
-     "evidence_excerpt": "API side: Unlocker, Crawl and SERP APIs from $1/1k requests (free tiers available), Scraper APIs $1.50/1k records pay-as-you-go with a 5K/month free tier and a $499 Scale plan bundling 384,000 record…",
+     "evidence": "API side: one free tier of 5,000 credits a month shared across Unlocker, SERP, Web Scraper API and Scraper Studio (no rollover); Unlocker, Crawl and SERP APIs from $1/1k requests; Browser API from $5/GB; Scraper Studio from $1/1k; the residential coupon RESIGB50 gives the $4.00/GB and can end (list $8/GB), Scraper APIs $1.50/1k records pay-as-you-go and a $499 Scale plan (optional; about 333K records at $1.50 buys the same) bundling 384,000 records at $1.30/1k overage, Data Firehose $0.20/1k, Datasets from $250/100k records; managed offerings from $1,500/mo (Managed Data Acquisition) and Retail Insights from $2,000/mo.",
+     "evidence_excerpt": "API side: one free tier of 5,000 credits a month shared across Unlocker, SERP, Web Scraper API and Scraper Studio (no rollover); Unlocker, Crawl and SERP APIs from $1/1k requests; Browser API from $5…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-12-02"
@@ -2784,11 +2784,11 @@
      "evidence_excerpt": "Free plan (2 devices); paid tiers add one-time quick connections (Advanced) and white-label, roles and mass-device management (Enterprise) — plus a one-time Personal Lifetime Deal at $149 in the page…",
      "source_url": "https://getscreen.me/en/pricing/plans/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-23"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-23",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-09-23"
   },
   {
@@ -2896,7 +2896,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "addons_extra",
@@ -2904,11 +2904,11 @@
      "evidence_excerpt": "(price re-verified 2026-11-27 against the vendor's own pricing page; previously re-verified 2026-09-23) Annual WordPress licences, unchanged since 1 Sep 2026: Basic $59/yr (1 site, standard support),…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-27",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-11-27"
   },
   {
@@ -3356,11 +3356,11 @@
      "evidence_excerpt": "(read 2026-10-17 in a browser on imagify.io/pricing in the yearly view, with the monthly rates read on the same page on 15 October 2026; the terms name US dollars, excluding tax) Starter is $0 a mont…",
      "source_url": "https://imagify.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-06"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-17",
+   "price_verified_at": "2026-12-06",
    "first_observed_at": "2026-10-17"
   },
   {
@@ -3780,11 +3780,11 @@
      "evidence_excerpt": null,
      "source_url": "https://krystal.io/hosting",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-20"
+     "verified_at": "2026-12-06"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-20",
+   "price_verified_at": "2026-12-06",
    "first_observed_at": "2026-10-05"
   },
   {
@@ -4960,7 +4960,7 @@
    "entry_price": "$25",
    "entry_price_terms": "Solo · billed monthly, 300 pages a month, 15 MB per PDF",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-16 in a browser on pdfdodo.com, monthly and yearly view of the pricing block; the cards show a $ sign without naming the currency) Four plans metered by pages analysed per month: Free $0 for 25 pages a month and 5 MB per PDF; Solo $25 a month for 300 pages and 15 MB per PDF; Startup $59 a month for 1000 pages and 15 MB per PDF; Business $99 a month for 3000 pages with no upload limit and priority support. Billed yearly the cards show Startup at $49 a month ($590 billed yearly) and Business at $82.5 a month ($990 billed yearly); the Solo card shows $20.83 a month ($250 billed yearly) when re-read on 6 November 2026 (on 16 October it read $20 beside $200, so that card changed). The page advertises 2 months free on yearly plans. One page is one credit. The FAQ says no refunds are given, partial or full, while section 8 of the terms says refunds are issued within 30 days of the original purchase.",
+   "price_note": "(read 2026-10-16 in a browser on pdfdodo.com, monthly and yearly view of the pricing block; the cards show a $ sign without naming the currency) Four plans metered by pages analysed per month: Free $0 for 25 pages a month and 5 MB per PDF; Solo $25 a month for 300 pages and 15 MB per PDF; Startup $59 a month for 1000 pages and 15 MB per PDF; Business $99 a month for 3000 pages with no upload limit and priority support. Billed yearly the cards show Startup at $49 a month ($590 billed yearly) and Business at $82.5 a month ($990 billed yearly); the Solo card shows $20 a month ($200 billed yearly) when re-read on 6 December 2026 (on 6 November it read $20.83 beside $250 and on 16 October $20 beside $200, so that card has moved twice). The page advertises 2 months free on yearly plans. One page is one credit. The FAQ says no refunds are given, partial or full, while section 8 of the terms says refunds are issued within 30 days of the original purchase.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -4968,7 +4968,7 @@
      "evidence_excerpt": "(read 2026-10-16 in a browser on pdfdodo.com, monthly and yearly view of the pricing block; the cards show a $ sign without naming the currency) Four plans metered by pages analysed per month: Free $…",
      "source_url": "https://pdfdodo.com/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-06"
     },
     {
      "flag": "free_tier",
@@ -4976,11 +4976,11 @@
      "evidence_excerpt": "(read 2026-10-16 in a browser on pdfdodo.com, monthly and yearly view of the pricing block; the cards show a $ sign without naming the currency) Four plans metered by pages analysed per month: Free $…",
      "source_url": "https://pdfdodo.com/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-06"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-16",
+   "price_verified_at": "2026-12-06",
    "first_observed_at": "2026-10-16"
   },
   {
@@ -5915,11 +5915,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.signable.com/plans/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-20"
+     "verified_at": "2026-12-06"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-20",
+   "price_verified_at": "2026-12-06",
    "first_observed_at": "2026-10-20"
   },
   {

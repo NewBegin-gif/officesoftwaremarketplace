@@ -432,10 +432,10 @@
   "lines": [
    "Vendor claims checked: 12",
    "7 confirmed · 1 not comparable · 4 not testable",
-   "Data export: route checked, file not opened"
+   "Data export: file opened, re-import not tested"
   ],
-  "alt": "DigiParser hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 12; 7 confirmed · 1 not comparable · 4 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://officesoftwaremarketplace.com/digiparser-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/digiparser.svg\" width=\"340\" height=\"115\" alt=\"DigiParser hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 12; 7 confirmed · 1 not comparable · 4 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "DigiParser hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 12; 7 confirmed · 1 not comparable · 4 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/digiparser-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/digiparser.svg\" width=\"340\" height=\"115\" alt=\"DigiParser hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 12; 7 confirmed · 1 not comparable · 4 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
   "slug": "disputifier",
