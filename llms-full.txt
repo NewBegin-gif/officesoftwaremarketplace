@@ -21,8 +21,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## AccuWeb Hosting
 - Review: https://officesoftwaremarketplace.com/accuweb-hosting-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: AccuWeb Hosting: VPS Edge is €4.42 a month and renews at €8.91. The money-back guarantee is 7 days, shorter than many hosts offer.
-- Price: (read 2026-10-07 on accuwebhosting.com/pricing/vps-hosting in a browser render from a Netherlands connection, which showed euros, with the 24-month term and the New York location selected) Four Linux VPS plans. VPS Edge is €4.42 a month and renews at €8.91: 4 GB RAM, 1 vCPU, 50 GB storage, 250 GB bandwidth, 1 IP.
+- Verdict: AccuWeb Hosting: On a 24-month term, VPS starts at $4.95 a month ($118.80 upfront) and renews at $9.99 a month. Power rises from $9.95 to $39.99.
+- Price: (price re-verified 2026-12-08 on AccuWeb Hosting’s VPS pricing page, US dollars) On a 24-month term, VPS starts at $4.95 a month ($118.80 upfront) and renews at $9.99 a month. VPS Peak is $6.95 ($166.80 upfront), then $19.99.
 
 ## Acronis
 - Review: https://officesoftwaremarketplace.com/acronis-review.html
@@ -142,7 +142,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/bitvavo-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Bitvavo, Above that: 0.03%/0.12% from €2,500,000, 0.01%/0.10% from €5,000,000. The honest caveats are crypto-wide, not Bitvavo-specific.
-- Price: (re-verified 2026-11-22 and 2026-11-24, read on their own fees page; every figure below matches the 8 October 2026 reading) No subscription — you pay per trade. EUR markets (Category A) run ten volume tiers.
+- Price: (price re-verified 2026-12-08 on the official fees page) No subscription — you pay per trade. EUR markets (Category A) run ten volume tiers.
 
 ## Bizee
 - Review: https://officesoftwaremarketplace.com/bizee-review.html
@@ -885,8 +885,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Papaya Global
 - Review: https://officesoftwaremarketplace.com/papaya-global-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Papaya Global: EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month. The deeper structural knock is where the work happens.
-- Price: (price re-verified 2026-10-01) Papaya publishes floors on its own pricing page, read in a browser because the page returns HTTP 403 to plain fetches. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay at $0 platform fees.
+- Verdict: Papaya Global: Papaya publishes starting prices on its own pricing page. Every headline price is a 'starting from' that dead-ends at 'book a demo'.
+- Price: (price re-verified 2026-12-08) Papaya publishes starting prices on its own pricing page. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay at $0 platform fees.
 
 ## Parallels
 - Review: https://officesoftwaremarketplace.com/parallels-review.html
@@ -1485,5 +1485,5 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Zenind
 - Review: https://officesoftwaremarketplace.com/zenind-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Zenind: Three US company formation packages, each a one-time fee plus state filing fees. The $0 Basic package covers filing only.
-- Price: (read 2026-10-07 on zenind.com/pricing in a browser render, USD) Three US company formation packages, each a one-time fee plus state filing fees, which the page showed as $120.00 as it loaded and which change with the state you choose. Basic is $0.00: name availability check, preparation and filing of the state documents, filing within 7 days, lifetime customer support and an online company dashboard.
+- Verdict: Zenind: Basic is $0, Standard is $149 and Premium is $249, each a one-time service fee plus a state filing fee. The $0 Basic package covers filing only.
+- Price: (price re-verified 2026-12-08 on Zenind’s public formation price page, USD) Basic is $0, Standard is $149 and Premium is $249, each a one-time service fee plus a state filing fee. State fees depend on the state and entity type.
