@@ -533,6 +533,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/expertise-ai-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/expertise-ai.svg\" width=\"340\" height=\"81\" alt=\"Expertise AI hands-on test by Office Software Marketplace, 22 Nov 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "fax-plus",
+  "name": "Fax.Plus",
+  "review_url": "https://officesoftwaremarketplace.com/fax-plus-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/fax-plus.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#fax-plus",
+  "tested_on": "2026-11-19",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 6",
+   "4 confirmed · 1 not comparable · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Fax.Plus hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 not comparable · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/fax-plus-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/fax-plus.svg\" width=\"340\" height=\"115\" alt=\"Fax.Plus hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 not comparable · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "flexiquiz",
   "name": "FlexiQuiz",
   "review_url": "https://officesoftwaremarketplace.com/flexiquiz-review.html",
