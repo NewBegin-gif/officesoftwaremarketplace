@@ -231,8 +231,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## ChemiCloud
 - Review: https://officesoftwaremarketplace.com/chemicloud-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: ChemiCloud: Shared hosting starts at $1.49/mo on ChemiCloud's Black Friday sale. The honest catch is the one every budget host shares.
-- Price: (re-verified 2026-11-02) Shared hosting starts at $1.49/mo on ChemiCloud's Black Friday sale, which went live on 2 November 2026 and replaced the Back to Build sale: Starter, Pro and Turbo cost $1.49, $2.49 and $3.49 a month on the 36-month term, or $2.95, $3.95 and $4.95 on 12 months. The site advertises it as up to 88% off on 36-month plans; ChemiCloud told its affiliates it runs until 7 December 2026, and the…
+- Verdict: ChemiCloud: Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026. The headline price covers the first term.
+- Price: Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026. Starter, Pro and Turbo cost $1.95, $2.95 and $3.95 a month for the first 36 months, or $3.49, $4.49 and $5.49 on 12-month plans.
 
 ## ChristianSteven
 - Review: https://officesoftwaremarketplace.com/christiansteven-review.html
