@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 269,
-  "flags": 447,
+  "flags": 446,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1133,24 +1133,15 @@
    "category": "IT & Productivity",
    "domain": "chemicloud.com",
    "review_url": "https://aibuildermarketplace.com/b2b/chemicloud-review/",
-   "from_price_usd_mo": 1.49,
-   "entry_price": "$1.49",
-   "entry_price_terms": "per month (Black Friday sale, until 7 December 2026)",
+   "from_price_usd_mo": 1.95,
+   "entry_price": "$1.95",
+   "entry_price_terms": "per month on the first 36-month term through 31 December 2026",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-02) Shared hosting starts at $1.49/mo on ChemiCloud's Black Friday sale, which went live on 2 November 2026 and replaced the Back to Build sale: Starter, Pro and Turbo cost $1.49, $2.49 and $3.49 a month on the 36-month term, or $2.95, $3.95 and $4.95 on 12 months. The site advertises it as up to 88% off on 36-month plans; ChemiCloud told its affiliates it runs until 7 December 2026, and the pages we read carry no end date. The number that matters is the regular rate, because the terms say a plan renews at the regular rate after the first term, and that rate depends on the term you buy: the 36-month cards show $11.95, $17.95 and $21.95 a month, the 12-month cards $14.95, $19.95 and $23.95, which is also what the three tiers cost on monthly billing. Across the rest of the range, reseller starts at $17.95/mo (Kickstart, regular $34.95), managed cloud VPS at $32.95/mo (Cloud 1, regular $59.95, on a 7-day money-back guarantee rather than 45 days), and managed WordPress at $25/mo with a $1 first month, or $12.50/mo on the Black Friday annual offer: $150 for the first year, which the card calls six months free, renewing at the regular annual rate. Shared plans include a free domain, free SSL, daily backups and free migration.",
-   "flags": [
-    {
-     "flag": "renewal_jump",
-     "evidence": "The number that matters is the regular rate, because the terms say a plan renews at the regular rate after the first term, and that rate depends on the term you buy: the 36-month cards show $11.95, $17.95 and $21.95 a month, the 12-month cards $14.95, $19.95 and $23.95, which is also what the three tiers cost on monthly billing.",
-     "evidence_excerpt": "The number that matters is the regular rate, because the terms say a plan renews at the regular rate after the first term, and that rate depends on the term you buy: the 36-month cards show $11.95, $…",
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-02"
-    }
-   ],
+   "price_note": "Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026. Starter, Pro and Turbo cost $1.95, $2.95 and $3.95 a month for the first 36 months, or $3.49, $4.49 and $5.49 on 12-month plans. Published regular rates are $11.95, $17.95 and $21.95 a month on the 36-month cards and $14.95, $19.95 and $23.95 on the 12-month cards. The discount applies at checkout without a code, through 31 December 2026 at 11:59 p.m. EST, and covers new services only. WordPress Hosting has the same sale rates. Managed WordPress is a separate product and is outside this sale. Reseller hosting starts at $17.95/mo (Kickstart, regular $34.95) and managed Cloud VPS at $32.95/mo (Cloud 1, regular $59.95).",
+   "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-02",
-   "first_observed_at": "2026-11-02"
+   "price_verified_at": "2026-12-09",
+   "first_observed_at": null
   },
   {
    "name": "ChristianSteven",
@@ -6137,7 +6128,7 @@
    "entry_price": "$15",
    "entry_price_terms": "Team, per seat · per seat per month billed annually, with a minimum of 3 billable users",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-16, 2026-11-23 and 2026-11-30 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with no credit card, and the page states there is no automatic charge when it ends. Team is $15 per seat a month billed annually, or $20 billed monthly, with a minimum of 3 billable users, 5,000 records per solution, 50GB of storage and a 30-day recycle bin. Professional is $32 per seat annually, or $36 monthly, with a minimum of 5 billable users, 100,000 records, 100GB and 45 days. Enterprise is custom priced with a minimum of 25 billable users on an annual plan, and lifts the limits to 400,000 records, 500GB and 60 days, adding SSO, SCIM, audit logs, IP restrictions and data-loss prevention; a further Signature plan sits above it, on request. Storage over the plan limit is added automatically and billed in 100GB blocks at $10 a month. The minimums matter more than the rate: a three-person team on Team pays for three seats whether or not all three log in, and Professional cannot be bought for fewer than five, so the real entry price is $45 a month on Team and $160 on Professional rather than the per-seat figures on the cards. You pay for users with edit permissions; read-only users, commenters and form submitters are not billed, and charges are prorated.",
+   "price_note": "(re-verified 2026-11-16, 2026-11-23 and 2026-11-30 on their own pricing page and FAQ, USD; seat prices unchanged since our August reading) No free plan: a 14-day trial of Professional with no credit card, and the page states there is no automatic charge when it ends. Team is $15 per seat a month billed annually, or $20 billed monthly, with a minimum of 3 billable users, 5,000 records per solution, 50GB of storage and a 30-day recycle bin. Professional is $32 per seat annually, or $36 monthly, with a minimum of 5 billable users, 100,000 records, 100GB and 45 days. Enterprise is custom priced with a minimum of 25 billable users on an annual plan, and lifts the limits to 400,000 records, 500GB and 60 days, adding SSO, SCIM, audit logs, IP restrictions and data-loss prevention; a further Signature plan sits above it, on request. With automatic storage enabled, storage over the plan limit is billed in 100GB blocks at $10 a month. The minimums matter more than the rate: a three-person team on Team pays for three seats whether or not all three log in, and Professional cannot be bought for fewer than five, so the real entry price is $45 a month on Team and $160 on Professional rather than the per-seat figures on the cards. You pay for users with edit permissions; read-only users, commenters and form submitters are not billed, and charges are prorated. Re-read 2026-12-09 on https://www.smartsuite.com/pricing. Seat rates and minimums are unchanged. The FAQ says billed storage blocks apply when automatic storage is enabled. Otherwise you cannot add new attachments once you hit the limit. SmartSuite quotes its GRC, IT Service Delivery and PPM products on Signature.",
    "flags": [
     {
      "flag": "per_seat",
@@ -6145,11 +6136,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.smartsuite.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-09"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-30",
+   "price_verified_at": "2026-12-09",
    "first_observed_at": "2026-11-16"
   },
   {
