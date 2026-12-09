@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 269,
-  "flags": 446,
+  "flags": 447,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -17,7 +17,7 @@
    "entry_price": "$3.99",
    "entry_price_terms": "Individual · per month, regular rate billed annually",
    "pricing_status": "public",
-   "price_note": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. Personal plans Individual $3.99/mo and Families $5.99/mo on annual billing, or $4.99 and $7.99 month-to-month; the $2.99 and $4.49 shown on the cards are a 25% discount for the first 12 months, new customers only. No free tier; 14-day free trial (re-verified 2026-10-01 and 2026-11-21). On 21 November 2026 1password.com/pricing/personal and /pricing/business, rendered in a browser on both billing tabs, gave the same USD rates: Individual $3.99 ($2.99 first-year promotion, $4.99 monthly), Families $5.99 ($4.49, $7.99), Business $8.99 per user ($10.99 monthly). The Teams Starter Pack card is now shown per user, $2.49 billed yearly or $2.99 monthly with a 10-user minimum and a 20-user maximum, while the business FAQ on the same page still prices the pack at $24.95 a month on annual billing ($299.40 a year) and extra seats at $4.99. Ten seats at the card rate come to $24.90, so the two figures differ by 5 cents. Re-read 24 November 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user, the Teams Starter Pack card at $2.49 per user (10 to 20 users) and the FAQ still at $24.95 a month with extra seats at $4.99; unchanged. Re-read 30 November 2026 on the same two pages: every amount above is unchanged, including the Starter Pack card at $2.49 per user next to the FAQ's flat $24.95 and $4.99 extra seats. The site menu now heads the 25% discount for the first 12 months 'Holiday sale: Save 25%', and the pricing page gives no end date for it. The bare 1password.com/pricing address now opens the Enterprise page, where Unified Access and each of its products are sold only on quote.",
+   "price_note": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. Personal plans Individual $3.99/mo and Families $5.99/mo on annual billing, or $4.99 and $7.99 month-to-month; the $2.99 and $4.49 shown on the cards are a 25% discount for the first 12 months, new customers only. No free tier; 14-day free trial (re-verified 2026-10-01 and 2026-11-21). On 21 November 2026 1password.com/pricing/personal and /pricing/business, rendered in a browser on both billing tabs, gave the same USD rates: Individual $3.99 ($2.99 first-year promotion, $4.99 monthly), Families $5.99 ($4.49, $7.99), Business $8.99 per user ($10.99 monthly). The Teams Starter Pack card is now shown per user, $2.49 billed yearly or $2.99 monthly with a 10-user minimum and a 20-user maximum, while the business FAQ on the same page still prices the pack at $24.95 a month on annual billing ($299.40 a year) and extra seats at $4.99. Ten seats at the card rate come to $24.90, so the two figures differ by 5 cents. Re-read 24 November 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user, the Teams Starter Pack card at $2.49 per user (10 to 20 users) and the FAQ still at $24.95 a month with extra seats at $4.99; unchanged. Re-read 30 November 2026 on the same two pages: every amount above is unchanged, including the Starter Pack card at $2.49 per user next to the FAQ's flat $24.95 and $4.99 extra seats. The site menu now heads the 25% discount for the first 12 months 'Holiday sale: Save 25%', and the pricing page gives no end date for it. The bare 1password.com/pricing address now opens the Enterprise page, where Unified Access and each of its products are sold only on quote. Re-read 8 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user, the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly and extra seats at $4.99; unchanged.",
    "flags": [
     {
      "flag": "per_seat",
@@ -25,7 +25,7 @@
      "evidence_excerpt": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (b…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-08"
     },
     {
      "flag": "annual_lock",
@@ -33,11 +33,11 @@
      "evidence_excerpt": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (b…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-30",
+   "price_verified_at": "2026-12-08",
    "first_observed_at": null
   },
   {
@@ -60,24 +60,32 @@
    "category": "IT & Productivity",
    "domain": "accuwebhosting.com",
    "review_url": "https://aibuildermarketplace.com/b2b/accuweb-hosting-review/",
-   "from_price_usd_mo": null,
-   "entry_price": "€4.42",
-   "entry_price_terms": "VPS Edge · per month on a 24-month term, New York location",
+   "from_price_usd_mo": 4.95,
+   "entry_price": "$4.95",
+   "entry_price_terms": "VPS entry plan · per month, introductory price on a 24-month term, $118.80 upfront",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-07 on accuwebhosting.com/pricing/vps-hosting in a browser render from a Netherlands connection, which showed euros, with the 24-month term and the New York location selected) Four Linux VPS plans. VPS Edge is €4.42 a month and renews at €8.91: 4 GB RAM, 1 vCPU, 50 GB storage, 250 GB bandwidth, 1 IP. VPS Peak, marked Most Popular, is €6.20 and renews at €17.83: 8 GB RAM, 2 vCPU, 100 GB, 450 GB bandwidth. VPS Power is €8.88 and renews at €35.68: 16 GB RAM, 3 vCPU, 200 GB, 650 GB bandwidth. VPS Supreme is €17.80 and renews at €71.36: 32 GB RAM, 4 vCPU, 400 GB, 1,000 GB bandwidth. The page advertises savings of 69% to 84% on these introductory prices, a 7-day money-back guarantee, 24/7 support and a 99.9% uptime guarantee. The home page, in US dollars, lists VPS hosting from $4.95 a month, Windows VPS from $6.33, Enterprise WordPress Cloud from $6.99, and dedicated servers from $103.00 a month in the USA and $149.00 in Frankfurt or Singapore, with a 99.99% uptime SLA on dedicated servers.",
+   "price_note": "(price re-verified 2026-12-08 on AccuWeb Hosting’s VPS pricing page, US dollars) On a 24-month term, VPS starts at $4.95 a month ($118.80 upfront) and renews at $9.99 a month. VPS Peak is $6.95 ($166.80 upfront), then $19.99. VPS Power is $9.95 ($238.80 upfront), then $39.99. VPS Supreme is $19.95 ($478.80 upfront), then $79.99. Renewal prices apply for the same term. The page lists a 7-day money back guarantee. AccuWeb’s refund policy excludes paid add-ons.",
    "flags": [
     {
      "flag": "renewal_jump",
-     "evidence": "VPS Edge is €4.42 a month and renews at €8.91: 4 GB RAM, 1 vCPU, 50 GB storage, 250 GB bandwidth, 1 IP.",
+     "evidence": "(price re-verified 2026-12-08 on AccuWeb Hosting’s VPS pricing page, US dollars) On a 24-month term, VPS starts at $4.95 a month ($118.80 upfront) and renews at $9.99 a month.",
      "evidence_excerpt": null,
      "source_url": "https://www.accuwebhosting.com/pricing/vps-hosting",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-08"
+    },
+    {
+     "flag": "addons_extra",
+     "evidence": "AccuWeb’s refund policy excludes paid add-ons.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.accuwebhosting.com/pricing/vps-hosting",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
-   "first_observed_at": "2026-10-07"
+   "price_verified_at": "2026-12-08",
+   "first_observed_at": "2026-12-08"
   },
   {
    "name": "Acronis",
@@ -558,7 +566,7 @@
    "entry_price": "$14.50",
    "entry_price_terms": "Pro · per month billed annually",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-09-02 on the vendor's own pricing page, amounts unchanged on 2026-09-29) Pro is $14.50/mo billed annually, up from $12 in our July and August 2026 captures ($45 for a one-off month); Team about $40/user/mo annual ($50 monthly) with brand controls and shared libraries; Enterprise custom for 20+ seats. A single one-off presentation can be bought for ~$45; 14-day trial. On 2026-09-29 the Team plan card itself read '$40 /MO (INCLUDES 3 USERS)' and 'Fixed pricing for up to three users', while the same page's summary and FAQ still say $40 per user per month for 2 to 20 seats, so confirm the seat price at checkout. Re-read 19 November 2026 on beautiful.ai/pricing: Pro $14.50 a month billed annually, Team card $50 struck to $40 a month \"includes 3 users\" with \"Fixed pricing for up to three users\", 14-day trial of Pro or Team; unchanged. Re-read 21 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck through to $40 a month \"includes 3 users\", a one-off month at $45, and the FAQ still saying $40 per user per month billed annually or $50 billed monthly for 2 to 20 seats; unchanged. Re-read 24 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck to $40 a month \"includes 3 users\", the one-off month at $45 and the FAQ at $40 per user billed annually or $50 monthly for 2 to 20 seats; unchanged. Re-read 30 November 2026: Pro, the Team card, the one-off month and the FAQ wording are unchanged. The pricing page now links an SMB plan for smaller companies; beautiful.ai/teams lists SMB 50 at $6,000 a year flat for up to 50 employees and SMB 100 at $12,000 a year flat for up to 100, both with full access for every user, dedicated onboarding and priority support, sold through a demo.",
+   "price_note": "(re-verified 2026-09-02 on the vendor's own pricing page, amounts unchanged on 2026-09-29) Pro is $14.50/mo billed annually, up from $12 in our July and August 2026 captures ($45 for a one-off month); Team about $40/user/mo annual ($50 monthly) with brand controls and shared libraries; Enterprise custom for 20+ seats. A single one-off presentation can be bought for ~$45; 14-day trial. On 2026-09-29 the Team plan card itself read '$40 /MO (INCLUDES 3 USERS)' and 'Fixed pricing for up to three users', while the same page's summary and FAQ still say $40 per user per month for 2 to 20 seats, so confirm the seat price at checkout. Re-read 19 November 2026 on beautiful.ai/pricing: Pro $14.50 a month billed annually, Team card $50 struck to $40 a month \"includes 3 users\" with \"Fixed pricing for up to three users\", 14-day trial of Pro or Team; unchanged. Re-read 21 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck through to $40 a month \"includes 3 users\", a one-off month at $45, and the FAQ still saying $40 per user per month billed annually or $50 billed monthly for 2 to 20 seats; unchanged. Re-read 24 November 2026: Pro $14.50 a month billed annually, the Team card $50 struck to $40 a month \"includes 3 users\", the one-off month at $45 and the FAQ at $40 per user billed annually or $50 monthly for 2 to 20 seats; unchanged. Re-read 30 November 2026: Pro, the Team card, the one-off month and the FAQ wording are unchanged. The pricing page now links an SMB plan for smaller companies; beautiful.ai/teams lists SMB 50 at $6,000 a year flat for up to 50 employees and SMB 100 at $12,000 a year flat for up to 100, both with full access for every user, dedicated onboarding and priority support, sold through a demo. Re-read 8 December 2026 on beautiful.ai/pricing: Pro $14.50 a month billed annually and a one-off month at $45, unchanged. One wording change: the Team card now reads $50 struck to $40 a month per user, where our 19 to 30 November reads said it included 3 users, so the card and the FAQ ($40 per user billed annually or $50 monthly for 2 to 20 seats) now agree on a per-user price. SMB plans for smaller companies remain linked from the page.",
    "flags": [
     {
      "flag": "per_seat",
@@ -566,11 +574,11 @@
      "evidence_excerpt": "(re-verified 2026-09-02 on the vendor's own pricing page, amounts unchanged on 2026-09-29) Pro is $14.50/mo billed annually, up from $12 in our July and August 2026 captures ($45 for a one-off month)…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-30",
+   "price_verified_at": "2026-12-08",
    "first_observed_at": "2026-09-02"
   },
   {
@@ -661,11 +669,11 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(re-verified 2026-11-22 and 2026-11-24, read on their own fees page; every figure below matches the 8 October 2026 reading) No subscription — you pay per trade. EUR markets (Category A) run ten volume tiers. It is 0.15% maker / 0.25% taker below €100,000 of 30-day volume, then 0.10%/0.20% from €100,000, 0.09%/0.18% from €250,000, 0.08%/0.16% from €500,000 and 0.05%/0.14% from €1,000,000. Above that: 0.03%/0.12% from €2,500,000, 0.01%/0.10% from €5,000,000, 0.00%/0.08% from €10,000,000, 0.00%/0.04% from €25,000,000 and 0.00%/0.02% above €100,000,000. USDC markets (Category B) are a separate schedule from 0.05% maker and taker, stablecoin pairs (Category C) from 0.10%, and the EURC/EUR pair alone (Category D) at 0.00% maker / 0.01% taker; Bitvavo states that stablecoin trades do not count towards the 30-day volume that sets your tier. Deposits are free by SEPA, iDEAL/Wero and Bancontact; Apple Pay, Google Pay, a credit card and PayPal each cost 1%, and EPS Überweisung 1.75%, and the page notes that deposit fees vary by country. Recovering crypto sent on the wrong network, where possible, costs a €50 administration fee. Margin positions carry a separate hourly borrowing fee, published at 0.0023% an hour on every listed asset, plus a 2% fee if the position is liquidated.",
+   "price_note": "(price re-verified 2026-12-08 on the official fees page) No subscription — you pay per trade. EUR markets (Category A) run ten volume tiers. It is 0.15% maker / 0.25% taker below €100,000 of 30-day volume, then 0.10%/0.20% from €100,000, 0.09%/0.18% from €250,000, 0.08%/0.16% from €500,000 and 0.05%/0.14% from €1,000,000. Above that: 0.03%/0.12% from €2,500,000, 0.01%/0.10% from €5,000,000, 0.00%/0.08% from €10,000,000, 0.00%/0.04% from €25,000,000 and 0.00%/0.02% above €100,000,000. USDC markets (Category B) are a separate schedule from 0.05% maker and taker, stablecoin pairs (Category C) from 0.10%, and the EURC/EUR pair alone (Category D) at 0.00% maker / 0.01% taker; Bitvavo states that stablecoin trades do not count towards the 30-day volume that sets your tier. Deposits are free by SEPA, iDEAL/Wero and Bancontact; Apple Pay, Google Pay, a credit card and PayPal each cost 1%, and EPS Überweisung 1.75%, and the page notes that deposit fees vary by country. Recovering crypto sent on the wrong network, where possible, costs a €50 administration fee. Margin positions carry a separate hourly borrowing fee, published at 0.0023% an hour on every listed asset, plus a 2% fee if the position is liquidated.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
-   "first_observed_at": "2026-11-22"
+   "price_verified_at": "2026-12-08",
+   "first_observed_at": "2026-12-08"
   },
   {
    "name": "Bizee",
@@ -1326,7 +1334,7 @@
    "entry_price": "$16.95",
    "entry_price_terms": "per month billed yearly ($19.95 monthly)",
    "pricing_status": "public",
-   "price_note": "(2026-07-29, re-verified 2026-08-05, read in a live browser session on their own pricing page, both billing toggles) The published price list covers one product only: TIN-match volume. Billed annually, Essential 25 is $16.95/mo for 25 monthly TIN verifications ($0.67 per match), Essential 50 $32.54/mo ($0.65), Essential 75 $45.79/mo ($0.61), Plus 100 $57.99/mo ($0.57) and Plus 250 $135.04/mo ($0.54). Switch the toggle to monthly billing and the same five tiers read $19.95, $38.49, $53.95, $67.95 and $159.95 per month, at $0.79 down to $0.63 per match. The page advertises 15% off for annual billing, and the real gap holds at roughly 15% on every tier. Enterprise is quote-only. Everything else Compliancely sells carries no public price at all: the business verification and credit-risk report packages, address verification, Form I-9, IRS tax transcripts and income verification each end in Contact Sales or Book a Demo rather than a number. Compliancely's partner team told us on 5 August 2026 that the published tiers are meant for buyers up to roughly 3,000 checks and that anything above that moves to a custom quote — that threshold is theirs, not a number the pricing page states. They confirmed on 11 August 2026 that buyers over that line are sent to their demo-request form at compliancely.com/demo-request, where the quote is written by hand; there is no published rate card for that range at all. Re-verified 12 October 2026 on compliancely.com/pricing: the annual and monthly ladders are unchanged to the cent, and the third toggle, Prepaid, now prints yearly packs: Essential 50 at $43.95 a year ($0.87 a match as printed), Essential 75 $64.95 ($0.86), Essential 100 $93.95 ($0.94), Plus 250 $224.95 ($0.90), Plus 500 $369.95 ($0.74), Plus 1000 $689.95 ($0.69), Plus 2500 $1,489.95 ($0.59) and Plus 3000 $1,799.95, which the page prints as $0.58 a match although $1,799.95 over 3,000 checks is $0.60. Enterprise stays Talk to Sales. Re-read 19 November 2026 on compliancely.com/pricing: the annual and monthly ladders are unchanged to the cent. The Prepaid toggle no longer lists Essential 50 ($43.95 a year), so the smallest pack is now Essential 75 at $64.95 a year; the other packs, and the $0.58 printed on Plus 3000, are unchanged. Re-read 23 November 2026 on compliancely.com/pricing: all three toggles unchanged to the cent, with Essential 75 at $64.95 a year still the smallest Prepaid pack. Re-read 30 November 2026 on compliancely.com/pricing: the annual, monthly and Prepaid ladders are unchanged to the cent, Essential 75 at $64.95 a year is still the smallest Prepaid pack, and every other product still ends in Contact Sales or Book a Demo.",
+   "price_note": "(2026-07-29, re-verified 2026-08-05, read in a live browser session on their own pricing page, both billing toggles) The published price list covers one product only: TIN-match volume. Billed annually, Essential 25 is $16.95/mo for 25 monthly TIN verifications ($0.67 per match), Essential 50 $32.54/mo ($0.65), Essential 75 $45.79/mo ($0.61), Plus 100 $57.99/mo ($0.57) and Plus 250 $135.04/mo ($0.54). Switch the toggle to monthly billing and the same five tiers read $19.95, $38.49, $53.95, $67.95 and $159.95 per month, at $0.79 down to $0.63 per match. The page advertises 15% off for annual billing, and the real gap holds at roughly 15% on every tier. Enterprise is quote-only. Everything else Compliancely sells carries no public price at all: the business verification and credit-risk report packages, address verification, Form I-9, IRS tax transcripts and income verification each end in Contact Sales or Book a Demo rather than a number. Compliancely's partner team told us on 5 August 2026 that the published tiers are meant for buyers up to roughly 3,000 checks and that anything above that moves to a custom quote — that threshold is theirs, not a number the pricing page states. They confirmed on 11 August 2026 that buyers over that line are sent to their demo-request form at compliancely.com/demo-request, where the quote is written by hand; there is no published rate card for that range at all. Re-verified 12 October 2026 on compliancely.com/pricing: the annual and monthly ladders are unchanged to the cent, and the third toggle, Prepaid, now prints yearly packs: Essential 50 at $43.95 a year ($0.87 a match as printed), Essential 75 $64.95 ($0.86), Essential 100 $93.95 ($0.94), Plus 250 $224.95 ($0.90), Plus 500 $369.95 ($0.74), Plus 1000 $689.95 ($0.69), Plus 2500 $1,489.95 ($0.59) and Plus 3000 $1,799.95, which the page prints as $0.58 a match although $1,799.95 over 3,000 checks is $0.60. Enterprise stays Talk to Sales. Re-read 19 November 2026 on compliancely.com/pricing: the annual and monthly ladders are unchanged to the cent. The Prepaid toggle no longer lists Essential 50 ($43.95 a year), so the smallest pack is now Essential 75 at $64.95 a year; the other packs, and the $0.58 printed on Plus 3000, are unchanged. Re-read 23 November 2026 on compliancely.com/pricing: all three toggles unchanged to the cent, with Essential 75 at $64.95 a year still the smallest Prepaid pack. Re-read 30 November 2026 on compliancely.com/pricing: the annual, monthly and Prepaid ladders are unchanged to the cent, Essential 75 at $64.95 a year is still the smallest Prepaid pack, and every other product still ends in Contact Sales or Book a Demo. Re-read 8 December 2026 on compliancely.com/pricing: the annual and monthly ladders are unchanged to the cent, and the Prepaid pack list still starts at Essential 75 at $64.95 a year.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -1334,11 +1342,11 @@
      "evidence_excerpt": null,
      "source_url": "https://compliancely.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-30",
+   "price_verified_at": "2026-12-08",
    "first_observed_at": "2026-07-29"
   },
   {
@@ -4810,7 +4818,7 @@
    "entry_price": "$499",
    "entry_price_terms": "Employer of Record · per employee per month, and a published 'starting from' floor under…",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-10-01) Papaya publishes floors on its own pricing page, read in a browser because the page returns HTTP 403 to plain fetches. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay at $0 platform fees. Workforce OS and Contingent OS carry no figure — quote only. Every one of those numbers stood unchanged across our readings on 4 September, 10 September and 1 October 2026. These are 'starting from' floors under a 'Get a Quote' button, not a rate card, and they sit BELOW the third-party trackers this dossier used to rely on: Business.com (Feb 2026) had EOR 'starts at $599/employee/mo', eorHQ (Jun 2026) roughly $650 standard / $770 premium. Per Business.com the contract is typically a two-year agreement with a rolling 90-day termination-for-convenience clause, and individual reviewers report bills running 30-50% over quote plus setup, FX and filing fees.",
+   "price_note": "(price re-verified 2026-12-08) Papaya publishes starting prices on its own pricing page. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay at $0 platform fees. Workforce OS and Contingent OS carry no figure — quote only. The same amounts appeared in our September and October 2026 readings. Each listed rate is a starting price. Papaya asks you to request a quote.",
    "flags": [
     {
      "flag": "per_seat",
@@ -4818,12 +4826,12 @@
      "evidence_excerpt": "EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay a…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-01"
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-01",
-   "first_observed_at": "2026-10-01"
+   "price_verified_at": "2026-12-08",
+   "first_observed_at": "2026-12-08"
   },
   {
    "name": "Parallels",
@@ -7828,20 +7836,20 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-10-07 on zenind.com/pricing in a browser render, USD) Three US company formation packages, each a one-time fee plus state filing fees, which the page showed as $120.00 as it loaded and which change with the state you choose. Basic is $0.00: name availability check, preparation and filing of the state documents, filing within 7 days, lifetime customer support and an online company dashboard. Standard is $149.00: filing in 3 days, plus EIN application preparation, BOI report preparation, membership or stock certificates, a prepared operating agreement or bylaws, and meeting minutes. Premium is $249.00: filing in 1 business day, plus the compliance and annual report service (first year included, then $100 a year) and a dedicated account manager. Every package says an additional $99 a year applies if you use Zenind's registered address and registered agent service. Separately priced: registered agent $99 a year in all 50 states and DC, operating agreement or bylaws $99 one-time on Basic, an extra BOI report $29, certificate of good standing $99 plus government fees, federal trademark registration $199 plus USPTO fees, sales and use tax registration $299 plus government fees, and online notary $25 plus $10 per extra seal.",
+   "price_note": "(price re-verified 2026-12-08 on Zenind’s public formation price page, USD) Basic is $0, Standard is $149 and Premium is $249, each a one-time service fee plus a state filing fee. State fees depend on the state and entity type. Zenind’s calculator also lists state fee payment processing and a coordination fee if you use your own registered agent. Zenind’s registered agent service is $99 a year. Premium includes the first year of the compliance and annual report service, then $100 a year, plus government fees.",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "The $0 Basic package covers filing only.",
+     "evidence": "(price re-verified 2026-12-08 on Zenind’s public formation price page, USD) Basic is $0, Standard is $149 and Premium is $249, each a one-time service fee plus a state filing fee.",
      "evidence_excerpt": null,
-     "source_url": "https://www.zenind.com/pricing",
+     "source_url": "https://lp.zenind.com/en-US/70ff6d11/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
-   "first_observed_at": "2026-10-07"
+   "price_verified_at": "2026-12-08",
+   "first_observed_at": "2026-12-08"
   }
  ]
 }

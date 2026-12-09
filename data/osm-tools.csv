@@ -1,7 +1,7 @@
 name,category,domain,from_price_usd_mo,flags,review_url,researched,entry_price,entry_price_terms,pricing_status,price_verified_at
-1Password,IT & Productivity,1password.com,3.99,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/1password-review/,2026-07,$3.99,"Individual · per month, regular rate billed annually",public,2026-11-30
+1Password,IT & Productivity,1password.com,3.99,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/1password-review/,2026-07,$3.99,"Individual · per month, regular rate billed annually",public,2026-12-08
 accessiBe,IT & Productivity,accessibe.com,59.0,,https://aibuildermarketplace.com/b2b/accessibe-review/,2026-07,$59,"Micro · per month for up to 5,000 monthly visits",public,2026-10-25
-AccuWeb Hosting,IT & Productivity,accuwebhosting.com,,renewal_jump,https://aibuildermarketplace.com/b2b/accuweb-hosting-review/,2026-07,€4.42,"VPS Edge · per month on a 24-month term, New York location",public,2026-10-07
+AccuWeb Hosting,IT & Productivity,accuwebhosting.com,4.95,renewal_jump|addons_extra,https://aibuildermarketplace.com/b2b/accuweb-hosting-review/,2026-07,$4.95,"VPS entry plan · per month, introductory price on a 24-month term, $118.80 upfront",public,2026-12-08
 Acronis,IT & Productivity,acronis.com,,addons_extra,https://aibuildermarketplace.com/b2b/acronis-review/,2026-07,€49.99,"Essentials · per year, one-year subscription for 1 computer, local backup only",public,2026-12-03
 ADP,HR & People,adp.com,,quote_only|per_seat,https://aibuildermarketplace.com/b2b/adp-review/,2026-07,,,quote_only,2026-11-20
 AIIPWorld,IT & Productivity,aiipworld.com,,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/aiipworld-review/,2026-07,$19,"Starter · Starter $19 a month or $190 a year on aiipworld.com/pricing, read…",public,2026-11-29
@@ -18,11 +18,11 @@ Atto,Operations & Workflow,attotime.com,5.65,per_seat|addons_extra|annual_lock,h
 Backlog,Operations & Workflow,backlog.com,35.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/backlog-review/,2026-07,$35,"Starter · Starter $35 a month billed monthly on nulab.com/pricing/backlog, read…",public,2026-12-03
 BackupMaster,Operations & Workflow,backupmaster.io,19.0,usage_metered,https://aibuildermarketplace.com/b2b/backupmaster-review/,2026-07,$19,Essentials · per month for a live store up to 300 orders a month,public,2026-11-19
 Barcodes Talk,Operations & Workflow,barcodestalk.com,,,https://aibuildermarketplace.com/b2b/barcodes-talk-review/,2026-07,,,see_details,2026-11-26
-Beautiful.ai,Operations & Workflow,beautiful.ai,14.5,per_seat,https://aibuildermarketplace.com/b2b/beautiful-ai-review/,2026-07,$14.50,Pro · per month billed annually,public,2026-11-30
+Beautiful.ai,Operations & Workflow,beautiful.ai,14.5,per_seat,https://aibuildermarketplace.com/b2b/beautiful-ai-review/,2026-07,$14.50,Pro · per month billed annually,public,2026-12-08
 Bill.com,Financial Operations,bill.com,49.0,per_seat|usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/bill-com-review/,2026-07,$49,per user per month,public,2026-10-30
 BillingNow,Finance & Accounting,billingnow.com,,,https://aibuildermarketplace.com/b2b/billingnow-review/,2026-07,$9.99,"a month, or $99.90 a year ($8.33/mo), 3-day trial, no card required",public,2026-11-19
 Bitdefender,IT & Productivity,bitdefender.com,,addons_extra,https://aibuildermarketplace.com/b2b/bitdefender-review/,2026-07,$32.50,a year per device (list price at 10 devices for one year),public,2026-09-25
-Bitvavo,Financial Operations,bitvavo.com,,,https://aibuildermarketplace.com/b2b/bitvavo-review/,2026-07,,,see_details,2026-11-24
+Bitvavo,Financial Operations,bitvavo.com,,,https://aibuildermarketplace.com/b2b/bitvavo-review/,2026-07,,,see_details,2026-12-08
 Bizee,Financial Operations,bizee.com,,free_tier,https://aibuildermarketplace.com/b2b/bizee-review/,2026-07,,,see_details,2026-10-15
 Blinq,IT & Productivity,blinq.me,9.99,addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/blinq-review/,2026-07,$9.99,"Premium, for individuals · billed monthly",public,2026-12-01
 Bokun,Operations & Workflow,bokun.io,49.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/bokun-review/,2026-07,$49,"Start · per month, cancel anytime per their own FAQ",public,2026-11-26
@@ -47,7 +47,7 @@ CloudTask,HR & People,cloudtask.com,,usage_metered,https://aibuildermarketplace.
 Cloudways,IT & Productivity,cloudways.com,14.0,addons_extra,https://aibuildermarketplace.com/b2b/cloudways-review/,2026-07,$14,"Micro… · per month, billed hourly at $0.0208 over a 672-hour month",public,2026-11-20
 Clutch,Operations & Workflow,clutch.co,,,https://aibuildermarketplace.com/b2b/clutch-review/,2026-07,,,see_details,2026-10-06
 CO2 Impact,Operations & Workflow,co2impact.co.uk,,,https://aibuildermarketplace.com/b2b/co2-impact-review/,2026-07,£468,"per year (£39/mo equiv., 2 users, 2 sites)",public,2026-11-22
-Compliancely,Financial Operations,compliancely.com,16.95,annual_lock,https://aibuildermarketplace.com/b2b/compliancely-review/,2026-07,$16.95,per month billed yearly ($19.95 monthly),public,2026-11-30
+Compliancely,Financial Operations,compliancely.com,16.95,annual_lock,https://aibuildermarketplace.com/b2b/compliancely-review/,2026-07,$16.95,per month billed yearly ($19.95 monthly),public,2026-12-08
 Connecteam,Operations & Workflow,connecteam.com,29.0,per_seat|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/connecteam-review/,2026-07,$29,"per month billed yearly ($35 monthly), covers first 30 users",public,2026-11-15
 Consensus,IT & Productivity,consensus.app,12.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/consensus-review/,2026-07,$12,"a month, billed annually ($20 billed monthly)",public,2026-11-30
 Contractor Foreman,Operations & Workflow,contractorforeman.com,49.0,annual_lock,https://aibuildermarketplace.com/b2b/contractor-foreman-review/,2026-07,$49,Basic · per month billed annually for the whole company with 1 user,public,2026-11-20
@@ -162,7 +162,7 @@ Oyster,HR & People,oysterhr.com,699.0,per_seat|addons_extra,https://aibuildermar
 Pabbly Connect,Operations & Workflow,pabbly.com,19.0,free_tier,https://aibuildermarketplace.com/b2b/pabbly-connect-review/,2026-07,$19,"Standard · Standard $19 a month for 10,000 tasks in the upgrade dialog of our own…",public,2026-11-26
 Pagely,IT & Productivity,pagely.com,99.0,usage_metered,https://aibuildermarketplace.com/b2b/pagely-review/,2026-07,$99,StartPress · StartPress $99 a month for 5 WordPress sites,public,2026-11-15
 Pangram,Operations & Workflow,pangram.com,20.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/pangram-review/,2026-07,$20,per month ($15 billed yearly),public,2026-11-28
-Papaya Global,HR & People,papayaglobal.com,499.0,per_seat,https://aibuildermarketplace.com/b2b/papaya-global-review/,2026-07,$499,"Employer of Record · per employee per month, and a published 'starting from' floor under…",public,2026-10-01
+Papaya Global,HR & People,papayaglobal.com,499.0,per_seat,https://aibuildermarketplace.com/b2b/papaya-global-review/,2026-07,$499,"Employer of Record · per employee per month, and a published 'starting from' floor under…",public,2026-12-08
 Parallels,IT & Productivity,parallels.com,,,https://aibuildermarketplace.com/b2b/parallels-review/,2026-07,€99.99,"Standard · Standard subscription list price per year for one Mac, 8 GB vRAM…",public,2026-11-08
 Parim,HR & People,parim.co,,,https://aibuildermarketplace.com/b2b/parim-review/,2026-07,£47,per month monthly starting price.,public,2026-11-29
 Passpack,IT & Productivity,passpack.com,,per_seat,https://aibuildermarketplace.com/b2b/passpack-review/,2026-07,$20,per user per year up to 20 people,public,2026-11-17
@@ -267,4 +267,4 @@ Zedonk,Operations & Workflow,zedonk.co.uk,,addons_extra,https://aibuildermarketp
 Zeffy,Financial Operations,zeffy.com,,free_tier,https://aibuildermarketplace.com/b2b/zeffy-review/,2026-07,,,see_details,2026-09-27
 ZenBusiness,Operations & Workflow,zenbusiness.com,,renewal_jump,https://aibuildermarketplace.com/b2b/zenbusiness-review/,2026-07,$199,a year and Worry-Free Compliance $199 a year,public,2026-11-27
 Zenfolio,Operations & Workflow,zenfolio.com,,renewal_jump,https://aibuildermarketplace.com/b2b/zenfolio-review/,2026-07,€6,Basic · Basic EUR 6 a month billed yearly (regular EUR 9)…,public,2026-12-03
-Zenind,Financial Operations,zenind.com,,free_tier,https://aibuildermarketplace.com/b2b/zenind-review/,2026-07,,,see_details,2026-10-07
+Zenind,Financial Operations,zenind.com,,free_tier,https://aibuildermarketplace.com/b2b/zenind-review/,2026-07,,,see_details,2026-12-08
