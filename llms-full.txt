@@ -250,7 +250,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/clickup-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: The spreadsheet importer (Settings > Imports / Exports) matched all five columns of our CSV to ClickUp fields automatically, then mapped the three status values one to one and previewed 3 valid rows before…
 - Verdict: ClickUp: Free Forever stays at $0 with unlimited tasks, unlimited free members and 60MB of storage. The everything-app breadth is also the downside.
-- Price: (corrected 2026-11-21, read on clickup.com/pricing in a rendered browser) ClickUp has rebuilt its plan ladder since our 30 September reading. Free Forever stays at $0 with unlimited tasks, unlimited free members and 60MB of storage.
+- Price: Read 10 December 2026 on https://clickup.com/pricing. Core, Business and Max still show $9, $17 and $100 per user per month on yearly billing.
 
 ## CloudTask
 - Review: https://officesoftwaremarketplace.com/cloudtask-review.html
@@ -525,8 +525,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Freshservice
 - Review: https://officesoftwaremarketplace.com/freshservice-review.html
 - Hands-on: tested by us on 2026-10-08
-- Verdict: Freshservice: The page's own plan data still carries $139 annual and $167 monthly for it. The $19 headline rarely survives contact with a real deployment.
-- Price: (price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 on annual billing, $35 in the plan data's monthly field; orchestration packs $250; MCP action packs $15; e-signature $90; project management $15; Business Agent $49; connector tasks $80) unchanged) (price re-verified…
+- Verdict: Freshservice, Read 10 December 2026 on https://www.freshworks.com/freshservice/pricing/. The $19 headline rarely survives contact with a real deployment.
+- Price: Read 10 December 2026 on https://www.freshworks.com/freshservice/pricing/. The public annual cards and the monthly USD values in the page data still show Starter $19/$29, Growth $49/$59 and Pro $99/$119 per agent.
 
 ## GCheck
 - Review: https://officesoftwaremarketplace.com/gcheck-review.html
@@ -682,7 +682,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/jibble-review.html
 - Hands-on: tested by us on 2026-09-25
 - Verdict: Jibble: Growth €3.79 annually or €4.99 monthly. Free forever with unlimited users holds up: the plan a new account lands on is Free, €0, with no card.
-- Price: (read 2026-09-25 inside a new Jibble account, signed in from the Netherlands; euros, excluding VAT) Jibble still publishes no prices on its public site — jibble.io/pricing, /plans and /upgrade-plans land on the homepage — but the account carries a full price table behind its upgrade button. Four plans, per user per month: Free, €0, 'forever', for unlimited members; Essential €1.79 billed annually or €2.99…
+- Price: (read 8 December 2026 in the upgrade table of an existing Jibble account from the Netherlands, in euros) Jibble still publishes no prices on its public site — jibble.io/pricing, /plans and /upgrade-plans land on the homepage — but the account carries a full price table behind its upgrade button. Four plans, per user per month: Free, €0, 'forever', for unlimited members; Essential €1.79 billed annually or €2.99…
 
 ## Jobber
 - Review: https://officesoftwaremarketplace.com/jobber-review.html
