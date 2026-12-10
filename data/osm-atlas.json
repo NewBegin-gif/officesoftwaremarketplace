@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 271,
-  "flags": 451,
+  "flags": 452,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1121,8 +1121,17 @@
    "entry_price": "$1.95",
    "entry_price_terms": "per month on the first 36-month term through 31 December 2026",
    "pricing_status": "public",
-   "price_note": "Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026. Starter, Pro and Turbo cost $1.95, $2.95 and $3.95 a month for the first 36 months, or $3.49, $4.49 and $5.49 on 12-month plans. Published regular rates are $11.95, $17.95 and $21.95 a month on the 36-month cards and $14.95, $19.95 and $23.95 on the 12-month cards. The discount applies at checkout without a code, through 31 December 2026 at 11:59 p.m. EST, and covers new services only. WordPress Hosting has the same sale rates. Managed WordPress is a separate product and is outside this sale. Reseller hosting starts at $17.95/mo (Kickstart, regular $34.95) and managed Cloud VPS at $32.95/mo (Cloud 1, regular $59.95).",
-   "flags": [],
+   "price_note": "Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026. Starter, Pro and Turbo cost $1.95, $2.95 and $3.95 a month for the first 36 months, or $3.49, $4.49 and $5.49 on 12-month plans. On 36-month plans, the $1.95/mo Starter offer renews at $11.95/mo, Pro renews at $17.95/mo and Turbo at $21.95/mo. On 12-month plans the regular rates are $14.95, $19.95 and $23.95 a month. The discount applies at checkout without a code, through 31 December 2026 at 11:59 p.m. EST, and covers new services only. WordPress Hosting has the same sale rates. Managed WordPress is a separate product and is outside this sale. Reseller hosting starts at $17.95/mo (Kickstart, regular $34.95) and managed Cloud VPS at $32.95/mo (Cloud 1, regular $59.95).",
+   "flags": [
+    {
+     "flag": "renewal_jump",
+     "evidence": "On 36-month plans, the $1.95/mo Starter offer renews at $11.95/mo, Pro renews at $17.95/mo and Turbo at $21.95/mo.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-09"
+    }
+   ],
    "researched": "2026-07",
    "price_verified_at": "2026-12-09",
    "first_observed_at": null
@@ -4689,19 +4698,19 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(prices read 22 September 2026 in a live browser on www.ownr.co/pricing, all amounts in Canadian dollars - Ownr sells into Canada only) The page has two selectors, jurisdiction and structure, and shows different cards for each combination, so there is no single ladder. It also now leads with the discounted price rather than the regular one, which is the first thing to correct for.\n\nSole proprietorship, Ontario: the card reads Free with an RBC bank account, plus applicable taxes, under a banner offering to save CA$49 on the regular price by opening one. So the published regular price is CA$49 and the advertised price is nothing. It covers the government fees, business name searches, the registration number and documents, document storage, chat support and Ownr Perks.\n\nIncorporation is priced identically in Ontario and federally: the Online Minute Book Plan at CA$199 with an RBC bank account, renewing annually at CA$199, and the Managed Corporation Plan at CA$698 with an RBC bank account, renewing annually at CA$599. Both cards state they include the one-time government and filing fees. The banner offers CA$300 off for opening an RBC account, which puts the regular first-year price at CA$499 and CA$998.\n\nBritish Columbia, which the selector labels Canadian Provincial, costs more to enter and the same to keep: Online Minute Book CA$399 with an RBC bank account renewing at CA$199, Managed Corporation CA$898 renewing at CA$599, with the same CA$300 rebate - so CA$699 and CA$1,198 at the regular price. The renewal rate is the same in every jurisdiction; only the incorporation year differs.\n\nThree add-ons exist and all three are locked to the Managed Corporation Plan: Managed Shareholders at CA$297 a year including three shareholders and CA$99 a year for each one after that; Managed Employees and Contractors at CA$99 a year including three and CA$39 for each extra; and an Employee Stock Option Plan at CA$999 a year.\n\nTwo things on that page do not agree. Every plan card says it includes the one-time government and filing fees, while the small print under the comparison table says prices do not include government registry fees and that such fees are payable at the time of filing. Read the quote at checkout rather than the card.\n\nAnd the RBC offer is not a cashback that arrives later. Ownr's help centre describes it as an instant discount taken at payment - CA$49 off a sole proprietorship, CA$300 off an incorporation - on the condition that you open an RBC business bank account at a branch within 60 days. Miss that window and the rebated amount is charged back to the card you paid with; open the account later and it is refunded once you tell Ownr's team. If a branch visit inside two months is not certain, budget the regular price.",
+   "price_note": "(prices re-read 10 December 2026 in a headless browser on www.ownr.co/pricing, first read 22 September 2026; all amounts in Canadian dollars - Ownr sells into Canada only) The page has two selectors, jurisdiction and structure, and shows different cards for each combination, so there is no single ladder. It also now leads with the discounted price rather than the regular one, which is the first thing to correct for.\n\nSole proprietorship, Ontario: the card reads Free with an RBC bank account, plus applicable taxes, under a banner offering to save CA$49 on the regular price by opening one. So the published regular price is CA$49 and the advertised price is nothing. It covers the government fees, business name searches, the registration number and documents, document storage, chat support and Ownr Perks.\n\nSince the plans were renamed, incorporation has three plans, and the page no longer shows the Online Minute Book Plan and Managed Corporation Plan names we read in September. In Ontario and federally the cards read Launch at CA$199 with an RBC bank account, renewing annually at CA$199; Flex at CA$599, renewing at CA$599; and Grow at CA$999, renewing at CA$999. The banner offers CA$300 off for opening an RBC account, which puts the regular first-year price at CA$499, CA$899 and CA$1,299. British Columbia, which the selector labels Canadian Provincial, costs more to enter and the same to keep: Launch CA$399, Flex CA$799 and Grow CA$1,199 with an RBC bank account, renewing at the same CA$199, CA$599 and CA$999, and with the same CA$300 rebate, so CA$699, CA$1,099 and CA$1,499 at the regular price. Alberta read CA$299, CA$699 and CA$1,099. The renewal rate is the same in every jurisdiction; only the incorporation year differs.\n\nWhat the plans include, as the page and Ownr's help centre list it: Launch has the corporate registration, the business name registration, the annual return filing, the online minute book and up to 3 user seats; a GST/HST registration is a CA$50 add-on, and each company update (a director, officer, address or share change) costs CA$229. Flex adds three company updates a year, up to 50 user seats, the template library (shareholder and founder IP agreements, NDAs and more), employee and share management and a free GST/HST registration. Grow adds unlimited company updates, SAFEs and convertible notes, priority support, free T2 DIY tax filing through CloudTax and free Ownr Accounting. Ownr Accounting is a CA$10 a month add-on on Launch and Flex, and an Employee Stock Option Plan is CA$999 a year, offered only on Grow.\n\nTwo things on that page do not agree. Every plan card says it includes the one-time government and filing fees, while the small print under the comparison table says prices do not include government registry fees and that such fees are payable at the time of filing. Read the quote at checkout rather than the card.\n\nAnd the RBC offer is not a cashback that arrives later. Ownr's help centre describes it as an instant discount taken at payment - CA$49 off a sole proprietorship, CA$300 off an incorporation - on the condition that you open an RBC business bank account at a branch within 60 days. Miss that window and the rebated amount is charged back to the card you paid with; open the account later and it is refunded once you tell Ownr's team. If a branch visit inside two months is not certain, budget the regular price.",
    "flags": [
     {
      "flag": "addons_extra",
-     "evidence": "Three add-ons exist and all three are locked to the Managed Corporation Plan: Managed Shareholders at CA$297 a year including three shareholders and CA$99 a year for each one after that; Managed Employees and Contractors at CA$99 a year including three and CA$39 for each extra; and an Employee Stock Option Plan at CA$999 a year.",
-     "evidence_excerpt": "Three add-ons exist and all three are locked to the Managed Corporation Plan: Managed Shareholders at CA$297 a year including three shareholders and CA$99 a year for each one after that; Managed Empl…",
+     "evidence": "What the plans include, as the page and Ownr's help centre list it: Launch has the corporate registration, the business name registration, the annual return filing, the online minute book and up to 3 user seats; a GST/HST registration is a CA$50 add-on, and each company update (a director, officer, address or share change) costs CA$229.",
+     "evidence_excerpt": "What the plans include, as the page and Ownr's help centre list it: Launch has the corporate registration, the business name registration, the annual return filing, the online minute book and up to 3…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-22"
+     "verified_at": "2026-12-10"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-22",
+   "price_verified_at": "2026-12-10",
    "first_observed_at": null
   },
   {
@@ -5973,9 +5982,9 @@
    "category": "Operations & Workflow",
    "domain": "sign.plus",
    "review_url": "https://aibuildermarketplace.com/b2b/sign-plus-review/",
-   "from_price_usd_mo": 9.99,
+   "from_price_usd_mo": null,
    "entry_price": "$9.99",
-   "entry_price_terms": "Personal, billed… · per month, Personal card on sign.plus/pricing, read 9 December 2026",
+   "entry_price_terms": "Personal, billed… · per month, billed annually at $119.99 a year",
    "pricing_status": "public",
    "price_note": "(read 2026-12-09 on sign.plus/pricing, USD, earlier readings 2026-09-10, 2026-09-27 and 2026-11-19 gave the same plan figures) A separate subscription from Fax.Plus, with annual and monthly rates side by side. Free: 3 signature requests in total, 1 template, 1 user. Personal $9.99 a month billed annually, $119.99 a year, $14.99 monthly (1 user, 10 signature requests a month, 5 templates, Sign Myself, reminders, expiry dates, audit trail, mobile app, cloud storage integration, Gmail extension, free access to Scan.Plus Pro). Professional $19.99 per user a month billed annually, $239.99 a year, $29.99 monthly (up to 5 users, unlimited requests, 10 templates, folders, SMS authentication with 100 free SMS then credit packs, in-person signing, public forms, collect attachments, ID verification, request via SMS or WhatsApp). Business $29.99 per user, $359.99 a year, $49.99 monthly (multiple users, unlimited templates, document sharing, Zapier, custom branding). Enterprise $49.99 per user, $599.99 a year, $79.99 monthly (SSO, HIPAA-compliant with BAA, PHIPA, advanced security controls, data residency, priority support). Sign.Plus advertises 'save up to 40% with annual plans'. SMS or WhatsApp requests per seat per month: Professional 10, Business 30, Enterprise 150. Qualified Electronic Signatures (eIDAS and ZertES): all plans, $5 per recipient, credit packs of 10 to 1,000. The eSignature API is priced separately: Essential $75.99 a month ($911.99 a year, 50 requests a month), Grow $279.99 ($3,359.99, 200), Scale $659.99 ($7,919.99, 600), Enterprise on request. Taxes are excluded.",
    "flags": [

@@ -39,7 +39,7 @@ Bybit,Financial Operations,bybit.com,,,https://aibuildermarketplace.com/b2b/bybi
 Cal.com,Operations & Workflow,cal.com,12.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/cal-com-review/,2026-07,$12,"Teams (billed yearly) · per month, first paid plan per user on cal.com/pricing, billed yearly",public,2026-11-22
 Carbon6,Operations & Workflow,carbon6.io,,,https://aibuildermarketplace.com/b2b/carbon6-review/,2026-07,,,see_details,2026-11-20
 Checkr,Operations & Workflow,checkr.com,,addons_extra,https://aibuildermarketplace.com/b2b/checkr-review/,2026-07,$29.99,"Basic · per report, pay-as-you-go per report: Basic $29.99, Essential $59.99, Complete…",public,2026-11-26
-ChemiCloud,IT & Productivity,chemicloud.com,1.95,,https://aibuildermarketplace.com/b2b/chemicloud-review/,2026-07,$1.95,per month on the first 36-month term through 31 December 2026,public,2026-12-09
+ChemiCloud,IT & Productivity,chemicloud.com,1.95,renewal_jump,https://aibuildermarketplace.com/b2b/chemicloud-review/,2026-07,$1.95,per month on the first 36-month term through 31 December 2026,public,2026-12-09
 ChristianSteven,Operations & Workflow,christiansteven.com,249.59,,https://aibuildermarketplace.com/b2b/christiansteven-review/,2026-07,$249.59,"PBRS up to 100 peak… · per month, PBRS Option 1, up to 100 peak outputs and 1 installation, shown…",public,2026-11-12
 Claude,IT & Productivity,claude.ai,17.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/claude-review/,2026-07,$17,"a month billed annually ($200 upfront), or $20 a month billed monthly",public,2026-10-11
 ClickUp,Operations & Workflow,clickup.com,9.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/clickup-review/,2026-07,$9,"Core, per user · per month, billed yearly",public,2026-12-10
@@ -158,7 +158,7 @@ NordPass,IT & Productivity,nordpass.com,,per_seat|renewal_jump|free_tier,https:/
 NordVPN,IT & Productivity,nordvpn.com,,per_seat|renewal_jump|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/nordvpn-review/,2026-07,€3.49,per month on the two-year plan (€94.23 for the first 27 months),public,2026-10-14
 Nouswise,IT & Productivity,nouswise.com,19.99,annual_lock,https://aibuildermarketplace.com/b2b/nouswise-review/,2026-07,$19.99,"a month and Pro $49.99, both billed monthly",public,2026-10-12
 Optery,Security,optery.com,3.25,per_seat,https://aibuildermarketplace.com/b2b/optery-review/,2026-07,$3.25,Core · per month billed yearly ($39 a year),public,2026-10-24
-Ownr,Operations & Workflow,ownr.co,,addons_extra,https://aibuildermarketplace.com/b2b/ownr-review/,2026-07,,,see_details,2026-09-22
+Ownr,Operations & Workflow,ownr.co,,addons_extra,https://aibuildermarketplace.com/b2b/ownr-review/,2026-07,,,see_details,2026-12-10
 Oyster,HR & People,oysterhr.com,699.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/oyster-review/,2026-07,$699,per employee a month,public,2026-11-29
 Pabbly Connect,Operations & Workflow,pabbly.com,19.0,free_tier,https://aibuildermarketplace.com/b2b/pabbly-connect-review/,2026-07,$19,"Standard · Standard $19 a month for 10,000 tasks in the upgrade dialog of our own…",public,2026-11-26
 Pagely,IT & Productivity,pagely.com,99.0,usage_metered,https://aibuildermarketplace.com/b2b/pagely-review/,2026-07,$99,StartPress · StartPress $99 a month for 5 WordPress sites,public,2026-11-15
@@ -205,7 +205,7 @@ ShopRaise Workplace Giving,HR & People,shopraise.com,2.0,per_seat|addons_extra,h
 Shore,Operations & Workflow,shore.com,,,https://aibuildermarketplace.com/b2b/shore-review/,2026-07,€49.90,"per month billed yearly, €59.90 monthly (Booking, up to 5 staff)",public,2026-11-27
 Shortcut Chat,IT & Productivity,shortcutchat.com,20.0,usage_metered|annual_lock,https://aibuildermarketplace.com/b2b/shortcut-chat-review/,2026-07,$20,Pro · Pro billed monthly,public,2026-11-15
 ShortlistIQ,HR & People,shortlistiq.com,49.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/shortlistiq-review/,2026-07,$49,"Basic · labelled per month, up to 20 invited applicants a month, one AI…",public,2026-11-25
-Sign.Plus,Operations & Workflow,sign.plus,9.99,per_seat|usage_metered|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/sign-plus-review/,2026-07,$9.99,"Personal, billed… · per month, Personal card on sign.plus/pricing, read 9 December 2026",public,2026-12-09
+Sign.Plus,Operations & Workflow,sign.plus,,per_seat|usage_metered|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/sign-plus-review/,2026-07,$9.99,"Personal, billed… · per month, billed annually at $119.99 a year",public,2026-12-09
 Signable,Operations & Workflow,signable.com,,usage_metered,https://aibuildermarketplace.com/b2b/signable-review/,2026-07,,,see_details,2026-12-06
 Signeasy,Productivity,signeasy.com,10.0,per_seat,https://aibuildermarketplace.com/b2b/signeasy-review/,2026-07,$10,"per month billed yearly ($120/yr), single seat",public,2026-11-13
 SignNow,Operations & Workflow,signnow.com,8.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/signnow-review/,2026-07,$8,per month billed annually,public,2026-09-26
