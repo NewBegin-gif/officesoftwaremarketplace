@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 249 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-10.
+> All 250 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-11.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -862,7 +862,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/ownr-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Ownr: The page has two selectors, jurisdiction and structure, and shows different cards for each combination, so there is no single ladder.
-- Price: (prices read 22 September 2026 in a live browser on www.ownr.co/pricing, all amounts in Canadian dollars - Ownr sells into Canada only) The page has two selectors, jurisdiction and structure, and shows different cards for each combination, so there is no single ladder. It also now leads with the discounted price rather than the regular one, which is the first thing to correct for.
+- Price: (prices re-read 10 December 2026 in a headless browser on www.ownr.co/pricing, first read 22 September 2026; all amounts in Canadian dollars - Ownr sells into Canada only) The page has two selectors, jurisdiction and structure, and shows different cards for each combination, so there is no single ladder. It also now leads with the discounted price rather than the regular one, which is the first thing to correct for.
 
 ## Oyster
 - Review: https://officesoftwaremarketplace.com/oyster-review.html
@@ -1136,8 +1136,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Sign.Plus
 - Review: https://officesoftwaremarketplace.com/sign-plus-review.html
-- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Sign.Plus, Free: 3 signature requests in total, 1 template, 1 user. We have not used Sign.Plus, so everything here comes from Alohi's pages.
+- Hands-on: tested by us on 2026-12-10. Measured 2026-12-10: Text we checked: "Free: 3 signature requests in total". What we saw: Home showed 3 documents remaining before the test and 2 after we sent one request. The counter stayed at 2 after the document was…
+- Verdict: Sign.Plus, Free: 3 signature requests in total, 1 template, 1 user. We tested only the Free plan, on 10 December 2026.
 - Price: (read 2026-12-09 on sign.plus/pricing, USD, earlier readings 2026-09-10, 2026-09-27 and 2026-11-19 gave the same plan figures) A separate subscription from Fax.Plus, with annual and monthly rates side by side. Free: 3 signature requests in total, 1 template, 1 user.
 
 ## Signable
@@ -1397,6 +1397,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: tested by us on 2026-11-02. Measured 2026-11-02: The trial banner read 'Free Trial - 6 days 23h 58m 54s remaining', which matches the 7-day trial on the pricing page, and said to purchase to remove VideoScribe watermarks.
 - Verdict: VideoScribe: Lite is €34.00 a month billed monthly, or €13.75 a month billed annually at €165.00. Payments are non-refundable according to the help centre.
 - Price: (re-verified 2026-11-26 on videoscribe.co/pricing, annual view plus the monthly prices in the page's structured data, in euros: unchanged; the page adds that 5 or more licences on Core or Max qualify for a discount) (read 2026-10-18 in a browser on videoscribe.co/pricing in the monthly and annual view, from a Netherlands connection, prices shown in euros; the cards do not say whether tax is included) Three paid…
+
+## WebCatalog
+- Review: https://officesoftwaremarketplace.com/webcatalog-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: WebCatalog: Pro is $5 per user per month billed annually or $6 billed monthly, plus local taxes. The honest question is whether you need the paid tier at all.
+- Price: (re-read 25 September 2026 on webcatalog.io/en/pricing in a browser, both billing toggles, USD) Basic is free and no card is required: 2 desktop apps, 2 profiles and 1 space, with cloud sync, to-dos, focus mode and curated wallpapers. Pro is $5 per user per month billed annually or $6 billed monthly, plus local taxes, and lifts the caps to unlimited apps, profiles and spaces, with an ad-free experience, pages,…
 
 ## Wing Assistant
 - Review: https://officesoftwaremarketplace.com/wing-assistant-review.html

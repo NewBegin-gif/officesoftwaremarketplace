@@ -785,6 +785,16 @@ Their own pages lag their announcements, too, though less than they did. Passpac
     </video:video>
   </url>
   <url>
+    <loc>https://officesoftwaremarketplace.com/signthis-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZZGSJuobS64/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>SignThis Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>The standout feature, sender-required palm verification, needs a paid plan, the Very app on every signer&#x27;s phone, and extra envelopes per signer, and we have not tested it. The product leaves out notarization, identity-document checks, contract lifecycle management and ready-made integrations.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ZZGSJuobS64</video:player_loc>
+    <video:publication_date>2026-12-10T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://officesoftwaremarketplace.com/signable-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/nJ3hDM-IYwo/hqdefault.jpg</video:thumbnail_loc>
@@ -1045,6 +1055,16 @@ The one critical review is a warning about putting a script in front of your sto
       <video:description>The free plan keeps only the current and the previous week of planner history open (the pricing page says two weeks; in our test on 21 October 2026 everything older was greyed out behind Plus) and caps uploads at 5MB, so anyone using it as a daily planner will need Plus. Pro&#x27;s headline is AI control of your workspace, but several of its AI permissions, including editing structure and access rights, are still marked soon. Refund windows are short on monthly plans, 72 hours, and discounted plans are not refundable at all. Only annual Plus can be upgraded to Pro with a credit for what you paid. Prices are per user and VAT may apply. The user count on the site is xTiles&#x27; own claim. Our team tested the free plan on 21 October 2026; the findings are further down this page.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/ox_tmgIwFt8</video:player_loc>
     <video:publication_date>2026-11-03T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://officesoftwaremarketplace.com/zastech-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zYIQrkBEwp8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>zastech Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>Each tool does one narrow job, so a business that needs full accounting still needs separate software. A license covers up to three browsers and files live on your device, so there is no shared team workspace unless you buy a team plan. The privacy claim comes from the vendor and we have not checked it. The catalogue is new and we have no buyer reports.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/zYIQrkBEwp8</video:player_loc>
+    <video:publication_date>2026-12-10T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
