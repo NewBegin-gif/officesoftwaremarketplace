@@ -2052,7 +2052,7 @@
    "entry_price": "$35.99",
    "entry_price_terms": "a month billed annually ($44.99 monthly) for 2 domains",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-10-04 and again 2026-10-21 on easydmarc.com/pricing, which now redirects to /pricing/businesses; the four amounts are unchanged since 26 August 2026, the plan structure around them changed by 4 October and was the same on 21 October) Plus is 44.99 a month, or 35.99 billed annually, for 2 domains, three months of report history and a monthly volume selector of 100,000, 500,000 or 1,000,000 messages. Premium is 89.99, or 71.99 annually, for 4 domains, a year of history and up to 5,000,000 messages, adding AI agents that read the reports, proactive DMARC alerts, EasySPF, email support and a dedicated CS manager on the yearly plan only. Both open with a free trial and no credit card. Users are now unlimited on every tier, where on 17 September Plus allowed one invited user. The former Enterprise tier is split into two quoted plans: Deliverability (up to unlimited domains, custom volume, up to three years of history, DNS Manager and Sender Insights, delivery analytics, reputation monitoring and inbox placement tests, a dedicated DMARC engineer as a paid add-on) and Enterprise: Email Trust (adding Threat Intelligence, an included DMARC engineer, SSO, API access and audit logs). The page no longer lists a Free plan. Subdomains are detected automatically and do not count toward the domain limit. Past the monthly quota, the page's own tooltip says additional reports are not processed until the next billing cycle. Annual billing is marked Save 20% plus bonus features, and MSPs get a separate tab. On the currency: read from the Netherlands the page prints these as euro amounts and read over a US connection as the identical dollar figures, so €44.99 there is $44.99 here: the symbol changes and the number does not.",
+   "price_note": "(re-read 2026-10-04, 2026-10-21 and 2026-12-13 on easydmarc.com/pricing/businesses; the four amounts are unchanged since 26 August 2026, the plan structure around them changed by 4 October and was the same on 21 October and 13 December, when the cards were named DMARC Plus and DMARC Premium) Plus is 44.99 a month, or 35.99 billed annually, for 2 domains, three months of report history and a monthly volume selector of 100,000, 500,000 or 1,000,000 messages. Premium is 89.99, or 71.99 annually, for 4 domains, a year of history and up to 5,000,000 messages, adding AI agents that read the reports, proactive DMARC alerts, EasySPF, email support and a dedicated CS manager on the yearly plan only. Both open with a free trial and no credit card. Users are now unlimited on every tier, where on 17 September Plus allowed one invited user. The former Enterprise tier is split into two quoted plans: Deliverability (up to unlimited domains, custom volume, up to three years of history, DNS Manager and Sender Insights, delivery analytics, reputation monitoring and inbox placement tests, a dedicated DMARC engineer as a paid add-on) and Enterprise: Email Trust (adding Threat Intelligence, an included DMARC engineer, SSO, API access and audit logs). The page no longer lists a Free plan. Subdomains are detected automatically and do not count toward the domain limit. Past the monthly quota, the page's own tooltip says additional reports are not processed until the next billing cycle. The volume selector carries its own prices (read 13 December 2026, in euros): Plus €74.99 a month or €59.99 annually at 500,000 messages and €139.99 or €111.99 at 1,000,000; Premium €139.99 or €111.99 at 500,000, €239.99 or €191.99 at 1,000,000 and €374.99 or €299.99 at 5,000,000. Annual billing is marked Save 20% plus bonus features, and MSPs get a separate tab. On the currency: read from the Netherlands the page prints these as euro amounts and read over a US connection as the identical dollar figures, so €44.99 there is $44.99 here: the symbol changes and the number does not.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -2060,7 +2060,7 @@
      "evidence_excerpt": "The former Enterprise tier is split into two quoted plans: Deliverability (up to unlimited domains, custom volume, up to three years of history, DNS Manager and Sender Insights, delivery analytics, r…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-12-13"
     },
     {
      "flag": "annual_lock",
@@ -2068,11 +2068,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-12-13"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-21",
+   "price_verified_at": "2026-12-13",
    "first_observed_at": "2026-10-04"
   },
   {
@@ -3163,25 +3163,25 @@
    "review_url": "https://aibuildermarketplace.com/b2b/hive-review/",
    "from_price_usd_mo": 5.0,
    "entry_price": "$5",
-   "entry_price_terms": "per user a month, yearly billing",
+   "entry_price_terms": "Starter · per user a month billed annually ($7 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-18) Free forever for up to 10 workspace members, with 1,000 AI credits a month by the pricing page and 200MB of storage (a new account we tested on 21 October 2026, with no subscription, showed 5,000 of 5,000 AI credits included, resetting a month later, and a default AI spending limit of $500 a day; whether the extra credits are a one-off starting allowance is not established); Starter $5 per user a month and Teams $12 per user a month on yearly billing, which the page states saves 33% against monthly; Enterprise is custom. Read the Starter row before you pay for it: it lifts storage to unlimited and AI credits to 3,000 a month, but it keeps the same 10-member cap as Free and adds a 10-project cap. Only Teams, at $12 with 5,000 AI credits, gives unlimited workspace members. The add-ons are the part to budget: proofing and approvals, timesheets, team resourcing, advanced dashboards, SSO and enterprise controls, and external users each cost $5 per user a month on top, which their own calculator confirms. Two further add-ons, CRM and Finance, are listed on the page with no price at all. The external-user add-on includes 5 external licences per seat.",
+   "price_note": "(re-verified 2026-12-13 on hive.com/pricing and hive.com/llms.txt; corrected) Free forever for up to 10 workspace members with 200MB of storage. The free plan no longer carries AI credits: Hive's llms.txt, read 13 December 2026, says Free Forever \"covers core project management without AI credits\" and that \"Free trials include the full Teams allowance\". Until our 18 October 2026 reading the pricing page gave Free 1,000 AI credits a month; the new account we tested on 21 October 2026 showed 5,000 of 5,000 credits, which fits the trial wording. Starter is $5 per user a month billed annually ($7 monthly) and Teams $12 per user a month billed annually ($18 monthly). The toggle says yearly saves 33%; that holds for Teams ($12 against $18), while Starter is $5 against $7, about 29%. Enterprise is custom. Read the Starter row before you pay for it: it lifts storage to unlimited and AI credits to 3,000 a month, but it keeps the same 10-member cap as Free and adds a 10-project cap. Only Teams, at $12 with 5,000 AI credits, gives unlimited workspace members. The add-ons are the part to budget: proofing and approvals, timesheets, team resourcing, advanced dashboards, SSO and enterprise security, and external users each cost $5 per user a month on top. Finance and CRM, which the page listed without a price on 18 October, are now priced in its FAQ: Finance at $12 per user a month and CRM at $29 per selected seat a month. The external-user add-on includes 5 external licences per seat. New on the page is a 90-Day Adoption Guarantee: if the initial user groups are not trained and actively using Hive within 90 days, Hive says it refunds three months of subscription fees.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "The add-ons are the part to budget: proofing and approvals, timesheets, team resourcing, advanced dashboards, SSO and enterprise controls, and external users each cost $5 per user a month on top, which their own calculator confirms.",
-     "evidence_excerpt": "The add-ons are the part to budget: proofing and approvals, timesheets, team resourcing, advanced dashboards, SSO and enterprise controls, and external users each cost $5 per user a month on top, whi…",
+     "evidence": "Starter is $5 per user a month billed annually ($7 monthly) and Teams $12 per user a month billed annually ($18 monthly).",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-18"
+     "verified_at": "2026-12-13"
     },
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 2026-10-18) Free forever for up to 10 workspace members, with 1,000 AI credits a month by the pricing page and 200MB of storage (a new account we tested on 21 October 2026, with no subscription, showed 5,000 of 5,000 AI credits included, resetting a month later, and a default AI spending limit of $500 a day; whether the extra credits are a one-off starting allowance is not established); Starter $5 per user a month and Teams $12 per user a month on yearly billing, which the page states saves 33% against monthly; Enterprise is custom.",
-     "evidence_excerpt": "(re-verified 2026-10-18) Free forever for up to 10 workspace members, with 1,000 AI credits a month by the pricing page and 200MB of storage (a new account we tested on 21 October 2026, with no subsc…",
+     "evidence": "Until our 18 October 2026 reading the pricing page gave Free 1,000 AI credits a month; the new account we tested on 21 October 2026 showed 5,000 of 5,000 credits, which fits the trial wording.",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-18"
+     "verified_at": "2026-12-13"
     },
     {
      "flag": "addons_extra",
@@ -3189,20 +3189,20 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-18"
+     "verified_at": "2026-12-13"
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 2026-10-18) Free forever for up to 10 workspace members, with 1,000 AI credits a month by the pricing page and 200MB of storage (a new account we tested on 21 October 2026, with no subscription, showed 5,000 of 5,000 AI credits included, resetting a month later, and a default AI spending limit of $500 a day; whether the extra credits are a one-off starting allowance is not established); Starter $5 per user a month and Teams $12 per user a month on yearly billing, which the page states saves 33% against monthly; Enterprise is custom.",
-     "evidence_excerpt": "(re-verified 2026-10-18) Free forever for up to 10 workspace members, with 1,000 AI credits a month by the pricing page and 200MB of storage (a new account we tested on 21 October 2026, with no subsc…",
+     "evidence": "(re-verified 2026-12-13 on hive.com/pricing and hive.com/llms.txt; corrected) Free forever for up to 10 workspace members with 200MB of storage.",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-18"
+     "verified_at": "2026-12-13"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-18",
-   "first_observed_at": "2026-10-18"
+   "price_verified_at": "2026-12-13",
+   "first_observed_at": "2026-12-13"
   },
   {
    "name": "HOL Guard",
@@ -3841,9 +3841,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/leavo-review/",
    "from_price_usd_mo": 2.5,
    "entry_price": "$2.50",
-   "entry_price_terms": "per user a month billed yearly",
+   "entry_price_terms": "Professional · per user a month billed yearly ($3 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-08-17, 2026-10-07 and 2026-10-19 against leavo.com/en/pricing) (2026) 30-day free trial with unlimited members and no credit card (a trial, not a permanent free plan). Professional $2.50/user/mo billed yearly ($450 a year for 15 members) or $3/user/mo billed monthly, and adds unlimited features and overtime banking; Premium $4.17/user/mo billed yearly ($750 a year for 15 members) or $5/user/mo billed monthly. Priced per user; the page describes yearly billing as 2 months free. Plan changes take effect immediately and are prorated, and adding a member raises the subscription quantity automatically at a prorated charge. Professional and Premium can also be paid by bank transfer against a monthly invoice; volume pricing for large teams goes through sales.",
+   "price_note": "(price re-verified 2026-08-17, 2026-10-07, 2026-10-19 and 2026-12-13 against leavo.com/en/pricing) (2026) 30-day free trial with unlimited members and no credit card (a trial, not a permanent free plan). Professional $2.50/user/mo billed yearly ($450 a year for 15 members) or $3/user/mo billed monthly, and adds unlimited features and overtime banking; Premium $4.17/user/mo billed yearly ($750 a year for 15 members) or $5/user/mo billed monthly. Priced per user; the page describes yearly billing as 2 months free. Plan changes take effect immediately and are prorated, and adding a member raises the subscription quantity automatically at a prorated charge. Professional and Premium can also be paid by bank transfer against a monthly invoice; volume pricing for large teams goes through sales.",
    "flags": [
     {
      "flag": "per_seat",
@@ -3851,11 +3851,11 @@
      "evidence_excerpt": "Professional $2.50/user/mo billed yearly ($450 a year for 15 members) or $3/user/mo billed monthly, and adds unlimited features and overtime banking; Premium $4.17/user/mo billed yearly ($750 a year …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-19"
+     "verified_at": "2026-12-13"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-19",
+   "price_verified_at": "2026-12-13",
    "first_observed_at": "2026-08-17"
   },
   {
@@ -6155,7 +6155,7 @@
    "entry_price": "€11.90",
    "entry_price_terms": "per month billed annually (€13.90 monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-16 and again 2026-10-20 on simplybook.me/en/pricing, EUR, priceCurrency 'EUR' in the page's own markup) Free plan, EUR 0 a month: 50 bookings a month, 1 custom feature, 1 provider, no card needed. Basic EUR 11.9 a month billed annually or EUR 13.9 monthly: 100 bookings, 3 custom features, 5 providers. Standard EUR 24.9 billed annually or EUR 29.9 monthly: 500 bookings, 8 custom features, 15 providers. Premium EUR 49.9 billed annually or EUR 59.9 monthly: 2,000 bookings, unlimited custom features, 30 providers. Enterprise is custom-priced after a call. Annual billing saves a stated 17%. Their own page says no setup fees, no transaction fees and no per-user charges; payment processors bill their own rates separately. A 7-day trial of premium features runs without a card (it was 14 days when we tested on 30 October; SimplyBook.me confirmed the change in writing on 13 November 2026). Add-ons are priced in dollars on the same page: 100 SMS credits $8, 100 extra bookings $4, a custom domain with three years of SSL $119. Currency note: on 2026-09-20 the same page served the ladder in Brazilian reais to two European networks; on 2026-10-16 and 2026-10-20 it was in euros, while a second reading on 2026-10-20 from another connection showed the same figures with dollar signs, so check the currency on the card before you compare.",
+   "price_note": "(re-verified 2026-10-16 and again 2026-10-20 on simplybook.me/en/pricing, EUR, priceCurrency 'EUR' in the page's own markup) Free plan, EUR 0 a month: 10 bookings a month, 1 custom feature, 1 provider, no card needed (the pricing page and SimplyBook.me's llms.txt both say 10 on 13 December 2026; our 20 October reading had 50, so treat 50 as no longer valid). Basic EUR 11.9 a month billed annually or EUR 13.9 monthly: 100 bookings, 3 custom features, 5 providers. Standard EUR 24.9 billed annually or EUR 29.9 monthly: 500 bookings, 8 custom features, 15 providers. Premium EUR 49.9 billed annually or EUR 59.9 monthly: 2,000 bookings, unlimited custom features, 30 providers. Enterprise is custom-priced after a call. Annual billing saves a stated 17%. Their own page says no setup fees, no transaction fees and no per-user charges; payment processors bill their own rates separately. A 7-day trial of premium features runs without a card (it was 14 days when we tested on 30 October; SimplyBook.me confirmed the change in writing on 13 November 2026). Add-ons are priced in dollars on the same page: 100 SMS credits $8, 100 extra bookings $4, a custom domain with three years of SSL $119. Currency note: on 2026-09-20 the same page served the ladder in Brazilian reais to two European networks; on 2026-10-16 and 2026-10-20 it was in euros, while a second reading on 2026-10-20 from another connection showed the same figures with dollar signs, so check the currency on the card before you compare. On 13 December 2026 the page served Brazilian reais to our server (Basic R$33.75 billed annually or R$40.5 monthly, the same 17% saving), so the euro amounts above were not re-read that day; SimplyBook.me's llms.txt lists the same figures in dollars, as of July 2026.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6183,8 +6183,8 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 2026-10-16 and again 2026-10-20 on simplybook.me/en/pricing, EUR, priceCurrency 'EUR' in the page's own markup) Free plan, EUR 0 a month: 50 bookings a month, 1 custom feature, 1 provider, no card needed.",
-     "evidence_excerpt": "(re-verified 2026-10-16 and again 2026-10-20 on simplybook.me/en/pricing, EUR, priceCurrency 'EUR' in the page's own markup) Free plan, EUR 0 a month: 50 bookings a month, 1 custom feature, 1 provide…",
+     "evidence": "(re-verified 2026-10-16 and again 2026-10-20 on simplybook.me/en/pricing, EUR, priceCurrency 'EUR' in the page's own markup) Free plan, EUR 0 a month: 10 bookings a month, 1 custom feature, 1 provider, no card needed (the pricing page and SimplyBook.me's llms.txt both say 10 on 13 December 2026; our 20 October reading had 50, so treat 50 as no longer valid).",
+     "evidence_excerpt": "(re-verified 2026-10-16 and again 2026-10-20 on simplybook.me/en/pricing, EUR, priceCurrency 'EUR' in the page's own markup) Free plan, EUR 0 a month: 10 bookings a month, 1 custom feature, 1 provide…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-10-20"
