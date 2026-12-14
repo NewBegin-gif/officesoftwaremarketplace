@@ -334,7 +334,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/deftform-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Deftform: Lifetime is €189 one-time for unlimited forms, or €16 a month for 12 months as an instalment plan. The pricing is easy to misread.
-- Price: (read 2026-10-14 in a live browser on deftform.com, pricing section, and the legal notice) Three packages, base prices in euros excluding VAT, invoiced by a merchant of record. Pre-paid is €4 per form, bought in bulk quantities of 5, with no subscription.
+- Price: (read 2026-10-14 in a live browser on deftform.com, pricing section, and the legal notice; re-read 14 December 2026 on deftform.com/pricing.md and deftform.com/llms.txt, amounts unchanged) Three packages, base prices in euros excluding VAT, invoiced by a merchant of record. Pre-paid is €4 per form, bought in bulk quantities of 5, with no subscription.
 
 ## Deputy
 - Review: https://officesoftwaremarketplace.com/deputy-review.html
@@ -903,7 +903,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Parallels
 - Review: https://officesoftwaremarketplace.com/parallels-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Your Windows licence is a separate cost and is not included in any edition.
+- Verdict: Parallels: €54.99, €65.99 and €97.49 a year. Your Windows licence is a separate cost and is not included in any edition.
 - Price: (read 2026-11-08 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Three editions are sold as yearly subscriptions.
 
 ## Parim
@@ -1455,8 +1455,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## WPLP
 - Review: https://officesoftwaremarketplace.com/wplp-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: WPLP: The cookie plugin's own listing says the free version already includes the cookie banner.
-- Price: (read 2026-10-12 in a live browser on wplegalpages.com/pricing, every option in the site selector chosen, and on the two plugin pages at wordpress.org/plugins/wplegalpages and wordpress.org/plugins/gdpr-cookie-consent) Two layers. The base is two free WordPress plugins, WPLP Legal Pages and WPLP Cookie Consent.
+- Verdict: WPLP: $8 a month for 3 sites, $12 for 10, $28 for 25, $52 for 50 and $98 for 100. The paid platform sells breadth, not a different product.
+- Price: (read 2026-10-12 in a live browser on wplegalpages.com/pricing, every option in the site selector chosen, and on the two plugin pages at wordpress.org/plugins/wplegalpages and wordpress.org/plugins/gdpr-cookie-consent; pricing page re-read 14 December 2026, when it had added monthly billing and dropped its coming-soon labels) Two layers. The base is two free WordPress plugins, WPLP Legal Pages and WPLP Cookie…
 
 ## Xero
 - Review: https://officesoftwaremarketplace.com/xero-review.html

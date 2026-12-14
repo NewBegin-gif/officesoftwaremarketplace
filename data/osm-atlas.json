@@ -1629,7 +1629,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-10-14 in a live browser on deftform.com, pricing section, and the legal notice) Three packages, base prices in euros excluding VAT, invoiced by a merchant of record. Pre-paid is €4 per form, bought in bulk quantities of 5, with no subscription. Complete is €25 a month with unlimited forms and the Business add-on included. Lifetime is €189 one-time for unlimited forms, or €16 a month for 12 months as an instalment plan. Every package includes unlimited responses, 3 workspaces, a custom domain with SSL, unlimited team members, unlimited file uploads (50 MB per file), payments via Stripe, custom CSS and JS, webhook and email notifications and API access. Add-ons for Pre-paid and Lifetime: Business at €18 a month (B2B data enrichment, email verification, data-retention control, selling multiple products, no backlink, no report badge, custom email domain), Extended at €19 one-time (multiple products, no backlink, no report badge, custom email domain) and backlink removal at €10 one-time. Extra workspaces are a one-time purchase. The first form is free to try.",
+   "price_note": "(read 2026-10-14 in a live browser on deftform.com, pricing section, and the legal notice; re-read 14 December 2026 on deftform.com/pricing.md and deftform.com/llms.txt, amounts unchanged) Three packages, base prices in euros excluding VAT, invoiced by a merchant of record. Pre-paid is €4 per form, bought in bulk quantities of 5, with no subscription. Complete is €25 a month with unlimited forms and the Business add-on included. Lifetime is €189 one-time for unlimited forms, or €16 a month for 12 months as an instalment plan. Every package includes unlimited responses, 3 workspaces, a custom domain with SSL, unlimited team members, unlimited file uploads (50 MB per file), payments via Stripe, custom CSS and JS, webhook and email notifications and API access. Add-ons for Pre-paid and Lifetime: Business at €18 a month (B2B data enrichment, email verification, data-retention control, selling multiple products, no backlink, no report badge, custom email domain), Extended at €19 one-time (multiple products, no backlink, no report badge, custom email domain) and backlink removal at €10 one-time. Extra workspaces are a one-time purchase. The first form is free to try.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1637,7 +1637,7 @@
      "evidence_excerpt": null,
      "source_url": "https://deftform.com/#pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-14"
     },
     {
      "flag": "addons_extra",
@@ -1645,11 +1645,11 @@
      "evidence_excerpt": "Add-ons for Pre-paid and Lifetime: Business at €18 a month (B2B data enrichment, email verification, data-retention control, selling multiple products, no backlink, no report badge, custom email doma…",
      "source_url": "https://deftform.com/#pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-14"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
+   "price_verified_at": "2026-12-14",
    "first_observed_at": "2026-10-14"
   },
   {
@@ -4866,7 +4866,7 @@
    "entry_price": "€99.99",
    "entry_price_terms": "Standard · Standard subscription list price per year for one Mac, 8 GB vRAM…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-08 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Three editions are sold as yearly subscriptions. Standard is €99.99 a year (8 GB virtual RAM and 4 virtual CPUs per machine), Pro is €119.99 a year (128 GB and 32 CPUs, command line tools and developer features) and Business is €149.99 a year (Pro plus central administration, volume licensing and deployment through Mac management tools). On the day we read the page a Black Friday offer cut these to €49.99, €59.99 and €97.49 a year; it is a promotion, so check the number at checkout. Pro and Business can also be bought as a 2-year subscription. The page lists a one-time purchase option for Standard, and the Standard card says subscription only for the latest version features. Each licence covers one Mac, and a Windows licence is not included. Purchases made directly on parallels.com carry a 30-day money-back guarantee; the vendor's help centre says renewal payments are not returnable. Enterprise pricing is by contact.",
+   "price_note": "(read 2026-11-08 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Three editions are sold as yearly subscriptions. Standard is €99.99 a year (8 GB virtual RAM and 4 virtual CPUs per machine), Pro is €119.99 a year (128 GB and 32 CPUs, command line tools and developer features) and Business is €149.99 a year (Pro plus central administration, volume licensing and deployment through Mac management tools). On the day we read the page a Black Friday offer cut these to €49.99, €59.99 and €97.49 a year; it is a promotion, so check the number at checkout. On 14 December 2026 the buy page showed a different promotion, 45% off Standard and Pro and 35% off Business: €54.99, €65.99 and €97.49 a year, and the €49.99 and €59.99 prices were gone. Pro and Business can also be bought as a 2-year subscription. The page lists a one-time purchase option for Standard, and the Standard card says subscription only for the latest version features. Each licence covers one Mac, and a Windows licence is not included. Purchases made directly on parallels.com carry a 30-day money-back guarantee; the vendor's help centre says renewal payments are not returnable. Enterprise pricing is by contact.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-08",
@@ -7621,7 +7621,7 @@
    "entry_price": "$48",
    "entry_price_terms": "3 Sites · per year for up to 3 WordPress sites with every feature",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-12 in a live browser on wplegalpages.com/pricing, every option in the site selector chosen, and on the two plugin pages at wordpress.org/plugins/wplegalpages and wordpress.org/plugins/gdpr-cookie-consent) Two layers. The base is two free WordPress plugins, WPLP Legal Pages and WPLP Cookie Consent. The cookie plugin's own listing says the free version already includes the cookie banner, the cookie scanner, automatic blocking of tracking scripts until consent, category consent, a preference centre, a consent log stored in your own WordPress database and Google Consent Mode v2. On top of that sits the paid WPLP Compliance Platform, billed yearly in US dollars and priced only by the number of sites: $48 a year for 3 sites, $72 for 10, $168 for 25, $312 for 50 and $588 for 100. Every paid plan carries the same features; the page states there is no per-domain pricing and the FAQ says you only pay more to use the features on more sites. What paying adds, per the plugin listing and the pricing page: geo-targeted banners and automatic detection of the visitor's law, IAB TCF v2.3, A/B testing of banners, branding removal, a multisite dashboard that manages several separate WordPress installs from one login, and priority support. The pricing page lists no caps on pageviews, cookie scans or pages per scan. The first payment gets 15% off automatically, there is a 30-day money-back guarantee, upgrades are prorated, there is no long-term contract, and the FAQ says your rate will not rise for as long as you keep the subscription. Three features on the pricing page are marked coming soon rather than available: automated processing of data-subject requests, a compliance blueprint that applies one setup to every site, and policies that update themselves when a law changes.",
+   "price_note": "(read 2026-10-12 in a live browser on wplegalpages.com/pricing, every option in the site selector chosen, and on the two plugin pages at wordpress.org/plugins/wplegalpages and wordpress.org/plugins/gdpr-cookie-consent; pricing page re-read 14 December 2026, when it had added monthly billing and dropped its coming-soon labels) Two layers. The base is two free WordPress plugins, WPLP Legal Pages and WPLP Cookie Consent. The cookie plugin's own listing says the free version already includes the cookie banner, the cookie scanner, automatic blocking of tracking scripts until consent, category consent, a preference centre, a consent log stored in your own WordPress database and Google Consent Mode v2. On top of that sits the paid WPLP Compliance Platform, priced in US dollars only by the number of sites. Billed yearly it is $48 a year for 3 sites, $72 for 10, $168 for 25, $312 for 50 and $588 for 100. Since our 14 December reading the page also sells monthly billing: $8 a month for 3 sites, $12 for 10, $28 for 25, $52 for 50 and $98 for 100. The yearly prices sit next to a struck-through price that is exactly twelve monthly payments ($96 against $48 for 3 sites), which is where the \"Save 50%\" label on the annual toggle comes from; our arithmetic confirms 50% at every site count. Every paid plan carries the same features, and the page says the plans differ only in how many sites you can add. What paying adds, per the plugin listing and the pricing page: geo-targeted banners and automatic detection of the visitor's law, IAB TCF (v2.3 on the October plugin listing, v2.4 on the 14 December pricing page), A/B testing of banners, branding removal, a multisite dashboard that manages several separate WordPress installs from one login, and priority support. The pricing page lists no caps on pageviews, cookie scans or pages per scan. On 12 October the page promised 15% off the first payment automatically; on 14 December that sentence was gone, although the Buy Now links still carry a coupon code we did not take through checkout. There is a 30-day money-back guarantee, upgrades are prorated, there is no long-term contract, and the FAQ says your rate will never increase for as long as you keep the subscription. In October three features were marked coming soon: automated processing of data-subject requests, a compliance blueprint, and policies that update themselves when a law changes. On 14 December the feature table lists DSAR request intake, DSAR automated processing and auto-updated policies without that label, and the blueprint is no longer listed. We have not tested whether those features work as described.",
    "flags": [
     {
      "flag": "free_tier",
@@ -7629,11 +7629,11 @@
      "evidence_excerpt": "The cookie plugin's own listing says the free version already includes the cookie banner, the cookie scanner, automatic blocking of tracking scripts until consent, category consent, a preference cent…",
      "source_url": "https://wplegalpages.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-12"
+     "verified_at": "2026-12-14"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-12",
+   "price_verified_at": "2026-12-14",
    "first_observed_at": "2026-10-12"
   },
   {
