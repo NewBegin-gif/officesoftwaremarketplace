@@ -343,6 +343,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/clutch-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/clutch.svg\" width=\"340\" height=\"115\" alt=\"Clutch hands-on test by Office Software Marketplace, 18 Nov 2026: Vendor claims checked 11; 6 confirmed · 1 contradicted · 2 not comparable · 2 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "connecteam",
+  "name": "Connecteam",
+  "review_url": "https://officesoftwaremarketplace.com/connecteam-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/connecteam.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#connecteam",
+  "tested_on": "2026-10-29",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "1 contradicted · 1 not testable",
+   "Data export: file opened, re-import not tested"
+  ],
+  "alt": "Connecteam hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 contradicted · 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/connecteam-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/connecteam.svg\" width=\"340\" height=\"115\" alt=\"Connecteam hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 contradicted · 1 not testable; Data export: file opened, re-import not tested\"></a>"
+ },
+ {
   "slug": "contractor-foreman",
   "name": "Contractor Foreman",
   "review_url": "https://officesoftwaremarketplace.com/contractor-foreman-review.html",
