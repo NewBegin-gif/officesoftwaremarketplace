@@ -927,8 +927,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## PayRewards
 - Review: https://officesoftwaremarketplace.com/payrewards-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: PayRewards: Delivery fees are $16 per wire transfer and $5 per paper check. Every payment carries a percentage fee, 1.75% to 3.25% plus 2.9% on cards.
-- Price: (read 2026-11-16 on payrewards.com/pricing, US dollars) No subscription; sign-up is free. Each bill pays a platform and rewards fee: Core 1.75% per transaction with 1 point per $1, Plus 3.25% per transaction with 2 points per $1.
+- Verdict: PayRewards: Delivery fees are $16 per wire transfer and $5 per paper check. Every payment carries a percentage fee, 1.99% to 3.79% plus 2.9% on cards.
+- Price: (read 2026-12-15 on payrewards.com/pricing, US dollars) No subscription; sign-up is free. Each bill pays a platform and rewards fee: Core 1.99% per transaction with 1 point per $1, Plus 3.79% per transaction with 2 points per $1.
 
 ## pCloud
 - Review: https://officesoftwaremarketplace.com/pcloud-review.html
