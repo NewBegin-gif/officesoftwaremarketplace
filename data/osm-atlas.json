@@ -1208,7 +1208,7 @@
      "evidence_excerpt": null,
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "usage_metered",
@@ -1216,7 +1216,7 @@
      "evidence_excerpt": "AI now sits inside the paid plans instead of on top: Core carries a Brain² trial with 1,000 AI credits per user a month, Business 1,500, Enterprise 3,000 and Max 10,000, pooled across the Workspace, …",
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "free_tier",
@@ -1224,11 +1224,11 @@
      "evidence_excerpt": null,
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": null
   },
   {
@@ -2705,7 +2705,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "usage_metered",
@@ -2713,7 +2713,7 @@
      "evidence_excerpt": "Add-ons and allowances: Freddy AI Copilot $29/agent/mo, offered on the Pro and Enterprise cards only and still an add-on on Enterprise even though that card now says 'Freddy AI included' (what is inc…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "addons_extra",
@@ -2721,7 +2721,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "annual_lock",
@@ -2729,11 +2729,11 @@
      "evidence_excerpt": "(price re-verified 2026-12-01 against freshworks.com/freshservice/pricing/: Starter $19/$29, Growth $49/$59, Pro $99/$119 per agent, Enterprise 'Custom', and the add-on prices (Freddy AI Copilot $29 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": null
   },
   {
@@ -3062,7 +3062,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "addons_extra",
@@ -3070,11 +3070,11 @@
      "evidence_excerpt": "Two add-ons the plan table marks separately on 22 November 2026: AI charting, Healthie's own tool that turns in-person, phone and Zoom sessions into chart notes and transcripts, is an add-on on Plus,…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": null
   },
   {
@@ -3094,11 +3094,11 @@
      "evidence_excerpt": "Lite covers done-for-you bookkeeping and reports but not your annual tax return, which is a $750 add-on; Essential includes quarterly estimates and annual personal tax filing, and the S corp version …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": "2026-11-22"
   },
   {
@@ -6226,11 +6226,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.smartsuite.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": "2026-11-16"
   },
   {
@@ -6393,11 +6393,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.sunsama.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": null
   },
   {
