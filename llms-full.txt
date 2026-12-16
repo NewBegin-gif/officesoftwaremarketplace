@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 252 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-15.
+> All 253 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-16.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -461,6 +461,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Expertise AI: Quote-only since our October reading. The honest catch is that you can no longer see what this costs.
 - Price: Quote-only since our October reading. Re-read 7 October 2026 on expertise.ai/pricing: the page no longer shows a single amount.
+
+## Fastmail
+- Review: https://officesoftwaremarketplace.com/fastmail-review.html
+- Hands-on: tested by us on 2026-10-30. Measured 2026-10-30: The welcome and billing screens show thirty days remaining. Upgrading explicitly ends the trial.
+- Verdict: Fastmail: Duo is $8 per month with $96 paid upfront for twelve months for two inboxes and 120 GB. You're paying for what the free giants monetize differently.
+- Price: (read 2026-08-26 on fastmail.com/pricing over a US connection, with their country selector on United States and the 12-month term chosen; re-read 2026-09-29 from a Dutch connection, again on 2026-10-15 on both fastmail.com/pricing/us/ and /pricing/nl/, and on 2026-11-15 on /pricing/us/: the same numerals in dollars and euros on an unchanged 1-, 12-, 24- and 36-month ladder, with the US prices shown tax-exclusive…
 
 ## Fax.Plus
 - Review: https://officesoftwaremarketplace.com/fax-plus-review.html

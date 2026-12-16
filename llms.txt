@@ -1,6 +1,6 @@
 # Office Software Marketplace
 
-> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 252 full reviews live here as the canonical version, 102 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-15.
+> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 253 full reviews live here as the canonical version, 103 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-16.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -21,7 +21,7 @@ AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former ban
 - [Price Watch](https://officesoftwaremarketplace.com/price-watch.html): dated price changes, free-tier cuts and renewal jumps
 - [Deals](https://officesoftwaremarketplace.com/deals.html): current deals and free trials
 
-## Tested hands-on (102): first-hand findings
+## Tested hands-on (103): first-hand findings
 We signed up and ran these tools ourselves. The date is the test date; the line is what we measured, not the vendor's claim. All other reviews are researched from the vendor's own pages and buyer reviews, and say so on the page.
 - [Sign.Plus](https://officesoftwaremarketplace.com/sign-plus-review.html): tested 2026-12-10. Measured 2026-12-10: Text we checked: "Free: 3 signature requests in total". What we saw: Home showed 3 documents remaining before the test and 2 after we sent one request. The counter stayed at 2 after the document was…
 - [xTiles](https://officesoftwaremarketplace.com/xtiles-review.html): tested 2026-12-02. Measured 2026-12-02: Sign-up runs through a required questionnaire for 'Daily Brief by xTiles' and three 'Your stack' steps that each need a choice; going straight to the workspace sent us back. 'I don't need a daily brief' is…
@@ -81,6 +81,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Planday](https://officesoftwaremarketplace.com/planday-review.html): tested 2026-10-31. Measured 2026-10-31: The trial showed 30 days, with no card. The sign-up form requires a phone number.
 - [Tellent](https://officesoftwaremarketplace.com/tellent-review.html): tested 2026-10-31. Measured 2026-10-31: Setup asks which apps to trial; we picked only the Recruitee ATS. The trial showed 18 days, with no card.
 - [Top Echelon](https://officesoftwaremarketplace.com/top-echelon-review.html): tested 2026-10-31. Measured 2026-10-31: The trial showed 30 days, with no card. The account came pre-filled with 100 sample people and 50 sample companies.
+- [Fastmail](https://officesoftwaremarketplace.com/fastmail-review.html): tested 2026-10-30. Measured 2026-10-30: The welcome and billing screens show thirty days remaining. Upgrading explicitly ends the trial.
 - [ServiceM8](https://officesoftwaremarketplace.com/servicem8-review.html): tested 2026-10-30. Measured 2026-10-30: The trial runs 14 days with no card. The four-step setup asks for your industry, accounting software and branding, and the last two steps can be skipped.
 - [SimplyBook.me](https://officesoftwaremarketplace.com/simplybook-me-review.html): tested 2026-10-30. Measured 2026-10-30: Our trial, started 30 October, ran 14 days (until 13 November) with 50 bookings, 5 providers and 5 users. No card was asked. SimplyBook.me's marketing team told us in writing on 13 November 2026 that the…
 - [Trainerize](https://officesoftwaremarketplace.com/trainerize-review.html): tested 2026-10-30. Measured 2026-10-30: The trial runs 30 days, as advertised, with no card. Setup asks what kind of coach you are, and 'Other' is an option. A phone number becomes required once you have answered.
@@ -126,7 +127,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [FreshBooks](https://officesoftwaremarketplace.com/freshbooks-review.html): tested 2026-09-07
 - [Glide](https://officesoftwaremarketplace.com/glide-review.html): tested 2026-09-07
 
-## Reviews (252) — canonical versions
+## Reviews (253) — canonical versions
 - [1Password Review (2026): No Free Tier, From $3.99/mo Yearly](https://officesoftwaremarketplace.com/1password-review.html): 1Password: Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. For a business, that's usually worth it.
 - [accessiBe Review (2026): Widget Pricing, Free Scanner Tested](https://officesoftwaremarketplace.com/accessibe-review.html) (tested hands-on): accessiBe: $490 is the first figure a visitor sees. The thing you most need to know about this product is not on its pricing page, it is on the FTC’s.
 - [AccuWeb Hosting Review (2026): Cheap VPS That Renews at 2-4x](https://officesoftwaremarketplace.com/accuweb-hosting-review.html): AccuWeb Hosting: On a 24-month term, VPS starts at $4.95 a month ($118.80 upfront) and renews at $9.99 a month. Power rises from $9.95 to $39.99.
@@ -203,6 +204,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Evolve Review (2026): No Public Price, Quote Only](https://officesoftwaremarketplace.com/evolve-review.html): Evolve, No public price list: /pricing and /llms.txt still return 404. It's built for large organizations.
 - [ExpertEx Review (2026): From $7/mo, Credits Not Photos](https://officesoftwaremarketplace.com/expertex-review.html): ExpertEx: On Monthly, the cards show Starter at $7, Premium at $20, Ultra at $45 and Professional at $149, each per month.
 - [Expertise AI Review (2026): Every Price Now Behind a Demo](https://officesoftwaremarketplace.com/expertise-ai-review.html): Expertise AI: Quote-only since our October reading. The honest catch is that you can no longer see what this costs.
+- [Fastmail Review (2026): From $5/mo, Tested Oct 2026](https://officesoftwaremarketplace.com/fastmail-review.html) (tested hands-on): Fastmail: Duo is $8 per month with $96 paid upfront for twelve months for two inboxes and 120 GB. You're paying for what the free giants monetize diff
 - [Fax.Plus Review (Tested 2026): Free 10 Pages, Basic $6.99/mo](https://officesoftwaremarketplace.com/fax-plus-review.html) (tested hands-on): Fax.Plus: Enterprise $79.99 a month on annual billing, $959.99 a year. Annual billing is paid up front, unused pages expire at the end of each billing
 - [Filevine Review (2026): No Public Price, Quote Only](https://officesoftwaremarketplace.com/filevine-review.html): Filevine, What the page does name now is a free way in: LOIS Explore, described as a free tier of LOIS for AI-powered legal research and drafting.
 - [Finale Inventory Review (2026): Starts at $499 a Month](https://officesoftwaremarketplace.com/finale-inventory-review.html): Finale Inventory: Essentials starts at $499/mo (positioned for 1-2 warehouses). If you do a few dozen orders a month, this is far more inventory engin
