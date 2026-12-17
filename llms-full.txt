@@ -808,7 +808,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/murf-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: The script stayed in one sub-block. The default voice was Ruby (US English) in the 'Angry' style, and the meter started at 00:10:00.
 - Verdict: Murf, Studio plans: Free $0 for 10 projects, 10 minutes of voice generation and one editor, with no downloads and no commercial rights.
-- Price: (re-verified 2026-10-03 in a browser; the page renders client-side and opens on annual billing, so check which column you are reading) Studio plans: Free $0 for 10 projects, 10 minutes of voice generation and one editor, with no downloads and no commercial rights. Creator $19/mo billed annually ($228 a year): 100 projects, 24 hours of voice generation a year, 1 editor, all 200+ voices, unlimited downloads and…
+- Price: (re-verified 2026-10-03 in a browser and again 2026-12-17; the page renders client-side and opens on annual billing, so check which column you are reading) Studio plans: Free $0 for 10 projects, 10 minutes of voice generation and one editor, with no downloads and no commercial rights. Creator $19/mo billed annually ($228 a year): 100 projects, 24 hours of voice generation a year, 1 editor, all 200+ voices,…
 
 ## Mycroft
 - Review: https://officesoftwaremarketplace.com/mycroft-review.html
@@ -856,7 +856,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/nordpass-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: NordPass: The Free plan has autosave, autofill and secure storage. Teams is sold only as a 10-user pack and Business and Enterprise have a 5-user minimum.
-- Price: (read 2026-10-08 and re-read 2026-10-14, unchanged, on nordpass.com/pricing in a browser render from a Netherlands connection, EUR, excluding VAT, on the 2-year, 1-year and 1-month tabs) Personal plans: Premium is €1.99 a month on the 1-year plan (€23.88 for the first 12 months, shown against €35.88) or €1.39 a month on the 2-year plan with 3 extra months (€37.53 for the first 27 months, against €80.73); Family,…
+- Price: (re-read 2026-12-17 on nordpass.com/pricing in a browser render, EUR, on the 2-year, 1-year and 1-month tabs: every personal and business price below is unchanged, including Business at €3.99 per user a month on 1 year with a 5-user minimum, €3.59 on 2 years and €5.99 billed monthly, and the NPFALL26 code for an extra 10% off annual Business and Enterprise plans is still on the page.) (read 2026-10-08 and re-read…
 
 ## NordVPN
 - Review: https://officesoftwaremarketplace.com/nordvpn-review.html
@@ -1233,8 +1233,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Survicate
 - Review: https://officesoftwaremarketplace.com/survicate-review.html
 - Hands-on: tested by us on 2026-10-29. Measured 2026-10-29: Home shows Free 10-Day Trial, 10 days remaining in trial and 25 responses remaining. The post-test response balance was not read.
-- Verdict: Survicate: $56 a month for 100 responses and 500 data points, $114 for 250 and 1,000, $169 for 500 and 1,500, $229 for 1,000 and 2,000.
-- Price: (re-read unchanged 2026-12-11 in survicate.com/pricing: Growth from $56 a month billed annually, Pro from $349 and Enterprise from $569, with 10 seats across 2 teams on Growth and the same 10-day trial, no card) (read 2026-09-08 and re-read unchanged 2026-09-26, 2026-11-11, 2026-11-22, 2026-11-25 and 2026-12-01 (Growth from $56, Pro $349, Enterprise $569) in the plan data embedded in survicate.com/pricing; from…
+- Verdict: Survicate: Pro starts at $349 and Enterprise at $569, both shown as billed monthly or annually. The plan is metered by response volume, not by surveys.
+- Price: (re-read unchanged 2026-12-17 on survicate.com/pricing: Growth starts at $56 a month billed annually for 100 survey responses and 500 data points, with 10 user seats across 2 teams; Pro starts at $349 and Enterprise at $569, both shown as billed monthly or annually; the 10-day all-features trial still needs no card. The higher Growth rungs are not in the static page and rest on the 11 December reading.) (re-read…
 
 ## SurvIQ
 - Review: https://officesoftwaremarketplace.com/surviq-review.html
@@ -1251,8 +1251,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Synthesia
 - Review: https://officesoftwaremarketplace.com/synthesia-review.html
 - Hands-on: tested by us on 2026-10-01
-- Verdict: Synthesia: Team is still $99 a month or $79 billed yearly ($948). A small edit generated again cost us 4 credits rather than the whole video.
-- Price: (re-read 11 December 2026: Starter $19 a month or $14 billed yearly, Pro $89 or $59 billed yearly and the Pro credit ladder up to 48,000 credits a month at $676 are unchanged. The Black Friday and Cyber Week offer is gone and a Holiday Season offer replaced it, valid 11:00 GMT on 9 December to 10:00 GMT on 21 December 2026 for new customers and free-plan users only: Starter $9 and Pro $49 for the first month on…
+- Verdict: Synthesia: , Pro $89 or $59 billed yearly ($708), Team $99 or $79 billed yearly ($948). Fantastic for avatar-led training and explainers without a studio.
+- Price: (re-read 17 December 2026: list prices unchanged, Starter $19 a month or $14 billed yearly ($168), Pro $89 or $59 billed yearly ($708), Team $99 or $79 billed yearly ($948), and the Pro credit ladder still tops out at 48,000 credits for $676 a month. The Holiday Season offer still runs to 10:00 GMT on 21 December 2026 for new customers and free-plan users: Starter $9 and Pro $49 for the first month, Team $29 for…
 
 ## Tally
 - Review: https://officesoftwaremarketplace.com/tally-review.html
@@ -1322,7 +1322,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Toggl
 - Review: https://officesoftwaremarketplace.com/toggl-review.html
-- Hands-on: tested by us on 2026-10-28. Measured 2026-10-28: Signing up at track.toggl.com put us in the new Toggl Focus app. After three onboarding screens a dialog said 'The whole product is unlocked for 31 days' and 'No credit card needed'; the pricing page we…
+- Hands-on: tested by us on 2026-10-28. Measured 2026-10-28: We tested the new Toggl, not Toggl Track: Toggl's own page on the differences says the new Toggl is what it used to call Toggl 2.0 and Toggl Focus. Signing up at track.toggl.com put us in that new app on…
 - Verdict: Toggl: Free is $0 and the page calls it free forever. Toggl's honesty problem is the good kind: the free tier is so capable that many teams never need to pay.
 - Price: (re-verified 2026-09-09 and again 2026-10-01 on toggl.com/track/pricing, which now redirects to toggl.com/pricing) Free is $0 and the page calls it free forever; the pricing FAQ read 22 October 2026 sets its limit at up to 3 users. Starter is $9 per user a month billed annually and $12 monthly; Premium is $16 annually and $24 monthly; Enterprise is quoted.
 
@@ -1354,7 +1354,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/tresorit-review.html
 - Hands-on: tested by us on 2026-11-19. Measured 2026-11-19: A share link with a password, an open limit of 10, expiry after 30 days and access logs was set up in about 3 minutes; the link was not opened by an outside recipient.
 - Verdict: Tresorit: Professional €36, Business €24 and Business Pro €30 per user a month, unchanged. For regulated teams that's exactly the deal.
-- Price: (re-verified 2026-12-11 on tresorit.com/pricing/business, rendered from a Netherlands locale on the monthly toggle: Professional €36, Business €24 and Business Pro €30 per user a month, unchanged. The yearly toggle did not switch in this reading, so the €28.80, €19.20 and €24 yearly rates rest on the 1 December reading.
+- Price: (re-verified 2026-12-17 on tresorit.com/pricing/business in a browser render, EUR: Professional €36 a month or €28.80 on yearly billing, Business €24 or €19.20 and Business Pro €30 or €24 per user a month, all unchanged; both rates were shown in this reading.) (re-verified 2026-12-11 on tresorit.com/pricing/business, rendered from a Netherlands locale on the monthly toggle: Professional €36, Business €24 and…
 
 ## Turbotic
 - Review: https://officesoftwaremarketplace.com/turbotic-review.html

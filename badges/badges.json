@@ -897,6 +897,20 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/modge-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/modge.svg\" width=\"340\" height=\"115\" alt=\"Modge hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 5; 2 confirmed · 2 contradicted · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "momence",
+  "name": "Momence",
+  "review_url": "https://officesoftwaremarketplace.com/momence-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/momence.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#momence",
+  "tested_on": "2026-12-17",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Momence hands-on test by Office Software Marketplace, 17 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/momence-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/momence.svg\" width=\"340\" height=\"81\" alt=\"Momence hands-on test by Office Software Marketplace, 17 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "murf",
   "name": "Murf",
   "review_url": "https://officesoftwaremarketplace.com/murf-review.html",
