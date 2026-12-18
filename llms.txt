@@ -1,6 +1,6 @@
 # Office Software Marketplace
 
-> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 253 full reviews live here as the canonical version, 103 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-17.
+> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 254 full reviews live here as the canonical version, 104 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-18.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -21,7 +21,7 @@ AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former ban
 - [Price Watch](https://officesoftwaremarketplace.com/price-watch.html): dated price changes, free-tier cuts and renewal jumps
 - [Deals](https://officesoftwaremarketplace.com/deals.html): current deals and free trials
 
-## Tested hands-on (103): first-hand findings
+## Tested hands-on (104): first-hand findings
 We signed up and ran these tools ourselves. The date is the test date; the line is what we measured, not the vendor's claim. All other reviews are researched from the vendor's own pages and buyer reviews, and say so on the page.
 - [Sign.Plus](https://officesoftwaremarketplace.com/sign-plus-review.html): tested 2026-12-10. Measured 2026-12-10: Text we checked: "Free: 3 signature requests in total". What we saw: Home showed 3 documents remaining before the test and 2 after we sent one request. The counter stayed at 2 after the document was…
 - [xTiles](https://officesoftwaremarketplace.com/xtiles-review.html): tested 2026-12-02. Measured 2026-12-02: Sign-up runs through a required questionnaire for 'Daily Brief by xTiles' and three 'Your stack' steps that each need a choice; going straight to the workspace sent us back. 'I don't need a daily brief' is…
@@ -119,6 +119,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Synthesia](https://officesoftwaremarketplace.com/synthesia-review.html): tested 2026-10-01
 - [Descript](https://officesoftwaremarketplace.com/descript-review.html): tested 2026-09-30
 - [Ngram](https://officesoftwaremarketplace.com/ngram-review.html): tested 2026-09-30
+- [Gamma](https://officesoftwaremarketplace.com/gamma-review.html): tested 2026-09-28
 - [Emergent](https://officesoftwaremarketplace.com/emergent-review.html): tested 2026-09-26
 - [Lovable](https://officesoftwaremarketplace.com/lovable-review.html): tested 2026-09-26
 - [Replit](https://officesoftwaremarketplace.com/replit-review.html): tested 2026-09-26
@@ -127,7 +128,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [FreshBooks](https://officesoftwaremarketplace.com/freshbooks-review.html): tested 2026-09-07
 - [Glide](https://officesoftwaremarketplace.com/glide-review.html): tested 2026-09-07
 
-## Reviews (253) — canonical versions
+## Reviews (254) — canonical versions
 - [1Password Review (2026): No Free Tier, From $3.99/mo Yearly](https://officesoftwaremarketplace.com/1password-review.html): 1Password: Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. For a business, that's usually worth it.
 - [accessiBe Review (2026): Widget Pricing, Free Scanner Tested](https://officesoftwaremarketplace.com/accessibe-review.html) (tested hands-on): accessiBe: $490 is the first figure a visitor sees. The thing you most need to know about this product is not on its pricing page, it is on the FTC’s.
 - [AccuWeb Hosting Review (2026): Cheap VPS That Renews at 2-4x](https://officesoftwaremarketplace.com/accuweb-hosting-review.html): AccuWeb Hosting: On a 24-month term, VPS starts at $4.95 a month ($118.80 upfront) and renews at $9.99 a month. Power rises from $9.95 to $39.99.
@@ -217,6 +218,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Foxit Review (Tested): Editor+ Now Bundles the E-Signing](https://officesoftwaremarketplace.com/foxit-review.html) (tested hands-on): Foxit: PDF Editor+ is $159.99 per user per year or $13.99 per user per month. Foxit's pitch is being the honest fraction of Acrobat's price.
 - [FreshBooks Review (2026): Budget the $23 Rate, Not the Banner](https://officesoftwaremarketplace.com/freshbooks-review.html) (tested hands-on): FreshBooks, The regular rates have not moved since 1 August 2026: Lite $23, Plus $43 and Premium $70 a month. People cost extra on top at $11 each.
 - [Freshservice Review (Tested): The ITSM Features Are at Pro](https://officesoftwaremarketplace.com/freshservice-review.html) (tested hands-on): Freshservice, Read 10 December 2026 on https://www.freshworks.com/freshservice/pricing/. The $19 headline rarely survives contact with a real deployme
+- [Gamma Review (Tested 2026): 400 Credits Free, Then Metered](https://officesoftwaremarketplace.com/gamma-review.html) (tested hands-on): Gamma: Plus is €10 / €8 with 1,000 monthly credits and Gamma branding removed. The credit model means heavy generation eats your monthly allowance.
 - [GCheck Review (2026): Per-Check Pricing, Sales-Led Sign-Up](https://officesoftwaremarketplace.com/gcheck-review.html): GCheck: Basic is $18.95 per check (it was $19.95 when we first read the page on 29 September) and covers an SSN trace and address history.
 - [Getscreen Review (Tested Nov 2026): Free Tier, Then $4.17/mo](https://officesoftwaremarketplace.com/getscreen-review.html) (tested hands-on): Getscreen: Free plan (2 devices); paid tiers add one-time quick connections (Advanced) and white-label, roles and mass-device management (Enterprise).
 - [Glide Review (Tested 2026): Two Products, Two Pricing Pages](https://officesoftwaremarketplace.com/glide-review.html) (tested hands-on): Glide: On the business tab, Business starts at $199 per month billed yearly or $249 monthly, with unlimited apps. Glide meters updates, not just seats

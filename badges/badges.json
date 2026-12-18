@@ -487,6 +487,20 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/dochub-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/dochub.svg\" width=\"340\" height=\"115\" alt=\"DocHub hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 4; 2 confirmed · 1 contradicted · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "docsend",
+  "name": "DocSend",
+  "review_url": "https://officesoftwaremarketplace.com/docsend-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/docsend.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#docsend",
+  "tested_on": "2026-12-18",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "DocSend hands-on test by Office Software Marketplace, 18 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/docsend-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/docsend.svg\" width=\"340\" height=\"81\" alt=\"DocSend hands-on test by Office Software Marketplace, 18 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "easydmarc",
   "name": "EasyDMARC",
   "review_url": "https://officesoftwaremarketplace.com/easydmarc-review.html",
