@@ -4991,7 +4991,7 @@
    "entry_price": "$39",
    "entry_price_terms": "Semi-Annual · one-time payment with 6 months of upgrades and priority support",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-23 on pdfagile.com/pricing; dollar amounts, the page does not name the currency) PDF Agile sells three paid plans and calls each of them a one-time payment rather than a subscription. Semi-Annual is $39 (shown as $6.5 a month) with 6 months of upgrades and priority support; Annual is $59 (shown as $4.9 a month) with 1 year of upgrades and priority support; Lifetime is $119, marked as a 60%-off limited-time offer against $295, with free lifetime upgrades. All three list the same features: editing text and images in PDFs, PDF-to-Word conversion, merging and reordering pages, signing and protecting, annotating, batch conversion, OCR and compression. The free version limits conversion to 2 pages and 5 tasks. The page does not say whether the paid features keep working after the upgrade period of the Semi-Annual and Annual plans ends, and gives no end date for the Lifetime offer.",
+   "price_note": "(read 2026-10-23 on pdfagile.com/pricing, re-verified 2026-12-18 with amounts unchanged; dollar amounts, the page does not name the currency) PDF Agile sells three paid plans and calls each of them a one-time payment rather than a subscription. Semi-Annual is $39 (shown as $6.5 a month) with 6 months of upgrades and priority support; Annual is $59 (shown as $4.9 a month) with 1 year of upgrades and priority support; Lifetime is $119, marked as a 60%-off limited-time offer against $295, with free lifetime upgrades. All three list the same features: editing text and images in PDFs, PDF-to-Word conversion, merging and reordering pages, signing and protecting, annotating, batch conversion, OCR and compression. The free version limits conversion to 2 pages and 5 tasks. The page does not say whether the paid features keep working after the upgrade period of the Semi-Annual and Annual plans ends, and gives no end date for the Lifetime offer.",
    "flags": [
     {
      "flag": "free_tier",
@@ -4999,11 +4999,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.pdfagile.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-23",
+   "price_verified_at": "2026-12-18",
    "first_observed_at": "2026-10-23"
   },
   {

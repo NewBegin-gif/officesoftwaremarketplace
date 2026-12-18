@@ -952,7 +952,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/pdf-agile-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: PDF Agile: The free version limits conversion to 2 pages and 5 tasks. The Semi-Annual and Annual plans are one-time payments tied to an upgrade period.
-- Price: (read 2026-10-23 on pdfagile.com/pricing; dollar amounts, the page does not name the currency) PDF Agile sells three paid plans and calls each of them a one-time payment rather than a subscription. Semi-Annual is $39 (shown as $6.5 a month) with 6 months of upgrades and priority support; Annual is $59 (shown as $4.9 a month) with 1 year of upgrades and priority support; Lifetime is $119, marked as a 60%-off…
+- Price: (read 2026-10-23 on pdfagile.com/pricing, re-verified 2026-12-18 with amounts unchanged; dollar amounts, the page does not name the currency) PDF Agile sells three paid plans and calls each of them a one-time payment rather than a subscription. Semi-Annual is $39 (shown as $6.5 a month) with 6 months of upgrades and priority support; Annual is $59 (shown as $4.9 a month) with 1 year of upgrades and priority…
 
 ## Pdfdodo
 - Review: https://officesoftwaremarketplace.com/pdfdodo-review.html
