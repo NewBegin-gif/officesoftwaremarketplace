@@ -244,7 +244,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/claude-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: We uploaded a short text file containing three contract records (A, B and C with seats and renewal dates) and a stated total ('Total seats 12.') and asked three questions with the instruction to quote the…
 - Verdict: Claude: Pro is $17/month with the annual discount ($200 billed up front) or $20 billed monthly. The honest catch is usage limits.
-- Price: (price re-verified 2026-10-11 on their own pricing page; unchanged since 2026-08-27) The free tier is $0. Pro is $17/month with the annual discount ($200 billed up front) or $20 billed monthly, and includes Claude Code and unlimited projects.
+- Price: (price re-verified 2026-12-18 on claude.com/pricing; the Pro, Team and API feature amounts are unchanged since 2026-08-27, but the Max line-up changed after our 11 October 2026 reading) The free tier is $0. Pro is $17/month with the annual discount ($200 billed up front) or $20 billed monthly, and includes Claude Code, Claude Duet (availability depends on your billing country) and projects; the top model, Fable,…
 
 ## ClickUp
 - Review: https://officesoftwaremarketplace.com/clickup-review.html
@@ -357,8 +357,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Dext
 - Review: https://officesoftwaremarketplace.com/dext-review.html
 - Hands-on: tested by us on 2026-10-21. Measured 2026-10-21: After sign-up the account showed 'Your free trial ends in 14 days'. We gave no card or bank details, and the workspace worked without connecting accounting software.
-- Verdict: Dext has moved off named tiers. Extraction accuracy varies and sometimes needs manual fixes, the UI is tricky for beginners.
-- Price: (re-verified 2026-10-10, read in a browser on dext.com/en/business/pricing because the price panel renders client-side) Dext has moved off named tiers: you choose a region and a billing period, then slide an allowance. The base of 250 documents a month and 5 users costs $25.21 per month billed annually ($302.50 a year) or $31.50 monthly in the Rest of the World, £30 monthly in the UK, €31.50 in the EU and A$42 in…
+- Verdict: Dext: A$42 monthly or A$33.58 billed annually (A$403) in APAC, all excluding tax. In our own test on 21 October 2026, on two clean made-up receipts.
+- Price: (re-verified 2026-10-10 and 2026-12-18, read in a browser on dext.com/en/business/pricing because the price panel renders client-side) Dext has moved off named tiers: you choose a region and a billing period, then slide an allowance. The base of 250 documents a month and 5 users costs $25.21 per month billed annually ($302.50 a year) or $31.50 monthly in the Rest of the World and on the USA page, £30 monthly or…
 
 ## Dify
 - Review: https://officesoftwaremarketplace.com/dify-review.html
