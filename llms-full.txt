@@ -1479,8 +1479,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## xTiles
 - Review: https://officesoftwaremarketplace.com/xtiles-review.html
 - Hands-on: tested by us on 2026-12-02. Measured 2026-12-02: Sign-up runs through a required questionnaire for 'Daily Brief by xTiles' and three 'Your stack' steps that each need a choice; going straight to the workspace sent us back. 'I don't need a daily brief' is…
-- Verdict: xTiles: Plus at $19 or $12.42 and Pro at $35 or $24.92 per user are unchanged. Only annual Plus can be upgraded to Pro with a credit for what you paid.
-- Price: (re-read 2026-11-22 in a headless browser in both billing views: Plus at $19 or $12.42 and Pro at $35 or $24.92 per user are unchanged. The Pro card lists the two onboarding sessions only in the annual view.
+- Verdict: xTiles: Billed monthly Plus is still $19 and Pro $35. Refund windows are short on monthly plans, 72 hours, and discounted plans are not refundable at all.
+- Price: (re-read 2026-12-18 on xtiles.app/en/pricing in both billing views, during xTiles' Christmas Sale of 65% off annual plans, which the page says runs 'all year long': billed yearly Plus is $6.58 per user a month against a $19 list price, and Pro is $12.42 against $35; billed monthly Plus is still $19 and Pro $35. Where the text below says $12.42 for Plus or $24.92 for Pro billed yearly, that was the yearly price we…
 
 ## Your Company Formations
 - Review: https://officesoftwaremarketplace.com/your-company-formations-review.html
