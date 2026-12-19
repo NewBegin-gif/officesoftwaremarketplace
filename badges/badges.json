@@ -939,6 +939,20 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/murf-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/murf.svg\" width=\"340\" height=\"81\" alt=\"Murf hands-on test by Office Software Marketplace, 20 Oct 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "myfactory",
+  "name": "Myfactory",
+  "review_url": "https://officesoftwaremarketplace.com/myfactory-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/myfactory.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#myfactory",
+  "tested_on": "2026-12-12",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Myfactory hands-on test by Office Software Marketplace, 12 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/myfactory-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/myfactory.svg\" width=\"340\" height=\"81\" alt=\"Myfactory hands-on test by Office Software Marketplace, 12 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "navan",
   "name": "Navan",
   "review_url": "https://officesoftwaremarketplace.com/navan-review.html",

@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 271 Office, Finance and HR Tools, With Sources (data)",
+  "title": "Cost Traps in 272 Office, Finance and HR Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 271,
-  "flags": 453,
+  "tools": 272,
+  "flags": 454,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -3651,7 +3651,7 @@
    "entry_price": "$28",
    "entry_price_terms": "a month for one company on Core, billed annually ($35 monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-24 in a browser render of joiin.co/pricing in US dollars at 1, 2, 10 and 100 companies on both billing periods, unchanged; the 5, 20 and 50 company steps and the above-100 fees were last read on 2026-10-06 in the calculator and the price table in its own pricing script) Joiin now sells three plans, Core, Pro and Max, each priced by the number of companies you consolidate. Billed annually, per month: 1 company $28 / $34 / $45, 2 companies $32 / $36 / $47, 5 companies $62 / $66 / $77, 10 companies $97 / $104 / $115, 20 companies $147 / $155 / $168, 50 companies $179 / $189 / $202 and 100 companies $280 / $297 / $325. Billed monthly: $35 / $42 / $49 for one company, $122 / $130 / $144 for ten and $350 / $371 / $406 for a hundred. Above 100 companies you pay the 100-company price plus, for each extra company, $3 / $4 / $5 a month on monthly billing or $28 / $35 / $49 a year on annual billing. Users, reports and clients are unlimited on every plan. Core reports in one currency; Pro adds multi-currency, forecasting, the Excel Add-In, Stripe and non-financial data and AI agents; Max adds report-pack and dashboard templates, custom FX rates, API and Zapier access and the MCP connector. The 14-day trial runs on Max and needs no card. The toggle labels annual billing '2 months free'; at most steps the saving works out at about 20%, but at one company on Max it is $540 a year against $588, about one month. The served HTML and joiin.co/pricing.md still carried the old single table ($23 a month for one company, billed annually) on 6 October 2026; the calculator a visitor sees shows the three plans.",
+   "price_note": "(re-read 2026-12-19 with a plain fetch of the price table on joiin.co/pricing, joiin.co/pricing.md and the pricing script: every company step on both billing periods and the above-100 fees in US dollars unchanged; re-verified 2026-10-24 in a browser render of joiin.co/pricing in US dollars at 1, 2, 10 and 100 companies on both billing periods, unchanged; the 5, 20 and 50 company steps and the above-100 fees were last read on 2026-10-06 in the calculator and the price table in its own pricing script) Joiin now sells three plans, Core, Pro and Max, each priced by the number of companies you consolidate. Billed annually, per month: 1 company $28 / $34 / $45, 2 companies $32 / $36 / $47, 5 companies $62 / $66 / $77, 10 companies $97 / $104 / $115, 20 companies $147 / $155 / $168, 50 companies $179 / $189 / $202 and 100 companies $280 / $297 / $325. Billed monthly: $35 / $42 / $49 for one company, $122 / $130 / $144 for ten and $350 / $371 / $406 for a hundred. Above 100 companies you pay the 100-company price plus, for each extra company, $3 / $4 / $5 a month on monthly billing or $28 / $35 / $49 a year on annual billing. Users, reports and clients are unlimited on every plan. Core reports in one currency; Pro adds multi-currency, forecasting, the Excel Add-In, Stripe and non-financial data and AI agents; Max adds report-pack and dashboard templates, custom FX rates, API and Zapier access and the MCP connector. The 14-day trial runs on Max and needs no card. The toggle labels annual billing '2 months free'; at most steps the saving works out at about 20%, but at one company on Max it is $540 a year against $588, about one month. The served HTML and joiin.co/pricing.md still carried the old single table ($23 a month for one company, billed annually) on 6 October 2026; the calculator a visitor sees shows the three plans. By 19 December 2026 the served page and pricing.md both carried the three-plan table.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -3659,12 +3659,12 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-24"
+     "verified_at": "2026-12-19"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-24",
-   "first_observed_at": "2026-10-24"
+   "price_verified_at": "2026-12-19",
+   "first_observed_at": "2026-12-19"
   },
   {
    "name": "Jubilee",
@@ -4226,23 +4226,23 @@
    "entry_price": "$9",
    "entry_price_terms": "per seat a month",
    "pricing_status": "public",
-   "price_note": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves euros with the same numerals on all three paid tiers and the AI-credit line with its equal 'special monthly discount' is unchanged; re-read 2026-10-21 from a Dutch connection, same euro numerals, the same 18% yearly saving and the same AI-credit lines; re-read 2026-10-23 with a plain fetch, again unchanged) Free covers two seats. Basic is $9 per seat a month, a total of $90; Standard $12, down from $14, for $120 instead of $140; Pro $19, down from $22, for $190 instead of $220. Enterprise is quoted. The seat count is the thing to watch: the per-seat figure moves with team size, so a price read at ten seats is not what three or fifty will cost. Yearly billing is marked as 18% off, and each paid tier carries its own monthly AI-credit allowance rather than selling AI separately.",
+   "price_note": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves euros with the same numerals on all three paid tiers and the AI-credit line with its equal 'special monthly discount' is unchanged; re-read 2026-10-21 from a Dutch connection, same euro numerals, the same 18% yearly saving and the same AI-credit lines; re-read 2026-10-23 with a plain fetch, again unchanged; re-read 2026-12-19 with a plain fetch from our server, which was served euros with the same numerals: €9, €12 and €19 per seat at 10 seats on yearly billing, totals of €90, €120 instead of €140 and €190 instead of €220, the same 18% yearly saving and the same AI-credit lines) Free covers two seats. Basic is $9 per seat a month, a total of $90; Standard $12, down from $14, for $120 instead of $140; Pro $19, down from $22, for $190 instead of $220. Enterprise is quoted. The seat count is the thing to watch: the per-seat figure moves with team size, so a price read at ten seats is not what three or fifty will cost. Yearly billing is marked as 18% off, and each paid tier carries its own monthly AI-credit allowance rather than selling AI separately.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "Basic is $9 per seat a month, a total of $90; Standard $12, down from $14, for $120 instead of $140; Pro $19, down from $22, for $190 instead of $220.",
-     "evidence_excerpt": null,
-     "source_url": "https://monday.com/pricing",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
-    },
-    {
-     "flag": "usage_metered",
-     "evidence": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves euros with the same numerals on all three paid tiers and the AI-credit line with its equal 'special monthly discount' is unchanged; re-read 2026-10-21 from a Dutch connection, same euro numerals, the same 18% yearly saving and the same AI-credit lines; re-read 2026-10-23 with a plain fetch, again unchanged) Free covers two seats.",
+     "evidence": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves euros with the same numerals on all three paid tiers and the AI-credit line with its equal 'special monthly discount' is unchanged; re-read 2026-10-21 from a Dutch connection, same euro numerals, the same 18% yearly saving and the same AI-credit lines; re-read 2026-10-23 with a plain fetch, again unchanged; re-read 2026-12-19 with a plain fetch from our server, which was served euros with the same numerals: €9, €12 and €19 per seat at 10 seats on yearly billing, totals of €90, €120 instead of €140 and €190 instead of €220, the same 18% yearly saving and the same AI-credit lines) Free covers two seats.",
      "evidence_excerpt": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves eu…",
      "source_url": "https://monday.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-19"
+    },
+    {
+     "flag": "usage_metered",
+     "evidence": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves euros with the same numerals on all three paid tiers and the AI-credit line with its equal 'special monthly discount' is unchanged; re-read 2026-10-21 from a Dutch connection, same euro numerals, the same 18% yearly saving and the same AI-credit lines; re-read 2026-10-23 with a plain fetch, again unchanged; re-read 2026-12-19 with a plain fetch from our server, which was served euros with the same numerals: €9, €12 and €19 per seat at 10 seats on yearly billing, totals of €90, €120 instead of €140 and €190 instead of €220, the same 18% yearly saving and the same AI-credit lines) Free covers two seats.",
+     "evidence_excerpt": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves eu…",
+     "source_url": "https://monday.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-19"
     },
     {
      "flag": "addons_extra",
@@ -4250,11 +4250,11 @@
      "evidence_excerpt": null,
      "source_url": "https://monday.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-19"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-23",
+   "price_verified_at": "2026-12-19",
    "first_observed_at": "2026-08-26"
   },
   {
@@ -4368,6 +4368,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-21",
    "first_observed_at": null
+  },
+  {
+   "name": "Myfactory",
+   "category": "Operations & Workflow",
+   "domain": "myfactory.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/myfactory-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "€99",
+   "entry_price_terms": "Entry price (from) · from, per month excluding VAT on myfactory.com/de/preise, read…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-19 on myfactory.com/de/preise, EUR) The pricing page says you can start from €99 a month and that all prices are per month excluding statutory VAT. Plans: ERP for trade and services, ERP plus e-commerce for online trade, ERP plus production planning for manufacturing firms. The plan prices are set with a user calculator and no fixed figure per plan appears in the page text. Add ons such as CRM, POS and HRM are priced separately. A 30 day free trial needs no installation or credit card and a business email address (myfactory.com/de/kostenlos-testen, read the same day).",
+   "flags": [
+    {
+     "flag": "addons_extra",
+     "evidence": "Add ons such as CRM, POS and HRM are priced separately.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.myfactory.com/de/preise",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-19"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-19",
+   "first_observed_at": "2026-12-19"
   },
   {
    "name": "Navan",
@@ -6119,11 +6143,11 @@
    "category": "IT & Productivity",
    "domain": "signthis.pro",
    "review_url": "https://aibuildermarketplace.com/b2b/signthis-review/",
-   "from_price_usd_mo": 8.0,
-   "entry_price": "$8",
+   "from_price_usd_mo": 14.99,
+   "entry_price": "$14.99",
    "entry_price_terms": "Basic · Free plan 3 documents a month",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-14 on signthis.pro and signthis.pro/reviewers, US dollars a month before tax) SignThis has a free plan that sends 3 documents a month with no card and no end date; the allowance renews on the first day of each month (UTC) and is shared by every workspace one person creates. Individual plans have no annual commitment: Basic is $8 a month for 6 envelopes a month (the first month is $5 for a new subscriber), Standard is $20 a month for 120 envelopes a year and 25 saved templates, Professional is $25 a month for 200 envelopes a year and 100 templates with the REST API, signed webhooks and an MCP server, and Secure is $49 a month for 400 envelopes a year. Business plans need a 12-month commitment billed monthly: Starter is $30 a seat with 100 envelopes a year per seat and single sign-on, Standard is $35 a seat (3-seat minimum) with unlimited envelopes under fair use, and Professional is $65 a seat (3-seat minimum) with 500 templates. An ordinary send uses one envelope per document whatever the number of signers. VerySecure palm verification uses 2 envelopes per signer, or 1 per signer on Secure, and is not part of the free sending allowance. We have not paid for a plan, so tax is not known.",
+   "price_note": "(read 2026-12-19 on signthis.pro/plans and signthis.pro/ai, plus signthis.pro/reviewers as read on 2026-11-14 where it still applies; US dollars before tax) SignThis has a free plan that sends 3 documents a month with no card and no end date; the allowance renews on the first day of each month (UTC) and is shared by every workspace one person creates. Individual plans have no annual commitment: Basic is $14.99 a month, or $96 a year ($8 a month billed yearly), for 6 envelopes a month (in November 2026 the page showed $8 a month with a $5 first month; the plans page of 19 December 2026 shows neither), Standard is $20 a month for 120 envelopes a year and 25 saved templates, Professional is $25 a month for 200 envelopes a year and 100 templates with the REST API, signed webhooks and an MCP server, and Ultra (formerly named Secure) is $49 a month, or $490 a year, for 400 envelopes a year. Business plans need a 12-month commitment billed monthly: Starter is $30 a seat with 100 envelopes a year per seat and single sign-on, Standard is $35 a seat (3-seat minimum) with unlimited envelopes under fair use, and Professional is $65 a seat (3-seat minimum) with 500 templates. An ordinary send uses one envelope per document whatever the number of signers. Palm verification now runs on a monthly allowance of palm-verified signatures on every paid plan (Basic 2, Standard 10, Professional 15, Ultra 40), one document per account includes it for up to 4 signers, and more cost 60 cents each with auto pay (signthis.pro/plans and signthis.pro/ai, read 19 December 2026); in November 2026 the reviewer page said 2 envelopes per signer, 1 on Secure. An AI assistant can connect through the MCP server on every plan; without a plan that includes API access, each account can send 3 documents through connected assistants, and the page does not mention a monthly reset of that limit (signthis.pro/ai, checked 14 December 2026). We have not paid for a plan, so tax is not known.",
    "flags": [
     {
      "flag": "per_seat",
@@ -6131,20 +6155,20 @@
      "evidence_excerpt": "Business plans need a 12-month commitment billed monthly: Starter is $30 a seat with 100 envelopes a year per seat and single sign-on, Standard is $35 a seat (3-seat minimum) with unlimited envelopes…",
      "source_url": "https://signthis.pro/#pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-14"
+     "verified_at": "2026-12-19"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-11-14 on signthis.pro and signthis.pro/reviewers, US dollars a month before tax) SignThis has a free plan that sends 3 documents a month with no card and no end date; the allowance renews on the first day of each month (UTC) and is shared by every workspace one person creates.",
-     "evidence_excerpt": "(read 2026-11-14 on signthis.pro and signthis.pro/reviewers, US dollars a month before tax) SignThis has a free plan that sends 3 documents a month with no card and no end date; the allowance renews …",
+     "evidence": "(read 2026-12-19 on signthis.pro/plans and signthis.pro/ai, plus signthis.pro/reviewers as read on 2026-11-14 where it still applies; US dollars before tax) SignThis has a free plan that sends 3 documents a month with no card and no end date; the allowance renews on the first day of each month (UTC) and is shared by every workspace one person creates.",
+     "evidence_excerpt": "(read 2026-12-19 on signthis.pro/plans and signthis.pro/ai, plus signthis.pro/reviewers as read on 2026-11-14 where it still applies; US dollars before tax) SignThis has a free plan that sends 3 docu…",
      "source_url": "https://signthis.pro/#pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-14"
+     "verified_at": "2026-12-19"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-14",
-   "first_observed_at": "2026-11-14"
+   "price_verified_at": "2026-12-19",
+   "first_observed_at": "2026-12-19"
   },
   {
    "name": "SimplyBook.me",
