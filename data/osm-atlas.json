@@ -668,20 +668,20 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-10-15 on bizee.com and its registered agent and cancellation pages; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's filing fee: Basic $0, Standard $199 and Premium $299. The state fee is set by the state, not by Bizee, and the detailed package comparison only appears after you choose an entity type and a state, so we could not confirm what each package includes or what the checkout total comes to. The registered agent service is free for the first year when you form through Bizee; the standalone registered agent page lists it at $149 a year, and we did not confirm that the same price applies when the free year ends. That service uploads official documents to your client portal, sends notifications and includes lifetime compliance notifications. A virtual address or mailbox is sold as a recurring extra, without a price we could read on the public pages. The cancellation policy says an order is generally refundable until Bizee forwards payment to a government entity, typically within 24 hours of the order, less expenses already paid or incurred.",
+   "price_note": "(re-verified 2026-12-20 on bizee.com, its registered agent page and its cancellation policy; first read in this form 2026-10-15; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's fees and charges: Basic $0, Standard $199 and Premium $299. On 20 December 2026 the homepage lists what each package adds; on 15 October we could only see that after choosing an entity type and a state. Basic covers LLC filing and state registration, with the registered agent free for the first year and Virtual Mail free for the first month. Standard adds a federal tax ID (EIN), an operating agreement, S-Corp election filing and lifetime compliance alerts. Premium adds expedited filing, ready-to-use business contracts, a domain name and business email, and a free first-year business phone number (U.S. only). The state fee is set by the state, not by Bizee; the homepage FAQ says your order summary shows the state fee and your total before you check out. The registered agent page says the service is included for the first year when you form through Bizee and renews at $149 per year at the current rate, the same amount it lists for the standalone service. Virtual Mail renews at its own price after the free month, and we could not read that rate on the public pages. The cancellation policy says an order is generally refundable until Bizee forwards payment to a government entity, typically within 24 hours of the order, less expenses already paid or incurred.",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-10-15 on bizee.com and its registered agent and cancellation pages; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's filing fee: Basic $0, Standard $199 and Premium $299.",
-     "evidence_excerpt": "(read 2026-10-15 on bizee.com and its registered agent and cancellation pages; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's filing f…",
+     "evidence": "(re-verified 2026-12-20 on bizee.com, its registered agent page and its cancellation policy; first read in this form 2026-10-15; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's fees and charges: Basic $0, Standard $199 and Premium $299.",
+     "evidence_excerpt": "(re-verified 2026-12-20 on bizee.com, its registered agent page and its cancellation policy; first read in this form 2026-10-15; the cards show $ without naming a currency) Three formation packages, …",
      "source_url": "https://bizee.com/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-15"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-15",
-   "first_observed_at": "2026-10-15"
+   "price_verified_at": "2026-12-20",
+   "first_observed_at": "2026-12-20"
   },
   {
    "name": "Blinq",
@@ -5622,7 +5622,7 @@
    "entry_price": "$8",
    "entry_price_terms": "per employee a month plus a $40 monthly base fee (published floor)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-16) Rippling is modular and mostly quote-led. The pricing page is a custom-quote form: you tell it which of HR, IT and Finance you need and your headcount, and a price comes back through sales. What Rippling does publish is a floor. The FAQ on the pricing page says plans start at $8 per employee per month, with a monthly base fee, and that most products are priced per employee per month while some add a monthly base fee. The small-business page names that base fee: 'Starting at $8 per user per month. Plus, a $40 per month base fee.' Whether the same $40 applies to every module and company size is not stated. That floor is an entry point, not a quote; the real bill is quote-based and depends on which modules you switch on and how many employees you run, and Rippling Payroll itself is quote-only. Eligible US VC-backed startups can get 6 months of free access through Rippling's startup program, depending on funding status and stage. Decide the exact module mix you need before you compare vendors, because Rippling's cost scales with how much of it you adopt.",
+   "price_note": "(re-verified 2026-12-20 on rippling.com/pricing and rippling.com/solutions/small-businesses) Rippling is modular and mostly quote-led. The pricing page is a custom-quote form: you tell it which of HR, IT and Finance you need and your headcount, and a price comes back through sales. What Rippling does publish is a floor. The FAQ on the pricing page says plans start at $8 per employee per month, with a monthly base fee, and that most products are priced per employee per month while some add a monthly base fee. The small-business page names that base fee: 'Starting at $8 per user per month. Plus, a $40 per month base fee.' Whether the same $40 applies to every module and company size is not stated. That floor is an entry point, not a quote; the real bill is quote-based and depends on which modules you switch on and how many employees you run, and Rippling Payroll itself is quote-only. Eligible US VC-backed startups can get 6 months of free access through Rippling's startup program, depending on funding status and stage. Decide the exact module mix you need before you compare vendors, because Rippling's cost scales with how much of it you adopt.",
    "flags": [
     {
      "flag": "per_seat",
@@ -5630,12 +5630,12 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-16",
-   "first_observed_at": "2026-10-16"
+   "price_verified_at": "2026-12-20",
+   "first_observed_at": "2026-12-20"
   },
   {
    "name": "Runpod",

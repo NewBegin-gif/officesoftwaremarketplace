@@ -147,8 +147,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Bizee
 - Review: https://officesoftwaremarketplace.com/bizee-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Bizee: Basic $0, Standard $199 and Premium $299. The $0 headline leaves out the state filing fee, which is usually the larger part of the bill.
-- Price: (read 2026-10-15 on bizee.com and its registered agent and cancellation pages; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's filing fee: Basic $0, Standard $199 and Premium $299. The state fee is set by the state, not by Bizee, and the detailed package comparison only appears after you choose an entity type and a state, so we could not confirm what…
+- Verdict: Bizee: Basic $0, Standard $199 and Premium $299. The $0 headline leaves out the state filing fee, which Bizee only totals in the order summary.
+- Price: (re-verified 2026-12-20 on bizee.com, its registered agent page and its cancellation policy; first read in this form 2026-10-15; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's fees and charges: Basic $0, Standard $199 and Premium $299. On 20 December 2026 the homepage lists what each package adds; on 15 October we could only see that after choosing…
 
 ## Blinq
 - Review: https://officesoftwaremarketplace.com/blinq-review.html
@@ -1072,7 +1072,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/rippling-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Rippling is modular and mostly quote-led. You're buying a system of record; the value only shows up once you consolidate several systems onto it.
-- Price: (re-verified 2026-10-16) Rippling is modular and mostly quote-led. The pricing page is a custom-quote form: you tell it which of HR, IT and Finance you need and your headcount, and a price comes back through sales.
+- Price: (re-verified 2026-12-20 on rippling.com/pricing and rippling.com/solutions/small-businesses) Rippling is modular and mostly quote-led. The pricing page is a custom-quote form: you tell it which of HR, IT and Finance you need and your headcount, and a price comes back through sales.
 
 ## Runpod
 - Review: https://officesoftwaremarketplace.com/runpod-review.html
