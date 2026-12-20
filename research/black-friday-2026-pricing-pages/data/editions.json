@@ -1,0 +1,25 @@
+{
+ "study_id": "aibm-r10-bf-prices",
+ "editions": [
+  {
+   "edition": "2026-12-20",
+   "edition_published": "2026-12-20",
+   "headline": {
+    "text": "tools still showed a sale message on their pricing page 16 to 23 days after their Black Friday deal ended",
+    "numerator": 8,
+    "denominator": 26,
+    "metric": "sale_message_after_deal"
+   },
+   "measurement_period": {
+    "start": "2026-10-19",
+    "end": "2026-12-20"
+   },
+   "manifest": "/research/black-friday-2026-pricing-pages/data/2026-12-20/manifest.json",
+   "corrections": 0,
+   "reconstructed": false,
+   "status": "current"
+  }
+ ],
+ "slug": "black-friday-2026-pricing-pages",
+ "title": "Report 10: what Black Friday 2026 deals left on the pricing pages"
+}

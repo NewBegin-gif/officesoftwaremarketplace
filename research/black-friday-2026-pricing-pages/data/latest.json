@@ -1,0 +1,103 @@
+{
+ "study_id": "aibm-r10-bf-prices",
+ "slug": "black-friday-2026-pricing-pages",
+ "title": "Report 10: what Black Friday 2026 deals left on the pricing pages",
+ "type": "market_observation",
+ "edition": "2026-12-20",
+ "first_published": "2026-12-20",
+ "population": "27 Black Friday and Cyber Week deals on 26 software tools that we review, each announced by the vendor to its partners; deals ran 9 November 2026 to 4 December 2026 and all ended 14 or more days before the page read.",
+ "population_short": "27 deals, 26 tools",
+ "selection": "Not a sample of the market: tools we review whose vendors told us about a deal, and whose pricing page our price monitor had read before, during and 14 or more days after the deal. Deals without at least 3 monitor reads before, 3 during and 4 after the deal are left out.",
+ "measurement_period": {
+  "start": "2026-10-19",
+  "end": "2026-12-20"
+ },
+ "headline": {
+  "text": "tools still showed a sale message on their pricing page 16 to 23 days after their Black Friday deal ended",
+  "numerator": 8,
+  "denominator": 26,
+  "metric": "sale_message_after_deal"
+ },
+ "metrics": [
+  {
+   "id": "sale_msg_same_bf",
+   "label": "tools whose page still carried Black Friday wording",
+   "numerator": 4,
+   "denominator": 26
+  },
+  {
+   "id": "sale_msg_later",
+   "label": "tools whose page showed a later sale",
+   "numerator": 4,
+   "denominator": 26
+  },
+  {
+   "id": "amounts_identical",
+   "label": "deals where the page amounts were identical on every read",
+   "numerator": 5,
+   "denominator": 27
+  },
+  {
+   "id": "amounts_unreadable",
+   "label": "deals where the monitor could not parse enough amounts",
+   "numerator": 7,
+   "denominator": 27
+  },
+  {
+   "id": "too_few_reads",
+   "label": "deals with too few monitor reads to compare",
+   "numerator": 3,
+   "denominator": 27
+  },
+  {
+   "id": "offer_names_code",
+   "label": "vendor announcements that name a checkout code",
+   "numerator": 7,
+   "denominator": 27
+  }
+ ],
+ "limitations": [
+  "One read of each page on 20 December 2026, 16 to 23 days after the deals ended. We cannot see what a page said on a day we did not read it.",
+  "The amounts from our daily monitor are a parser's output, not quotes. Differences between reads are not published as price changes.",
+  "Pages can show different banners by country, device or visitor; we read each page once from a server in Europe.",
+  "Deal terms come from the vendors' announcements to their partners, not from the pricing page of the day."
+ ],
+ "method_url": "#method",
+ "evidence_url": "#tools",
+ "verification": {
+  "last_verified": "2026-12-20"
+ },
+ "next_full_recheck": "none planned for this edition; the next Black Friday round is measured in November 2027",
+ "schema": "aibm-research-manifest/1",
+ "files": [
+  {
+   "name": "bf-2026-pricing-pages.csv",
+   "url": "/research/black-friday-2026-pricing-pages/data/2026-12-20/bf-2026-pricing-pages.csv",
+   "bytes": 11407,
+   "sha256": "61cc59faafc9c7c0742a3bacf32174d1170b595e01dca1f994a6b7508c021823"
+  },
+  {
+   "name": "bf-2026-pricing-pages.json",
+   "url": "/research/black-friday-2026-pricing-pages/data/2026-12-20/bf-2026-pricing-pages.json",
+   "bytes": 22976,
+   "sha256": "56d2eec075301e8b418e25941ce218fc8a717c94adeeacfa4171f73239892bf7"
+  }
+ ],
+ "author": {
+  "name": "Daan Haket",
+  "alternateName": "Daniel Haket",
+  "url": "https://aibuildermarketplace.com/about/",
+  "email": "daniel@aibuildermarketplace.com"
+ },
+ "reviewer": null,
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "scope": "Our own data, analysis, tables and charts. Quoted vendor text and screenshots of vendor pages remain the vendor's; we reproduce them as evidence."
+ },
+ "contact": "daniel@aibuildermarketplace.com",
+ "corrections": [],
+ "fingerprint": "0c13c98a598b39de",
+ "edition_published": "2026-12-20",
+ "status": "current"
+}
