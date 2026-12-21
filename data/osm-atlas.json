@@ -1909,7 +1909,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-08-19, re-verified 2026-09-17, and re-verified 2026-10-19 on apps.shopify.com/disputifier and disputifier.com/pricing: the 20% recovery fee, the $250 cap and the $17-$27.50 alert band are unchanged; the per-order prevention rates sit on pricing tabs the served page does not carry, and were not re-read that day) Free to install, with everything billed on use, and unchanged between those two readings. The listing shows a single plan — Basic, free to install, with a 7-day risk-free trial — and names two charges: chargeback fighting at 20% of won-back revenue, and chargeback alerts from $17 to $27.50 per alert. All charges are billed in USD. The vendor's own pricing page fills in the rest. Recovery is 20% of the recovered amount with the fee capped at $250 per win — win a $50 chargeback and they debit $10 — while fraud prevention is $0.05 per order and 'order not received' prevention another $0.05 per order. Alerts are sold there as custom volume-based pricing by quote, so the $17-$27.50 band on the listing is the only public number for them. There is no monthly subscription anywhere in this: the bill is a function of how many disputes and orders you have, so it cannot be read off the pricing page in advance. Developer Disputifier, 294 Trillium Way, Clayton, North Carolina; the app launched 23 September 2020 and carried a 4.6 average over 125 App Store reviews on 17 September 2026; on 19 October the listing showed 4.7 over 133, with 119 five-star and 11 one-star.",
+   "price_note": "(read 2026-08-19, re-verified 2026-09-17, and re-verified 2026-10-19 on apps.shopify.com/disputifier and disputifier.com/pricing: the 20% recovery fee, the $250 cap and the $17-$27.50 alert band are unchanged; the per-order prevention rates sit on pricing tabs the served page does not carry, and were not re-read that day) Free to install, with everything billed on use, and unchanged between those two readings. The listing shows a single plan — Basic, free to install, with a 7-day risk-free trial — and names two charges: chargeback fighting at 20% of won-back revenue, and chargeback alerts from $17 to $27.50 per alert. All charges are billed in USD. The vendor's own pricing page fills in the rest. Recovery is 20% of the recovered amount with the fee capped at $250 per win — win a $50 chargeback and they debit $10 — while fraud prevention is $0.05 per order and 'order not received' prevention another $0.05 per order. Alerts are sold there as custom volume-based pricing by quote, so the $17-$27.50 band on the listing is the only public number for them. There is no monthly subscription anywhere in this: the bill is a function of how many disputes and orders you have, so it cannot be read off the pricing page in advance. Developer Disputifier, 294 Trillium Way, Clayton, North Carolina; the app launched 23 September 2020 and carried a 4.6 average over 125 App Store reviews on 17 September 2026; on 19 October the listing showed 4.7 over 133, with 119 five-star and 11 one-star. Re-verified 20 December 2026: the App Store listing still shows the Basic plan, free to install, with a 7-day risk-free trial, chargeback fighting at 20% of won-back revenue, alerts from $17 to $27.50 each and billing in USD, and disputifier.com/pricing still shows 20% of recovered revenue capped at $250 per recovery and says it bills 'never a subscription, never a minimum, never a lock-in'. The per-order prevention rates were again not on the served page. The listing then showed 4.6 over 145 reviews, with 127 five-star and 14 one-star.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1917,11 +1917,11 @@
      "evidence_excerpt": "(read 2026-08-19, re-verified 2026-09-17, and re-verified 2026-10-19 on apps.shopify.com/disputifier and disputifier.com/pricing: the 20% recovery fee, the $250 cap and the $17-$27.50 alert band are …",
      "source_url": "https://apps.shopify.com/disputifier",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-19"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-19",
+   "price_verified_at": "2026-12-20",
    "first_observed_at": "2026-08-19"
   },
   {
@@ -4983,7 +4983,7 @@
    "entry_price": "€219",
    "entry_price_terms": "Premium 500 GB Lifetime · one-time payment for 500 GB, read from a Netherlands connection…",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-26 on pcloud.com, its family and business pages, from a Netherlands connection that showed euros; the page calls the prices final) pCloud is best known for lifetime plans paid once. Premium 500 GB is €219 (struck through from €279), Premium Plus 2 TB €499 (from €709) and Ultra 10 TB €1,499 (from €2,799), each a one-time payment that includes pCloud Photos and pCloud Docs and shared-link traffic of twice the storage. Family lifetime plans for up to 5 users cost €749 for 2 TB (from €999) and €1,849 for 10 TB (from €3,499). For teams, Business is €9.99 per user a month with 1 TB per user and Business Pro €14.98 per user a month with 2 TB per user (€44.94 a month for 3 users, marked down from €59.94, for new accounts only), both with a minimum of 3 users and pCloud Encryption included; Business has a 30-day free trial. For personal plans, client-side encryption is a separate add-on: €150 once (from €229). The free account starts with 2 GB and can grow to 10 GB. pCloud also sells monthly and annual Premium plans; we did not record those prices on this read. 'Lifetime' means the account owner's lifetime or 99 years, whichever is shorter. There is a 14-day money-back guarantee, but pCloud reserves the right to decline refunds on promotional or discounted purchases.",
+   "price_note": "(read 2026-10-26 on pcloud.com, its family and business pages, from a Netherlands connection that showed euros; the page calls the prices final) pCloud is best known for lifetime plans paid once. Premium 500 GB is €219 (struck through from €279), Premium Plus 2 TB €499 (from €709) and Ultra 10 TB €1,499 (from €2,799), each a one-time payment that includes pCloud Photos and pCloud Docs and shared-link traffic of twice the storage. Family lifetime plans for up to 5 users cost €749 for 2 TB (from €999) and €1,849 for 10 TB (from €3,499). For teams, Business is €9.99 per user a month with 1 TB per user and Business Pro €14.98 per user a month with 2 TB per user (€44.94 a month for 3 users, marked down from €59.94, for new accounts only), both with a minimum of 3 users and pCloud Encryption included; Business has a 30-day free trial. For personal plans, client-side encryption is a separate add-on: €150 once (from €229). The free account starts with 2 GB and can grow to 10 GB. pCloud also sells monthly and annual Premium plans; we did not record those prices on this read. 'Lifetime' means the account owner's lifetime or 99 years, whichever is shorter. There is a 14-day money-back guarantee, but pCloud reserves the right to decline refunds on promotional or discounted purchases. Re-read 20 December 2026 on pcloud.com in euros: the individual lifetime prices are unchanged (Premium 500 GB €219, Premium Plus 2 TB €499, Ultra 10 TB €1,499, Encryption €150 once). This time we also recorded the subscriptions: Premium 500 GB €4.99 a month or €49.99 a year, Premium Plus 2 TB €9.99 a month or €99.99 a year, Ultra 10 TB €29.99 a month or €299.99 a year. Family lifetime plans were in a 'Christmas Sale' with no end date shown: Family 2 TB €549 (struck through from €999), a new Family 5 TB at €999 (from €1,999), Family 10 TB €1,399 (from €3,499) and a '3in1 Bundle' of 3 TB family storage with pCloud Encryption and pCloud Pass Family at €759 (from €1,927). The business page showed the same per-user figures (9.99 and 14.98, 3 users minimum, Business Pro €44.94 for 3 users marked down from €59.94 for new accounts, 30-day trial), labelled in USD on this read.",
    "flags": [
     {
      "flag": "per_seat",
@@ -4991,7 +4991,7 @@
      "evidence_excerpt": "For teams, Business is €9.99 per user a month with 1 TB per user and Business Pro €14.98 per user a month with 2 TB per user (€44.94 a month for 3 users, marked down from €59.94, for new accounts onl…",
      "source_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-20"
     },
     {
      "flag": "addons_extra",
@@ -4999,11 +4999,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-26",
+   "price_verified_at": "2026-12-20",
    "first_observed_at": "2026-10-26"
   },
   {
@@ -7551,7 +7551,7 @@
    "entry_price": "$99.99",
    "entry_price_terms": "Home & Student · one-time purchase of the download as shown on the US English product…",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-22 on the WordPerfect product pages at wordperfect.com, US English; dollar prices) WordPerfect Office is sold as a one-time purchase, not a subscription. On 22 October 2026 the full version download was $99.99 for Home & Student, $249.99 for Standard and $399.99 for Professional. The same pages showed lower prices a week earlier, on 15 October: $74.99, $184.99 and $299.99, with upgrades at $119.99 for Standard and $194.99 for Professional. Prices clearly move with promotions, so check the page on the day you buy. An upgrade requires a previous licensed version of WordPerfect Office, and Academic, Home & Student, OEM and Not for Resale versions do not qualify. The Perfect Authority add-on is a separate purchase. Corel offers a 30-day trial of WordPerfect Office Standard without a credit card, and a 30-day money-back guarantee that applies only to products bought directly from Corel and excludes maintenance products.",
+   "price_note": "(read 2026-10-22 on the WordPerfect product pages at wordperfect.com, US English; dollar prices) WordPerfect Office is sold as a one-time purchase, not a subscription. On 22 October 2026 the full version download was $99.99 for Home & Student, $249.99 for Standard and $399.99 for Professional. The same pages showed lower prices a week earlier, on 15 October: $74.99, $184.99 and $299.99, with upgrades at $119.99 for Standard and $194.99 for Professional. Prices clearly move with promotions, so check the page on the day you buy. An upgrade requires a previous licensed version of WordPerfect Office, and Academic, Home & Student, OEM and Not for Resale versions do not qualify. The Perfect Authority add-on is a separate purchase. Corel offers a 30-day trial of WordPerfect Office Standard without a credit card, and a 30-day money-back guarantee that applies only to products bought directly from Corel and excludes maintenance products. Re-read 20 December 2026 on the three US English product pages: the list prices were unchanged ($99.99, $249.99 and $399.99), shown next to sale prices of $69.99 for Home & Student ('SAVE $30'), $173.99 for Standard ('SAVE $76') and $239.99 for Professional ('SAVE $160'). The pages gave no end date for the sale.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -7559,11 +7559,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.wordperfect.com/en/product/office-suite/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-22"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-22",
+   "price_verified_at": "2026-12-20",
    "first_observed_at": "2026-10-22"
   },
   {
