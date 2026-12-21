@@ -1096,7 +1096,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/sendcloud-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Sendcloud, (2026) Re-read 14 December 2026 on sendcloud.com/pricing: Free €0 up to 20 parcels a month; Lite €28.
-- Price: (price re-verified 2026-11-23 against the vendor's own pricing page, read from our EU server; every figure below matched the 2026-11-17 reading, including the carrier rates; earlier readings 2026-09-22 from a Dutch exit and 31 Aug 2026; subscriptions, label fees, caps, users and integrations identical across all of them; three carrier rates moved between September and November, see below) Free plan €0/mo: up to…
+- Price: (price re-verified 2026-12-21 against the vendor's own pricing page, read from our EU server; earlier readings 2026-12-14, 2026-11-23, 2026-11-17, 2026-09-22 from a Dutch exit and 31 Aug 2026; subscriptions, label fees, caps, users and integrations identical across all of them; several carrier rates moved between September and December, see below) Free plan €0/mo: up to 20 parcels a month, no courier contract, no…
 
 ## Sentaro
 - Review: https://officesoftwaremarketplace.com/sentaro-review.html
