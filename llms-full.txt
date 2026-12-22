@@ -1078,7 +1078,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/runpod-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Runpod: H100 serverless costs $5.89/hr vs $2.89/hr for a Secure Cloud PCIe pod. A100 serverless costs $2.99/hr vs $2.09/hr for a Secure Cloud PCIe pod.
-- Price: Pay-per-use GPU cloud. As of 27 November 2026, Secure Cloud pods range from $0.27/hr for RTX A5000 to $10.49/hr for B300.
+- Price: Pay-per-use GPU cloud. Secure Cloud pods range from $0.27/hr for RTX A5000 to $9.29/hr for B300 (pod rates re-read 22 December 2026; the other rates in this text were read 27 November 2026).
 
 ## Samsara
 - Review: https://officesoftwaremarketplace.com/samsara-review.html
