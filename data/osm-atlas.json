@@ -1200,7 +1200,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Core, per user · per month, billed yearly",
    "pricing_status": "public",
-   "price_note": "Read 10 December 2026 on https://clickup.com/pricing. Core, Business and Max still show $9, $17 and $100 per user per month on yearly billing. (corrected 2026-11-21, read on clickup.com/pricing in a rendered browser) ClickUp has rebuilt its plan ladder since our 30 September reading. Free Forever stays at $0 with unlimited tasks, unlimited free members and 60MB of storage. The paid plans are now Core at $9 per user/month billed yearly (the card strikes through a regular price of $12), Business at $17 billed yearly (regular price $25), Enterprise on quote, and a new Max plan at $100 per user/month billed yearly (regular price $120). The page says yearly billing saves up to 33%; the month-to-month figures did not render when we switched the billing tab, so we do not quote them. AI now sits inside the paid plans instead of on top: Core carries a Brain² trial with 1,000 AI credits per user a month, Business 1,500, Enterprise 3,000 and Max 10,000, pooled across the Workspace, with extra credits at $10 per 10,000. An upgrade covers every member of the Workspace, and the refund window is 30 days. Re-read 24 November 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, the same pooled AI credits (1K, 1.5K, 3K and 10K per user) and extra credits at $10 per 10K; unchanged. Re-read 1 December 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, the pooled AI credits (1K, 1.5K, 3K and 10K per user), extra credits at $10 per 10K and the FAQ's full refund within 30 days are unchanged. The page still says yearly billing saves up to 33%; the month-to-month figures did not render in our reader, so that claim remains unchecked.",
+   "price_note": "Read 10 December 2026 on https://clickup.com/pricing. Core, Business and Max still show $9, $17 and $100 per user per month on yearly billing. (corrected 2026-11-21, read on clickup.com/pricing in a rendered browser) ClickUp has rebuilt its plan ladder since our 30 September reading. Free Forever stays at $0 with unlimited tasks, unlimited free members and 60MB of storage. The paid plans are now Core at $9 per user/month billed yearly (the card strikes through a regular price of $12), Business at $17 billed yearly (regular price $25), Enterprise on quote, and a new Max plan at $100 per user/month billed yearly (regular price $120). The page says yearly billing saves up to 33%; the month-to-month figures did not render when we switched the billing tab, so we do not quote them. AI now sits inside the paid plans instead of on top: Core carries a Brain² trial with 1,000 AI credits per user a month, Business 1,500, Enterprise 3,000 and Max 10,000, pooled across the Workspace, with extra credits at $10 per 10,000. An upgrade covers every member of the Workspace, and the refund window is 30 days. Re-read 24 November 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, the same pooled AI credits (1K, 1.5K, 3K and 10K per user) and extra credits at $10 per 10K; unchanged. Re-read 1 December 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, the pooled AI credits (1K, 1.5K, 3K and 10K per user), extra credits at $10 per 10K and the FAQ's full refund within 30 days are unchanged. The page still says yearly billing saves up to 33%; the month-to-month figures did not render in our reader, so that claim remains unchecked. Re-read 22 December 2026 on clickup.com/pricing: Core $9 (regular $12), Business $17 (regular $25) and Max $100 (regular $120) per user a month billed yearly, Enterprise on quote, pooled AI credits of 1K, 1.5K, 3K and 10K per user a month, extra credits at $10 per 10K and the full refund within 30 days, all unchanged.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1208,7 +1208,7 @@
      "evidence_excerpt": null,
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-16"
+     "verified_at": "2026-12-22"
     },
     {
      "flag": "usage_metered",
@@ -1216,7 +1216,7 @@
      "evidence_excerpt": "AI now sits inside the paid plans instead of on top: Core carries a Brain² trial with 1,000 AI credits per user a month, Business 1,500, Enterprise 3,000 and Max 10,000, pooled across the Workspace, …",
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-16"
+     "verified_at": "2026-12-22"
     },
     {
      "flag": "free_tier",
@@ -1224,11 +1224,11 @@
      "evidence_excerpt": null,
      "source_url": "https://clickup.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-16"
+     "verified_at": "2026-12-22"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-16",
+   "price_verified_at": "2026-12-22",
    "first_observed_at": null
   },
   {
@@ -5646,7 +5646,7 @@
    "entry_price": "$0.27",
    "entry_price_terms": "RTX A5000 pod, Secure… · per hour, billed per second",
    "pricing_status": "public",
-   "price_note": "Pay-per-use GPU cloud. As of 27 November 2026, Secure Cloud pods range from $0.27/hr for RTX A5000 to $10.49/hr for B300. L4 is $0.69/hr, H100 PCIe $2.89/hr, H100 SXM $4.39/hr, H200 $5.29/hr, B200 $8.99/hr and A100 PCIe $2.09/hr. Community and Secure hourly pod rates are $0.34 and $0.89 for RTX 4090, $0.22 and $0.50 for RTX 3090, $0.33 and $0.69 for RTX A6000, $1.99 and $2.89 for H100 PCIe, and $2.69 and $4.39 for H100 SXM. Serverless workers range from $0.58/hr for the 16GB tier to $13.99/hr for B300, with A100 at $2.99/hr and H100 at $5.89/hr. On-demand cluster rates per GPU-hour are $2.15 for A100 SXM, $4.79 for H100 SXM, $6.35 for H200 SXM, $9.59 for B200 and $10.79 for B300. L40S and reserved clusters require a quote. Storage is billed on top and is easy to miss: container disk $0.10/GB/month, volume disk $0.10 while running and $0.20 while idle, network storage $0.07/GB under 1TB and $0.05 over it, $0.14 for the high-performance tier. Our 27 November 2026 reading found three rates higher than on 24 November: the B200 pod at $8.99 an hour on Secure Cloud (was $7.99), the B300 pod at $10.49 (was $8.99) and the B300 serverless worker at $13.99 (was $11.99). Every other rate in this text read the same.",
+   "price_note": "Pay-per-use GPU cloud. Secure Cloud pods range from $0.27/hr for RTX A5000 to $9.29/hr for B300 (pod rates re-read 22 December 2026; the other rates in this text were read 27 November 2026). L4 is $0.69/hr, H100 PCIe $2.89/hr, H100 SXM $4.39/hr, H200 $5.29/hr, B200 $8.99/hr and A100 PCIe $2.09/hr. Community and Secure hourly pod rates are $0.34 and $0.89 for RTX 4090, $0.22 and $0.50 for RTX 3090, $0.33 and $0.69 for RTX A6000, $1.99 and $2.89 for H100 PCIe, and $2.69 and $4.39 for H100 SXM. Serverless workers range from $0.58/hr for the 16GB tier to $13.99/hr for B300, with A100 at $2.99/hr and H100 at $5.89/hr. On-demand cluster rates per GPU-hour are $2.15 for A100 SXM, $4.79 for H100 SXM, $6.35 for H200 SXM, $9.59 for B200 and $10.79 for B300. L40S and reserved clusters require a quote. Storage is billed on top and is easy to miss: container disk $0.10/GB/month, volume disk $0.10 while running and $0.20 while idle, network storage $0.07/GB under 1TB and $0.05 over it, $0.14 for the high-performance tier. Our 27 November 2026 reading found three rates higher than on 24 November: the B200 pod at $8.99 an hour on Secure Cloud (was $7.99), the B300 pod at $10.49 (was $8.99) and the B300 serverless worker at $13.99 (was $11.99). Every other rate in this text read the same. On 22 December 2026 the Secure Cloud pod rates read B300 $9.29, B200 $8.99, H200 $5.29 and H100 SXM $4.39 an hour, so the B300 pod fell from $10.49 on 27 November; Runpod confirmed those four pod prices by email the day before.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-27",
