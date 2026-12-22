@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 272 Office, Finance and HR Tools, With Sources (data)",
+  "title": "Cost Traps in 273 Office, Finance and HR Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 272,
-  "flags": 454,
+  "tools": 273,
+  "flags": 456,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -7787,6 +7787,38 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-13",
    "first_observed_at": "2026-10-18"
+  },
+  {
+   "name": "Yoya",
+   "category": "Operations & Workflow",
+   "domain": "yoya.ai",
+   "review_url": "https://aibuildermarketplace.com/b2b/yoya-review/",
+   "from_price_usd_mo": 12.0,
+   "entry_price": "$12",
+   "entry_price_terms": "Pro (lowest paid plan) · per month on yoya.ai/pricing, read 22 December 2026",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-22 on yoya.ai/pricing, US dollars) Three plans. Free is $0: one booking link, 10 bookings a month, text booking, a meeting brief with every booking, Yoya's badge shown, 30 days of transcript history. Pro is $12 a month: unlimited links and bookings, 60 minutes a month of voice booking, guest background summaries from LinkedIn profiles, the badge removed. Business is $29 a month: everything in Pro, 300 voice minutes a month, three team members including the owner, round robin and collective scheduling, a custom host name, priority support. Extra team seats are $10 per member per month. Top-up voice minutes are $3 per 10 minutes on Pro and Business. Paying yearly gets two months free.",
+   "flags": [
+    {
+     "flag": "per_seat",
+     "evidence": "Extra team seats are $10 per member per month.",
+     "evidence_excerpt": null,
+     "source_url": "https://yoya.ai/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-22"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free is $0: one booking link, 10 bookings a month, text booking, a meeting brief with every booking, Yoya's badge shown, 30 days of transcript history.",
+     "evidence_excerpt": null,
+     "source_url": "https://yoya.ai/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-22"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-22",
+   "first_observed_at": "2026-12-22"
   },
   {
    "name": "Zapier",
