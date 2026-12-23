@@ -25,11 +25,11 @@
   "signup_blocked": false,
   "lines": [
    "Vendor claims checked: 6",
-   "4 confirmed · 1 not comparable · 1 not testable",
+   "3 confirmed · 1 not comparable · 2 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Alohi hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 not comparable · 1 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://officesoftwaremarketplace.com/alohi-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/alohi.svg\" width=\"340\" height=\"115\" alt=\"Alohi hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 not comparable · 1 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Alohi hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 6; 3 confirmed · 1 not comparable · 2 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/alohi-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/alohi.svg\" width=\"340\" height=\"115\" alt=\"Alohi hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 6; 3 confirmed · 1 not comparable · 2 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "aml-watcher",
@@ -619,11 +619,11 @@
   "signup_blocked": false,
   "lines": [
    "Vendor claims checked: 5",
-   "1 confirmed · 1 contradicted · 2 not testable · 1 out of date",
+   "1 confirmed · 3 not testable · 1 out of date",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Foxit hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 5; 1 confirmed · 1 contradicted · 2 not testable · 1 out of date; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://officesoftwaremarketplace.com/foxit-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/foxit.svg\" width=\"340\" height=\"115\" alt=\"Foxit hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 5; 1 confirmed · 1 contradicted · 2 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
+  "alt": "Foxit hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 5; 1 confirmed · 3 not testable · 1 out of date; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/foxit-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/foxit.svg\" width=\"340\" height=\"115\" alt=\"Foxit hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 5; 1 confirmed · 3 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "getscreen",
@@ -673,6 +673,20 @@
   ],
   "alt": "Gymcatch sign-up attempt by Office Software Marketplace, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 7; 2 confirmed · 1 contradicted · 1 not comparable · 3 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/gymcatch-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/gymcatch.svg\" width=\"340\" height=\"132\" alt=\"Gymcatch sign-up attempt by Office Software Marketplace, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 7; 2 confirmed · 1 contradicted · 1 not comparable · 3 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "helprange",
+  "name": "HelpRange",
+  "review_url": "https://officesoftwaremarketplace.com/helprange-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/helprange.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#helprange",
+  "tested_on": "2026-12-22",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "HelpRange hands-on test by Office Software Marketplace, 22 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/helprange-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/helprange.svg\" width=\"340\" height=\"81\" alt=\"HelpRange hands-on test by Office Software Marketplace, 22 Dec 2026: No claim or export checks recorded\"></a>"
  },
  {
   "slug": "hive",
