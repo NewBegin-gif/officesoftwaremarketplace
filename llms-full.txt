@@ -82,13 +82,13 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/aspire-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Aspire: SGD $0 monthly fee on Basic, no minimum balance and no deposit to open. It's a fintech account (strongest in Southeast Asia), not a full bank.
-- Price: (price re-verified 2026-10-09 against the vendor's own pricing page, in a browser and by plain fetch) SGD $0 monthly fee on Basic, no minimum balance and no deposit to open. You pay per use: FX from 0.46% to send on Basic.
+- Price: (price read 23 December 2026 on aspireapp.com/en-sg/pricing) Four plans, in Singapore dollars and excluding GST: Starter S$0 a month, Scale S$25 a month, Max S$75 a month and Enterprise custom. The launch offer gives 2 months free on Scale to eligible customers and Max at S$49 a month for 3 months if you apply by 31 December 2026.
 
 ## Assembly
 - Review: https://officesoftwaremarketplace.com/assembly-review.html
 - Hands-on: tested by us on 2026-10-24. Measured 2026-10-24: Settings > Plans in the new Free workspace showed 'Build credits 50 available' and 'Used this billing period 0 of 50 monthly', with the credits expiring on 24 Nov 2026.
 - Verdict: Assembly: $29 a month billed yearly or $49 monthly, 50 active contacts, 1 internal user. Active contacts bite first: Starter stops at 50.
-- Price: (re-verified 28 September 2026 and again 27 November 2026 in a rendered browser, both billing tabs and the full comparison table; every amount unchanged) Assembly, the client-portal platform at assembly.com, publishes five tiers. Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 75 build credits a month and 3 apps.
+- Price: (read 23 December 2026 on assembly.com/pricing, both billing tabs and the full comparison table) Assembly, the client-portal platform at assembly.com, publishes five tiers. Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 50 build credits a month and 3 apps.
 
 ## Atto
 - Review: https://officesoftwaremarketplace.com/atto-review.html
@@ -172,7 +172,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/bookx-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The plan card and the Shopify approval screen for Starter both show a 14 day trial, ending on 1 Dec. With a total of $5,00 due 1 Dec. The sentence about a test charge was not on the screen, a payment…
 - Verdict: BookX: Business is $19.99 or $199.99 a year (17%) for twenty locations and team members. The free plan is a demonstration rather than a plan.
-- Price: (re-verified 2026-11-02 on apps.shopify.com/appointment-booking-bookeasy; first read 2026-09-08) Every paid tier was halved since our earlier readings, which had Starter at $9.99, Growth at $19.99 and Business at $39.99. Four tiers billed in USD every 30 days, and the meter is locations and team members rather than bookings — every tier, the free one included, carries unlimited bookings.
+- Price: (read 2026-12-23 on apps.shopify.com/appointment-booking-bookeasy; first read 2026-09-08) As of 23 Dec 2026, four tiers billed in USD, and the meter is locations and team members rather than bookings: every tier, the free one included, carries unlimited bookings. Free costs nothing and covers one service and one team member, minute or hour scheduling, lead and buffer time, email notifications, timezone and…
 
 ## Boulevard
 - Review: https://officesoftwaremarketplace.com/boulevard-review.html
@@ -376,7 +376,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/digit-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Digit: Starter $400/month including 5 users, Growth $750 including 10, Professional $1,300 including 15. The tier price is a floor, not a ceiling.
-- Price: (re-read 2026-11-22 on heysutton.com/pricing, rendered and in the raw HTML; the tier prices have not moved since the 5 September 2026 reading on digit-software.com) Four tiers with three published: Starter $400/month including 5 users, Growth $750 including 10, Professional $1,300 including 15, and Enterprise on quote. On monthly billing every card reads “then $63/mo each” for extra users, and the FAQ says…
+- Price: (read 2026-12-23 on heysutton.com/pricing) As of 23 Dec 2026, four tiers with three published, billed annually: Starter $600 a month ($7,200 a year) including 10 users, Growth $1,200 ($14,400) including 15, Professional $2,800 ($33,600) including 25, and Enterprise on quote. Month to month billing is $750, $1,500 and $3,500.
 
 ## Disputifier
 - Review: https://officesoftwaremarketplace.com/disputifier-review.html
@@ -688,7 +688,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/insightful-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Insightful: On the September readings, the plan cards showed Workforce Analytics at $8, Workflow Optimization at $12 and a $16 bundle.
-- Price: (price re-verified 2026-09-09 against the vendor's own pricing page, re-read unchanged 2026-09-26) On the September readings, the plan cards showed Workforce Analytics at $8, Workflow Optimization at $12 and a $16 bundle. Pricing read 25 November 2026: Analytics costs $10 per seat per month on monthly billing or $8 per seat per month billed annually.
+- Price: Pricing read 23 December 2026: Analytics costs $8 per seat per month on a yearly plan, or $10 if you pay monthly (as of 23 Dec 2026). Insights, which adds People Intelligence, and Intelligence, which adds Process Intelligence, are priced on request; both are paid yearly, with at least 50 seats.
 
 ## InVideo
 - Review: https://officesoftwaremarketplace.com/invideo-review.html
@@ -754,7 +754,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/lindy-ai-review.html
 - Hands-on: tested by us on 2026-10-31. Measured 2026-10-31: The observed trial-start route required a payment method; we stopped without activating the trial.
 - Verdict: Lindy.ai: 6,000 credits $59.99, 8,000 $79.99, 15,000 $99.99, 20,000 $149.99, 35,000 $199.99, 45,000 $299.99. Cost tracks headcount as well as output.
-- Price: (re-verified 2026-11-08, read on their own pricing page by plain fetch, ten times) Team starts at $29.99/mo per user for 3,000 credits on some fetches of lindy.ai/pricing and at $49.99/mo per user for 5,000 credits on others: the page serves two versions of the entry level, and 7 of 10 pricing-page fetches on 8 November showed $49.99. The plan line-up changed since 2 October: Plus, Pro and Max are gone.
+- Price: (read 2026-12-23 on lindy.ai/pricing) Team starts at $49.99 a month for 5,000 credits, and every active user in the workspace is billed from that amount (as of 23 Dec 2026). There is a free start with $50 in credits that last 7 days, one Team plan where you pick a monthly credit level, and quote-only Enterprise.
 
 ## Lovable
 - Review: https://officesoftwaremarketplace.com/lovable-review.html
@@ -1024,7 +1024,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/proton-drive-review.html
 - Hands-on: tested by us on 2026-10-09. Measured 2026-10-09: All four files came back identical: the same size and the same SHA-256 checksum as the originals, and the file name with spaces and an accented letter was unchanged, byte for byte.
 - Verdict: Proton Drive: Proton Duo is $14.99 for 2 TB across two users at $179.88 a year. End-to-end encryption is the point and the price.
-- Price: (read 2026-08-26 over a US connection and re-read 2026-10-16 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB. Drive Plus is $3.99 a month for 200 GB, marked 20% off $4.99 and billed at $47.88 every twelve months.
+- Price: (read 2026-08-26 over a US connection and re-read 2026-10-16 and 2026-12-23 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB. Drive Plus is $3.99 a month for 200 GB, marked 20% off $4.99 and billed at $47.88 every twelve months.
 
 ## Proton Pass
 - Review: https://officesoftwaremarketplace.com/proton-pass-review.html
@@ -1228,7 +1228,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/storelock-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: StoreLock: Enterprise is $399 a month, also with a 3-day trial, and is fully managed. Be clear about which half of the app you are paying for.
-- Price: (read 2026-11-17 on apps.shopify.com/storelock and in our own test that day; earlier: re-read 2026-10-27 and re-verified unchanged 2026-11-12 on apps.shopify.com/storelock, storelock.app/pricing and the StoreLock FAQ) Two plans are on sale today. Premium is $19 a month with a 3-day free trial and covers storefront protection, country blocking, copy protection for text and images, domain squatter detection,…
+- Price: (read 2026-12-23 on apps.shopify.com/storelock, storelock.app/pricing and the StoreLock FAQ) Four plans are on sale as of 23 Dec 2026, launched on 16 December 2026. Free is $0: copy protection, country blocking, clone detection with shopper warnings, a monthly lookalike scan and 10 image scans.
 
 ## Sucuri
 - Review: https://officesoftwaremarketplace.com/sucuri-review.html
@@ -1288,7 +1288,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/taxcycle-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: TaxCycle, Every module is also priced separately: TaxCycle T1 $618 (+$238/user), T2 $1,102 (+$248), T3 $532 (+$211), T5013 $516 (+$211).
-- Price: Prices are published on www.taxcycle.com/pricing (Canadian dollars before tax, per year, single user). Read 27 September 2026, after the September sale ended on the 24th: Tax Basics 2026 $1,655 (reg.
+- Price: Prices are published on www.taxcycle.com/pricing (Canadian dollars before tax, per year, single user). As of 23 Dec 2026: Tax Basics 2026 is $1,680 with additional users at $540; the Complete Tax Suite $2,800 with extra users at $756; the Complete Tax Suite plus TaxFolder $3,102 with extra users at $944.
 
 ## Team Pulse
 - Review: https://officesoftwaremarketplace.com/team-pulse-review.html
@@ -1366,7 +1366,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/trainual-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Trainual: The only figure the page publishes is a one-time implementation fee of $1,000. You cannot find out what it costs without booking a demo.
-- Price: (re-read 2026-09-18 and again on 2026-10-05 on trainual.com/pricing) No prices at all. The page lists four plans — Core, Pro, Premium and Enterprise, grouped under a Training, an Operations and a Performance suite — and every one of them carries a “Get a demo” button where a rate would be.
+- Price: (read 2026-12-23 on trainual.com/pricing) As of 23 Dec 2026, each suite (Training, Operations and Performance) starts at $5 per user a month, billed annually, with a $3,000 minimum annual commitment for any combination of suites and seats, and a one-time implementation fee starting at $1,000. The page names Core, Pro, Premium and Enterprise plans but prints no rate for them.
 
 ## Tresorit
 - Review: https://officesoftwaremarketplace.com/tresorit-review.html
@@ -1516,7 +1516,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/zastech-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Text we checked: "No account required". What we saw: Both the Invoice Maker and the PDF Redactor ran in the browser without signing in; no e-mail address, phone number, password or card was asked at any…
 - Verdict: zastech: Invoice Maker, Proposal Builder and Client Report Builder are free forever with a small zastech footer.
-- Price: (read 2026-11-15 on zastech.dev/pricing, US dollars) zastech sells small browser tools and developer APIs. Invoice Maker, Proposal Builder and Client Report Builder are free forever with a small zastech footer, and removing it costs a one-time $9, $15 and $19.
+- Price: (read 2026-12-23 on zastech.dev/pricing, US dollars) As of 23 Dec 2026, Invoice Maker, Proposal Builder, Expense Report Builder and Client Report Builder are free with a small zastech footer, and Pro for them costs a one-time $9, $15, $15 and $19. The other 26 of the 30 browser tools give three free Pro uses with no signup, then cost $15 to $39 once: Duplicate Payment Finder, Journal Entry Tester and Vendor…
 
 ## Zedonk
 - Review: https://officesoftwaremarketplace.com/zedonk-review.html
