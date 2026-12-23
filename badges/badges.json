@@ -481,10 +481,10 @@
   "lines": [
    "Vendor claims checked: 4",
    "2 confirmed · 1 contradicted · 1 not testable",
-   "Data export: route checked, file not opened"
+   "Data export: file opened, re-import not tested"
   ],
-  "alt": "DocHub hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 4; 2 confirmed · 1 contradicted · 1 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://officesoftwaremarketplace.com/dochub-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/dochub.svg\" width=\"340\" height=\"115\" alt=\"DocHub hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 4; 2 confirmed · 1 contradicted · 1 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "DocHub hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 4; 2 confirmed · 1 contradicted · 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/dochub-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/dochub.svg\" width=\"340\" height=\"115\" alt=\"DocHub hands-on test by Office Software Marketplace, 19 Nov 2026: Vendor claims checked 4; 2 confirmed · 1 contradicted · 1 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
   "slug": "docsend",
