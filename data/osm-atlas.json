@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 273 Office, Finance and HR Tools, With Sources (data)",
+  "title": "Cost Traps in 274 Office, Finance and HR Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 273,
-  "flags": 456,
+  "tools": 274,
+  "flags": 454,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -380,54 +380,62 @@
    "domain": "aspireapp.com",
    "review_url": "https://aibuildermarketplace.com/b2b/aspire-review/",
    "from_price_usd_mo": null,
-   "entry_price": "S$15",
-   "entry_price_terms": "a month (SGD)",
+   "entry_price": "S$25",
+   "entry_price_terms": "a month (2 months free at launch)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-10-09 against the vendor's own pricing page, in a browser and by plain fetch) SGD $0 monthly fee on Basic, no minimum balance and no deposit to open. You pay per use: FX from 0.46% to send on Basic. That send rate has moved on this page: 0.46% on 11 September, 0.23% on 2 October and 0.46% again on 9 October 2026, so check the rate in your own account before a large conversion. The 9 October comparison table no longer shows the receive and instant-conversion rates or the SWIFT fees; our 2 October reading had from 0.34% to receive, from 0.22% for instant conversion, inbound SWIFT SGD $35 for SGD accounts or USD $8 for others, and outbound SWIFT USD $15 for SHA and USD $30 for OURS. Premium is SGD $15/month: 0% FX on the first SGD $13,000 of conversions a month, after which the Basic send rate applies, and 5 free outbound transfers worth up to USD $75 a month. Re-read on 28 November 2026 at aspireapp.com/en-sg/pricing: Basic SGD $0 a month with FX send from 0.46%, Premium SGD $15 a month with 0% FX on the first SGD $13,000 a month and 5 free outbound international transfers worth up to USD $75 a month, all as on 9 October. The comparison table also lists up to 200 virtual cards on Basic and 300 on Premium, 5 free spend users on Basic and 10 on Premium (SGD $4 per additional spend user a month on both), cashback of 1% on ads and SaaS spend on Basic and 1.2% on all eligible business spend on Premium, and a metal card marked coming soon on Premium.",
+   "price_note": "(price read 23 December 2026 on aspireapp.com/en-sg/pricing) Four plans, in Singapore dollars and excluding GST: Starter S$0 a month, Scale S$25 a month, Max S$75 a month and Enterprise custom. The launch offer gives 2 months free on Scale to eligible customers and Max at S$49 a month for 3 months if you apply by 31 December 2026. There are no setup fees, no minimum balance and no deposit. Starter has free local transfers, 2 free users and 10 virtual cards per user; international transfers are charged at standard fees and it has no zero-fee FX allowance or card cashback. Scale has 10 free users, 3 free international transfers a month, zero-fee FX on the first S$6,500 a month, 1% card cashback on up to S$10,000 a month, FX at a discounted rate, payroll automation and AspireBooks in a single currency. Max has 15 free users, 5 free international transfers, zero-fee FX on the first S$13,000 a month, cashback on up to S$50,000 a month and multi-currency AspireBooks. Extra users are S$4 a month each, extra virtual cards S$0.65, extra plastic cards S$15 and extra metal cards S$65; metal cards are marked coming soon. Past an allowance, Aspire's standard fees and rates apply. The pricing page does not print FX send percentages.",
    "flags": [
     {
-     "flag": "free_tier",
-     "evidence": "(price re-verified 2026-10-09 against the vendor's own pricing page, in a browser and by plain fetch) SGD $0 monthly fee on Basic, no minimum balance and no deposit to open.",
+     "flag": "per_seat",
+     "evidence": "Starter has free local transfers, 2 free users and 10 virtual cards per user; international transfers are charged at standard fees and it has no zero-fee FX allowance or card cashback.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-28"
+     "verified_at": "2026-12-23"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(price read 23 December 2026 on aspireapp.com/en-sg/pricing) Four plans, in Singapore dollars and excluding GST: Starter S$0 a month, Scale S$25 a month, Max S$75 a month and Enterprise custom.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-28",
-   "first_observed_at": "2026-10-09"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": null
   },
   {
    "name": "Assembly",
    "category": "Business Operations",
    "domain": "assembly.com",
    "review_url": "https://aibuildermarketplace.com/b2b/assembly-review/",
-   "from_price_usd_mo": 29.0,
-   "entry_price": "$29",
-   "entry_price_terms": "a month, billed annually ($49 billed monthly)",
+   "from_price_usd_mo": 39.0,
+   "entry_price": "$39",
+   "entry_price_terms": "a month, billed annually ($69 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 28 September 2026 and again 27 November 2026 in a rendered browser, both billing tabs and the full comparison table; every amount unchanged) Assembly, the client-portal platform at assembly.com, publishes five tiers. Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 75 build credits a month and 3 apps. Starter: $29 a month billed yearly or $49 monthly, 50 active contacts, 1 internal user. Professional: $99 billed yearly or $139 monthly, 500 active contacts, 3 internal users included and each extra one +$29 a month yearly or +$39 monthly. Advanced: $499 billed yearly or $599 monthly, unlimited active contacts, 5 internal users included and each extra one +$59 or +$79. Enterprise shows a $2,000 starting price with no billing period on the card. The comparison table lists 200 monthly build credits and 5 apps on Starter, Professional and Advanced. On Enterprise it lists custom credits and unlimited apps. Extra credits on Starter, Professional and Advanced are $0.60 each up to 10,000 a month, unused credits roll over for one month, and extra apps are $5 a month each. Build credits, apps and the Enterprise card were read 25 November 2026. If you bill clients through Assembly, cards cost 2.9% + $0.30 on every plan and ACH 1% (capped at $10 from Professional up); the table also lists store fees of 2.0%, 1.5%, 1% and 0.7% from Free to Advanced, invoices at +0.7% down to +0.3% and recurring subscriptions at +1.1% down to +0.5%. The FAQ says there are no setup, hosting or per-client fees, no contracts on self-serve plans, and downgrades take effect at the end of the billing period. Correction: until 28 September 2026 this field described a different company's employee-recognition plan at $3 per user; that was never the price of Assembly's client portal.",
+   "price_note": "(read 23 December 2026 on assembly.com/pricing, both billing tabs and the full comparison table) Assembly, the client-portal platform at assembly.com, publishes five tiers. Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 50 build credits a month and 3 apps. Starter: $39 a month billed yearly or $69 monthly, 50 active contacts, 1 internal user. Professional: $149 billed yearly or $199 monthly, 500 active contacts, 3 internal users included and each extra one +$39 a month yearly or +$49 monthly. Advanced: $399 billed yearly or $599 monthly, unlimited active contacts, 5 internal users included and each extra one +$59 or +$79. Enterprise shows a $2,000 a month starting price. Monthly build credits are 200 on Starter and 500 on Professional and Advanced; Advanced billed yearly has unlimited building, subject to fair use, and Enterprise lists unlimited. Starter includes 5 apps, Professional 10, and Advanced and Enterprise unlimited. Extra credits are $0.60 each on any paid plan up to 10,000 a month, unused credits roll over for one month, and extra apps are $8 a month each on Starter and Professional. Every new workspace gets a 14-day Professional trial with no card. If you bill clients through Assembly, cards cost 2.9% + $0.30 on every plan and ACH 1% (capped at $10 from Professional up); the table also lists store fees of 2.0%, 1.5%, 1% and 0.7% from Free to Advanced, invoices at +0.7% down to +0.3% and recurring subscriptions at +1.1% down to +0.5%. The FAQ says there are no setup, hosting or per-client fees, no contracts on self-serve plans, and downgrades take effect at the end of the billing period. Correction: until 28 September 2026 this field described a different company's employee-recognition plan at $3 per user; that was never the price of Assembly's client portal.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 75 build credits a month and 3 apps.",
+     "evidence": "Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 50 build credits a month and 3 apps.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "free_tier",
-     "evidence": "Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 75 build credits a month and 3 apps.",
+     "evidence": "Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 50 build credits a month and 3 apps.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-27",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
@@ -776,10 +784,10 @@
    "domain": "logbase.io",
    "review_url": "https://aibuildermarketplace.com/b2b/bookx-review/",
    "from_price_usd_mo": null,
-   "entry_price": "$4.99",
-   "entry_price_terms": "Starter · a month, or $49.99 a year, for five locations and team members…",
+   "entry_price": "$9.99",
+   "entry_price_terms": "Starter · a month, or $107.99 a year, for five locations and team members…",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-02 on apps.shopify.com/appointment-booking-bookeasy; first read 2026-09-08) Every paid tier was halved since our earlier readings, which had Starter at $9.99, Growth at $19.99 and Business at $39.99. Four tiers billed in USD every 30 days, and the meter is locations and team members rather than bookings — every tier, the free one included, carries unlimited bookings. Free costs nothing and covers one service and one team member, minute or hour scheduling, lead and buffer time, email notifications, timezone and multi-language support, blockout dates and slots, and live support by chat, email and Zoom. Starter is $4.99 a month or $49.99 a year (the listing says save 17%) and lifts that to five locations and team members with unlimited services, full-day, multi-day and bundle bookings, Google Calendar and Zoom, book-now-pay-later and partial payments, customer reschedule and cancel, and a universal booking button. Growth is $9.99 or $99.99 a year (17%) for ten locations and team members, deposits and multi-payment options, workflows and a custom email sender, Shopify Flow and POS, seasonal pricing and advanced bundle and multi-day conditions. Business is $19.99 or $199.99 a year (17%) for twenty locations and team members, the all-in-one booking widget, two-way Google Calendar sync per team member, advanced seasonal pricing, Klaviyo and webhook integrations and priority support. Every paid tier has a 14-day free trial. What the table does not publish is what happens above twenty locations or team members: the ladder simply ends there. Reviews: 621 at an overall 5.0 on 2 November 2026, 598 of them five-star and 6 one-star.",
+   "price_note": "(read 2026-12-23 on apps.shopify.com/appointment-booking-bookeasy; first read 2026-09-08) As of 23 Dec 2026, four tiers billed in USD, and the meter is locations and team members rather than bookings: every tier, the free one included, carries unlimited bookings. Free costs nothing and covers one service and one team member, minute or hour scheduling, lead and buffer time, email notifications, timezone and multi-language support, blockout dates and slots, and live support by chat, email and Zoom. Starter is $9.99 a month or $107.99 a year (save 10%) and lifts that to five locations and team members with unlimited services, full-day, multi-day and bundle bookings, Google Calendar and Zoom, book-now-pay-later and partial payments, customer reschedule and cancel, and a universal booking button. Growth is $19.99 a month or $203.99 a year (save 15%) for ten locations and team members, deposits and multi-payment options, workflows and a custom email sender, Shopify Flow and POS, seasonal pricing and advanced bundle and multi-day conditions. Business is $39.99 a month or $407.99 a year (save 15%) for twenty locations and team members, the all-in-one booking widget, two-way Google Calendar sync per team member, advanced seasonal pricing, Klaviyo and webhook integrations and priority support. Every paid tier has a 14-day free trial. A 50% promotion that halved these prices ran until 30 November 2026. What the table does not publish is what happens above twenty locations or team members: the ladder simply ends there. Reviews: 621 at an overall 5.0 on 2 November 2026, 598 of them five-star and 6 one-star.",
    "flags": [
     {
      "flag": "free_tier",
@@ -787,12 +795,12 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/appointment-booking-bookeasy",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-02"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-02",
-   "first_observed_at": "2026-11-02"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Boulevard",
@@ -1865,40 +1873,32 @@
    "category": "Operations & Workflow",
    "domain": "heysutton.com",
    "review_url": "https://aibuildermarketplace.com/b2b/digit-review/",
-   "from_price_usd_mo": 400.0,
-   "entry_price": "$400",
-   "entry_price_terms": "Starter · per month including 5 users",
+   "from_price_usd_mo": 600.0,
+   "entry_price": "$600",
+   "entry_price_terms": "Starter · per month billed annually ($7,200 a year) including 10 users",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-11-22 on heysutton.com/pricing, rendered and in the raw HTML; the tier prices have not moved since the 5 September 2026 reading on digit-software.com) Four tiers with three published: Starter $400/month including 5 users, Growth $750 including 10, Professional $1,300 including 15, and Enterprise on quote. On monthly billing every card reads “then $63/mo each” for extra users, and the FAQ says additional users are $63 per month each. Paying quarterly takes 10% off — $360, $675 and $1,170 a month — and annually 20%, which is $320, $600 and $1,040; the page opens on Monthly, so the first figure you see is the real monthly rate. In the page markup the extra-user price also steps down with the term, $56 on quarterly and $50 on annual billing, while the FAQ only names $63, so which figure applies on a longer term is not confirmed. Two integrations are included on every plan, and the Integrations block now reads “2 integrations included, then $125/mo extra.” That settles the conflict we recorded from September to October 2026, when the same block said $100 while the FAQ said $125. The add-ons cost the same on Starter, Growth and Professional: API access $125 a month, MCP access $125, push notifications and webhooks $63. Customer portals are $18.75 per portal per month on monthly billing, on every tier, Enterprise included, with $17 and $15 alongside it in the markup for quarterly and annual billing. The FAQ adds that implementation and onboarding fees may apply depending on the complexity of the deployment.",
+   "price_note": "(read 2026-12-23 on heysutton.com/pricing) As of 23 Dec 2026, four tiers with three published, billed annually: Starter $600 a month ($7,200 a year) including 10 users, Growth $1,200 ($14,400) including 15, Professional $2,800 ($33,600) including 25, and Enterprise on quote. Month to month billing is $750, $1,500 and $3,500. Extra users are $50 a month each on annual billing and $63 month to month. Two integrations are included, then $100 a month each. API access ($125 a month), MCP access ($125) and push notifications and webhooks ($63) are add-ons on Starter and Growth and included in Professional and Enterprise. Sutton Studio (custom apps) has one free app; 3 apps are $200 a month billed annually, 10 apps $400 and 25 apps $800. Machine Monitoring is $100 or $200 per machine a month, billed annually. Every plan has a one time onboarding fee.",
    "flags": [
     {
-     "flag": "per_seat",
-     "evidence": "On monthly billing every card reads “then $63/mo each” for extra users, and the FAQ says additional users are $63 per month each.",
-     "evidence_excerpt": null,
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-22"
-    },
-    {
      "flag": "addons_extra",
-     "evidence": "The add-ons cost the same on Starter, Growth and Professional: API access $125 a month, MCP access $125, push notifications and webhooks $63.",
+     "evidence": "API access ($125 a month), MCP access ($125) and push notifications and webhooks ($63) are add-ons on Starter and Growth and included in Professional and Enterprise.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-22"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "annual_lock",
-     "evidence": "In the page markup the extra-user price also steps down with the term, $56 on quarterly and $50 on annual billing, while the FAQ only names $63, so which figure applies on a longer term is not confirmed.",
-     "evidence_excerpt": "In the page markup the extra-user price also steps down with the term, $56 on quarterly and $50 on annual billing, while the FAQ only names $63, so which figure applies on a longer term is not confir…",
+     "evidence": "Extra users are $50 a month each on annual billing and $63 month to month.",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-22"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-22",
-   "first_observed_at": "2026-11-22"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Disputifier",
@@ -3102,6 +3102,21 @@
    "first_observed_at": "2026-11-22"
   },
   {
+   "name": "HelpRange",
+   "category": "Productivity",
+   "domain": "helprange.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/helprange-review/",
+   "from_price_usd_mo": 49.0,
+   "entry_price": "$49",
+   "entry_price_terms": "per month ($39 yearly)",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-23 on helprange.com/pricing, US dollars per team) Free is $0: 100 views a month on up to 3 documents, files up to 10 MB, secure links and page by page analytics, plus a 7 day free trial of all features with 500 views. Pro is $49 a month or $39 a month billed yearly: unlimited documents and views, passcodes, expiry, email verification, up to 3 data rooms with an NDA before access. Deal is $87 a month or $69 billed yearly: unlimited data rooms, Q&A and request lists. Firm is $174 a month or $139 billed yearly: Deal plus a custom domain and single sign-on. The Deal Room Pass is $299 once for 90 days with no subscription. Prices are per team, not per user.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
+  },
+  {
    "name": "HiBob",
    "category": "Operations & Workflow",
    "domain": "hibob.com",
@@ -3465,17 +3480,17 @@
    "review_url": "https://aibuildermarketplace.com/b2b/insightful-review/",
    "from_price_usd_mo": 8.0,
    "entry_price": "$8",
-   "entry_price_terms": "per seat per month billed annually (read 25 November 2026)",
+   "entry_price_terms": "per seat a month on a yearly plan, or $10 monthly",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-09-09 against the vendor's own pricing page, re-read unchanged 2026-09-26) On the September readings, the plan cards showed Workforce Analytics at $8, Workflow Optimization at $12 and a $16 bundle. Pricing read 25 November 2026: Analytics costs $10 per seat per month on monthly billing or $8 per seat per month billed annually. The FAQ says the monthly rate drops to $8 after six months. Insights adds People Intelligence at $24 per seat per month, billed annually, with a 50-seat minimum. Intelligence adds Process Intelligence and is annual only, with a custom quote. Add-ons: Workspace Security $4/seat/mo (includes SSO and audit logs), screen recording $4, on-demand screenshots $4, higher-frequency screenshots $3 (up to 120 an hour), data-warehouse integration $0.50 for the whole bundle of custom API access, BigQuery and Snowflake. The September FAQ described a 7-day trial without Automatic Time Mapping. The current pricing FAQ lists a free Analytics trial without a credit card and a Work Audit for Insights and Intelligence. Admin, manager and client users are not billed unless you also track them, and users added mid-cycle are prorated. In September the FAQ listed a 250-licence minimum for on-premise deployment. That September reading also noted a '7-Day ROI Promise', a conditional offer whose only remedy is a 30-day service credit.",
+   "price_note": "Pricing read 23 December 2026: Analytics costs $8 per seat per month on a yearly plan, or $10 if you pay monthly (as of 23 Dec 2026). Insights, which adds People Intelligence, and Intelligence, which adds Process Intelligence, are priced on request; both are paid yearly, with at least 50 seats. Add-ons: Workspace Security $4/seat/mo (includes SSO and audit logs), screen recording $4, on-demand screenshots $4, higher-frequency screenshots $3 (up to 120 an hour), data-warehouse integration $0.50 for the whole bundle of custom API access, BigQuery and Snowflake. In the September readings (re-read 26 September 2026) the plan cards showed Workforce Analytics at $8, Workflow Optimization at $12 and a $16 bundle. The September FAQ described a 7-day trial without Automatic Time Mapping. The current pricing FAQ lists a free Analytics trial without a credit card and a Work Audit for Insights and Intelligence. Admin, manager and client users are not billed unless you also track them, and users added mid-cycle are prorated. In September the FAQ listed a 250-licence minimum for on-premise deployment. That September reading also noted a '7-Day ROI Promise', a conditional offer whose only remedy is a 30-day service credit.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "Pricing read 25 November 2026: Analytics costs $10 per seat per month on monthly billing or $8 per seat per month billed annually.",
+     "evidence": "Pricing read 23 December 2026: Analytics costs $8 per seat per month on a yearly plan, or $10 if you pay monthly (as of 23 Dec 2026).",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-25"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
@@ -3483,12 +3498,12 @@
      "evidence_excerpt": "Add-ons: Workspace Security $4/seat/mo (includes SSO and audit logs), screen recording $4, on-demand screenshots $4, higher-frequency screenshots $3 (up to 120 an hour), data-warehouse integration $0…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-25"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-25",
-   "first_observed_at": "2026-09-09"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": null
   },
   {
    "name": "InVideo",
@@ -3878,32 +3893,24 @@
    "category": "Operations & Workflow",
    "domain": "lindy.ai",
    "review_url": "https://aibuildermarketplace.com/b2b/lindy-ai-review/",
-   "from_price_usd_mo": 29.99,
-   "entry_price": "$29.99",
-   "entry_price_terms": "per user per month (the page also serves $49.99/mo for 5,000 credits)",
+   "from_price_usd_mo": 49.99,
+   "entry_price": "$49.99",
+   "entry_price_terms": "a month per active user for 5,000 credits",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-08, read on their own pricing page by plain fetch, ten times) Team starts at $29.99/mo per user for 3,000 credits on some fetches of lindy.ai/pricing and at $49.99/mo per user for 5,000 credits on others: the page serves two versions of the entry level, and 7 of 10 pricing-page fetches on 8 November showed $49.99. The plan line-up changed since 2 October: Plus, Pro and Max are gone. There is now a Free start with $50 in credits for 7 days and no credit card required, one Team plan where you pick a monthly credit level, and quote-only Enterprise. Higher Team levels read the same in both versions: 6,000 credits $59.99, 8,000 $79.99, 15,000 $99.99, 20,000 $149.99, 35,000 $199.99, 45,000 $299.99, and team levels of 70,000 ($399.98), 105,000 ($599.97), 175,000 ($999.95), 350,000 ($1,999.90), 700,000 ($3,999.80) and 1,750,000 credits ($9,999.50). The page says every active user in the workspace is billed, from the entry amount for the entry credits each. Credits pool across the team; monthly credits refresh each billing cycle and do not roll over. Top-ups are now sold at $10 per 1,000 credits, and top-up credits stay until used. Anyone who uses Lindy takes a seat, including colleagues who only @mention it in Slack; those who join through Slack get a 7-day free trial first, direct signups are billed straight away.",
+   "price_note": "(read 2026-12-23 on lindy.ai/pricing) Team starts at $49.99 a month for 5,000 credits, and every active user in the workspace is billed from that amount (as of 23 Dec 2026). There is a free start with $50 in credits that last 7 days, one Team plan where you pick a monthly credit level, and quote-only Enterprise. Higher Team levels: 6,000 credits $59.99, 7,000 $69.99, 8,000 $79.99, 15,000 $99.99, 20,000 $149.99, 35,000 $199.99, 45,000 $299.99, and team levels of 70,000 ($399.98), 105,000 ($599.97), 175,000 ($999.95), 350,000 ($1,999.90), 700,000 ($3,999.80) and 1,750,000 credits ($9,999.50). Credits pool across the team; monthly credits refresh each billing cycle and do not roll over. Top-ups are sold at $10 per 1,000 credits, and top-up credits stay until used. Eligible new workspace owners can start with a 7-day trial; eligible new teammates added through Slack get a 7-day seat trial before their seat is billed.",
    "flags": [
     {
-     "flag": "per_seat",
-     "evidence": "(re-verified 2026-11-08, read on their own pricing page by plain fetch, ten times) Team starts at $29.99/mo per user for 3,000 credits on some fetches of lindy.ai/pricing and at $49.99/mo per user for 5,000 credits on others: the page serves two versions of the entry level, and 7 of 10 pricing-page fetches on 8 November showed $49.99.",
-     "evidence_excerpt": "(re-verified 2026-11-08, read on their own pricing page by plain fetch, ten times) Team starts at $29.99/mo per user for 3,000 credits on some fetches of lindy.ai/pricing and at $49.99/mo per user fo…",
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-08"
-    },
-    {
      "flag": "usage_metered",
-     "evidence": "(re-verified 2026-11-08, read on their own pricing page by plain fetch, ten times) Team starts at $29.99/mo per user for 3,000 credits on some fetches of lindy.ai/pricing and at $49.99/mo per user for 5,000 credits on others: the page serves two versions of the entry level, and 7 of 10 pricing-page fetches on 8 November showed $49.99.",
-     "evidence_excerpt": "(re-verified 2026-11-08, read on their own pricing page by plain fetch, ten times) Team starts at $29.99/mo per user for 3,000 credits on some fetches of lindy.ai/pricing and at $49.99/mo per user fo…",
+     "evidence": "(read 2026-12-23 on lindy.ai/pricing) Team starts at $49.99 a month for 5,000 credits, and every active user in the workspace is billed from that amount (as of 23 Dec 2026).",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-08"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-08",
-   "first_observed_at": "2026-11-08"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Lovable",
@@ -4458,20 +4465,20 @@
    "entry_price": "$25",
    "entry_price_terms": "SMB Monthly · per user, paid monthly, for 1 to 100 employees with self implementation",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-27 on nexgenvirtualworkplace.net, SMB Market page; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page does not name the currency) NexGen prices its virtual workplace per user for companies with 1 to 100 employees, all with self implementation: $25 per user paid monthly (cancel anytime), $20 per user a month paid quarterly ($60 per quarter) or $15 per user a month paid yearly ($180 per year). Enterprise customers, which the page describes as 1,000 or more seats, have to book a demo; no price is published. NexGen separately resells Webex 3.0 bundles, from Basic at $49.95 a year (meetings up to 40 minutes and 100 attendees) to Meet at $14.95 a month or $144 a year per seat. We found no current free trial: the free offer on the homepage referred to September 2026.",
+   "price_note": "(read 2026-12-23 on nexgenvirtualworkplace.net, SMB Market page, amounts unchanged since 20 October 2026; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page does not name the currency) NexGen prices its virtual workplace per user for companies with 1 to 100 employees, all with self implementation: $25 per user paid monthly (cancel anytime), $20 per user a month paid quarterly ($60 per quarter) or $15 per user a month paid yearly ($180 per year). Enterprise customers, which the page describes as 1,000 or more seats, have to book a demo; no price is published. NexGen separately resells Webex 3.0 bundles, from Basic at $49.95 a year (meetings up to 40 minutes and 100 attendees) to Meet at $14.95 a month or $144 a year per seat. We found no current free trial: the free offer on the homepage referred to September 2026.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(read 2026-10-27 on nexgenvirtualworkplace.net, SMB Market page; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page does not name the currency) NexGen prices its virtual workplace per user for companies with 1 to 100 employees, all with self implementation: $25 per user paid monthly (cancel anytime), $20 per user a month paid quarterly ($60 per quarter) or $15 per user a month paid yearly ($180 per year).",
-     "evidence_excerpt": "(read 2026-10-27 on nexgenvirtualworkplace.net, SMB Market page; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page does not name the currency) NexGen prices its virtual…",
+     "evidence": "(read 2026-12-23 on nexgenvirtualworkplace.net, SMB Market page, amounts unchanged since 20 October 2026; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page does not name the currency) NexGen prices its virtual workplace per user for companies with 1 to 100 employees, all with self implementation: $25 per user paid monthly (cancel anytime), $20 per user a month paid quarterly ($60 per quarter) or $15 per user a month paid yearly ($180 per year).",
+     "evidence_excerpt": "(read 2026-12-23 on nexgenvirtualworkplace.net, SMB Market page, amounts unchanged since 20 October 2026; the Enterprise and Webex pages were read on 2026-10-20; dollar amounts, the page does not nam…",
      "source_url": "https://www.nexgenvirtualworkplace.net/our-solutions/smb-market",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-27"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-27",
-   "first_observed_at": "2026-10-27"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Ngram",
@@ -5294,7 +5301,7 @@
    "entry_price": "$3.99",
    "entry_price_terms": "per month for 200GB (20% off $4.99), billed $47.88 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-08-26 over a US connection and re-read 2026-10-16 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB. Drive Plus is $3.99 a month for 200 GB, marked 20% off $4.99 and billed at $47.88 every twelve months. Proton Unlimited is $9.99 for 500 GB and folds in the VPN, Mail and Calendar, billed at $119.88 a year. Proton Duo is $14.99 for 2 TB across two users at $179.88 a year, and Proton Family $23.99 for 3 TB and up to six. Teams get Drive Professional at $7.99 per user a month for 1 TB each. The page carries its own currency selector with CHF, EUR and USD, so these are the US default rather than a conversion. The thing worth seeing in that ladder: Drive Plus is the only tier that is storage on its own — every step above it bundles the rest of Proton, so you are buying a suite the moment you need more than 200 GB. Re-read 2026-11-17 in USD: the renewal prices are unchanged, but the first year is discounted. Drive Plus shows $2.49 a month, 'Billed at $29.88 for the first 12 months, then renews at $47.88 every 12 months'; Proton Unlimited shows $6.49, billed at $77.88 for the first 12 months, then $119.88. Duo ($14.99, $179.88 every 12 months), Family ($23.99) and Drive Professional ($7.99 per user) carry no first-year cut. The 'Save $30' on Drive Plus is measured against twelve months at the $4.99 monthly price; against the $47.88 renewal the first year saves $18. The page did not say when the offer ends.",
+   "price_note": "(read 2026-08-26 over a US connection and re-read 2026-10-16 and 2026-12-23 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB. Drive Plus is $3.99 a month for 200 GB, marked 20% off $4.99 and billed at $47.88 every twelve months. Proton Unlimited is $9.99 for 500 GB and folds in the VPN, Mail and Calendar, billed at $119.88 a year. Proton Duo is $14.99 for 2 TB across two users at $179.88 a year, and Proton Family $24.99 for 3 TB and up to six, billed at $299.88 a year (as of 23 Dec 2026). Teams get Drive Professional at $7.99 per user a month for 1 TB each. The page carries its own currency selector with CHF, EUR and USD, so these are the US default rather than a conversion. The thing worth seeing in that ladder: Drive Plus is the only tier that is storage on its own — every step above it bundles the rest of Proton, so you are buying a suite the moment you need more than 200 GB. Re-read 2026-12-23 in USD: the pricing page no longer shows the first-year discount on Drive Plus and Proton Unlimited that we read on 17 November 2026; it shows $47.88 and $119.88 billed every 12 months.",
    "flags": [
     {
      "flag": "per_seat",
@@ -5302,27 +5309,19 @@
      "evidence_excerpt": null,
      "source_url": "https://proton.me/drive/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
-    },
-    {
-     "flag": "renewal_jump",
-     "evidence": "Drive Plus shows $2.49 a month, 'Billed at $29.88 for the first 12 months, then renews at $47.88 every 12 months'; Proton Unlimited shows $6.49, billed at $77.88 for the first 12 months, then $119.88.",
-     "evidence_excerpt": null,
-     "source_url": "https://proton.me/drive/pricing",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-08-26 over a US connection and re-read 2026-10-16 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB.",
+     "evidence": "(read 2026-08-26 over a US connection and re-read 2026-10-16 and 2026-12-23 with USD selected, on proton.me/drive/pricing, Individuals view with yearly billing) Proton Free gives 5 GB.",
      "evidence_excerpt": null,
      "source_url": "https://proton.me/drive/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-08-26"
   },
   {
@@ -6368,22 +6367,22 @@
    "review_url": "https://aibuildermarketplace.com/b2b/storelock-review/",
    "from_price_usd_mo": 19.0,
    "entry_price": "$19",
-   "entry_price_terms": "Premium · per month, 3-day free trial",
+   "entry_price_terms": "Premium · per month",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/storelock and in our own test that day; earlier: re-read 2026-10-27 and re-verified unchanged 2026-11-12 on apps.shopify.com/storelock, storelock.app/pricing and the StoreLock FAQ) Two plans are on sale today. Premium is $19 a month with a 3-day free trial and covers storefront protection, country blocking, copy protection for text and images, domain squatter detection, real-time threat alerts and abuse-report filing in the app; image monitoring is billed on top, at $0.20 per monitored image according to the Shopify listing. Enterprise is $399 a month, also with a 3-day trial, and is fully managed: StoreLock's team reviews, files and escalates every case, with unlimited takedowns and image monitoring, a dedicated account manager and a weekly case summary. All charges are in USD, billed through Shopify every 30 days. The pricing page also previews a 'StoreLock 2' line-up marked coming soon, with no launch date: Free at $0 (copy protection, clone alerts, a monthly lookalike scan, 10 monitored images), Premium at $19 (100 image scans a month, then $0.05 per scan, and 5 automated reports), Plus at $149 (up to 5 domains or brand terms, 50 reports, 1,000 scans, then $0.02) and Enterprise at $499 (up to 10 domains or terms, 100 reports, 10,000 scans, then $0.01, plus Assisted Enforcement Support). Existing Premium and Enterprise subscribers keep their price and features for 6 months after that launch. Developer Williams Web Services LLC of Columbus, Ohio (founder Adam Weis); listed on Shopify since 30 June 2023, rated 4.6 from 10 reviews on 27 October and 4.7 from 11 on 12 November 2026. On 12 November 2026 StoreLock 2 was still marked coming soon with no date, and the plan amounts on both pages were unchanged. Read again on 17 November 2026: the listing is unchanged (Premium $19 a month with image monitoring at $.20 per monitored image, Enterprise $399, a 3 day trial on both) at 4.7 from 11 reviews. In our own test the same day on a Shopify development store the app opened straight on its plan choice, with no settings reachable before a plan. Its Premium card read “$19/mo + usage based image monitoring” and listed full storefront protection, IP and country blocking, copy protection, domain squatter detection, alert emails and image monitoring paid per scan; its Enterprise card read $399 a month, fully managed, all inclusive with no usage charges and priority takedown support. Shopify's approval screen for Premium read $19 every 30 days after a 3 day trial ending 20 November, with an app spending limit of $20.00 per 30 days and the line “You will not be billed for this test charge”; it also showed an Add payment method row, so we did not approve it. The $20 limit matches the default cap the FAQ described on 1 October 2026. The in app card still names IP blocking, which the vendor's FAQ says was removed; we did not test blocking.",
+   "price_note": "(read 2026-12-23 on apps.shopify.com/storelock, storelock.app/pricing and the StoreLock FAQ) Four plans are on sale as of 23 Dec 2026, launched on 16 December 2026. Free is $0: copy protection, country blocking, clone detection with shopper warnings, a monthly lookalike scan and 10 image scans. Premium is $19 a month with real-time lookalike monitoring, evidence packages, 5 automated reports and 100 image scans a month, then $0.05 per scan. Plus is $149 a month for up to 5 domains or brand terms, with subdomain monitoring, 50 reports and 1,000 image scans, then $0.02. Enterprise is $499 a month as of 23 Dec 2026 and adds Assisted Enforcement Support, where the StoreLock team handles follow-up and escalation, with up to 10 domains or terms, 100 reports and 10,000 image scans, then $0.01. Paid plans have no trial period. All charges are in USD, billed through Shopify every 30 days. Premium and Enterprise subscribers from before the launch keep their price and features for 6 months. Developer Williams Web Services LLC of Columbus, Ohio (founder Adam Weis); listed on Shopify since 30 June 2023, rated 4.7 from 11 reviews. When we tested on 17 November 2026, under the earlier plans, the app opened straight on a plan choice with only Premium and Enterprise, and the Shopify approval screen for Premium asked for a payment method, so we did not approve it.",
    "flags": [
     {
-     "flag": "usage_metered",
-     "evidence": "Its Premium card read “$19/mo + usage based image monitoring” and listed full storefront protection, IP and country blocking, copy protection, domain squatter detection, alert emails and image monitoring paid per scan; its Enterprise card read $399 a month, fully managed, all inclusive with no usage charges and priority takedown support.",
-     "evidence_excerpt": "Its Premium card read “$19/mo + usage based image monitoring” and listed full storefront protection, IP and country blocking, copy protection, domain squatter detection, alert emails and image monito…",
+     "flag": "free_tier",
+     "evidence": "Free is $0: copy protection, country blocking, clone detection with shopper warnings, a monthly lookalike scan and 10 image scans.",
+     "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/storelock",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
-   "first_observed_at": "2026-11-17"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Sucuri",
@@ -6394,11 +6393,11 @@
    "entry_price": "$229",
    "entry_price_terms": "Basic Platform · one website, billed yearly",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-27 on sucuri.net/website-security-platform/signup/, both tabs; the help-centre and terms pages were read on 2026-10-15; dollar amounts, the page does not name the currency) Sucuri sells per website. The Security Platform plans each cover one site with unlimited malware and hack removals by Sucuri's team: Basic $229 a year (first ticket response 30 hours, scans every 12 hours), Pro $339 a year (12 hours, every 6 hours, advanced SSL support) and Business $549 a year (6 hours, every 30 minutes). Junior Dev is $999.98 a year for 5 sites (12 hours, every 6 hours). Multi-Site & Custom plans for 10 or more sites are priced on request. If you only want the firewall with CDN, without the cleanup service, the Firewall tab lists Basic at $9.99 a month and Pro at $19.98 a month, with multi-site on request. There is no free plan or free trial on the pricing page; Sucuri advertises a 30-day guarantee, and its free SiteCheck scanner and WordPress plugin are separate free tools.",
+   "price_note": "(read 2026-12-23 on sucuri.net/website-security-platform/signup/, both tabs, every amount unchanged since 27 October 2026; the help-centre and terms pages were read on 2026-10-15; dollar amounts, the page does not name the currency) Sucuri sells per website. The Security Platform plans each cover one site with unlimited malware and hack removals by Sucuri's team: Basic $229 a year (first ticket response 30 hours, scans every 12 hours), Pro $339 a year (12 hours, every 6 hours, advanced SSL support) and Business $549 a year (6 hours, every 30 minutes). Junior Dev is $999.98 a year for 5 sites (12 hours, every 6 hours). Multi-Site & Custom plans for 10 or more sites are priced on request. If you only want the firewall with CDN, without the cleanup service, the Firewall tab lists Basic at $9.99 a month and Pro at $19.98 a month, with multi-site on request. There is no free plan or free trial on the pricing page; Sucuri advertises a 30-day guarantee, and its free SiteCheck scanner and WordPress plugin are separate free tools.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-27",
-   "first_observed_at": "2026-10-27"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Sunsama",
@@ -6673,15 +6672,15 @@
    "entry_price": "C$618",
    "entry_price_terms": "a year",
    "pricing_status": "public",
-   "price_note": "Prices are published on www.taxcycle.com/pricing (Canadian dollars before tax, per year, single user). Read 27 September 2026, after the September sale ended on the 24th: Tax Basics 2026 $1,655 (reg. $1,680) with additional users at $540; the Complete Tax Suite $2,700 (reg. $2,800) with extra users at $756; the Complete Tax Suite plus TaxFolder $2,852 (reg. $3,102) with extra users at $944. Those are still discounts, of $25, $100 and $250, under a banner that read 'Sale Ends Dec 18' on 27 September and reads 'Only Until Dec 17' on 13 October, with a 12-month payment plan offered only during the sale. On 9 September, in the deeper September sale, the same three were $1,600, $2,625 and $2,752. The page also states that all software is licensed per calendar year, not as an ongoing subscription; on 13 October it adds that software purchased that day is licensed through 31 December 2027. Every module is also priced separately: TaxCycle T1 $618 (+$238/user), T2 $1,102 (+$248), T3 $532 (+$211), T5013 $516 (+$211), T2202 $558 (+$211), T3010 $268 (+$86), Forms $270 (+$27), and the slip modules T4/T4A, T5, T5018, NR4 and RL $268 each (+$27). TaxFolder is $375 (+$215) and licensed to the end of 2027; DoxCycle $280 (+$167); Data Mining a $242 site licence; Québec TP1 a $198 site licence. Three-user and ten-user tiers are listed on their own tabs. The module prices were unchanged on 27 September 2026, and every package and module price was unchanged again on 13 October 2026. Re-read on 5 December 2026: every one-user package, extra-user and module price above is unchanged, the banner now reads 'Sale ends Dec 17' beside 'Get our Lowest Price of the year', the 12-month payment plan is still offered only during the sale, and software bought now is still licensed through 31 December 2027.",
+   "price_note": "Prices are published on www.taxcycle.com/pricing (Canadian dollars before tax, per year, single user). As of 23 Dec 2026: Tax Basics 2026 is $1,680 with additional users at $540; the Complete Tax Suite $2,800 with extra users at $756; the Complete Tax Suite plus TaxFolder $3,102 with extra users at $944. These are the full prices: the sale that ran to 17 December 2026 is over, although the page still carried its sale banners. The page also states that all software is licensed per calendar year, not as an ongoing subscription; on 13 October it adds that software purchased that day is licensed through 31 December 2027. Every module is also priced separately: TaxCycle T1 $618 (+$238/user), T2 $1,102 (+$248), T3 $532 (+$211), T5013 $516 (+$211), T2202 $558 (+$211), T3010 $268 (+$86), Forms $270 (+$27), and the slip modules T4/T4A, T5, T5018, NR4 and RL $268 each (+$27). TaxFolder is $375 (+$215) and licensed to the end of 2027; DoxCycle $280 (+$167); Data Mining a $242 site licence; Québec TP1 a $198 site licence. Three-user and ten-user tiers are listed on their own tabs. The module prices were unchanged on 27 September 2026, and every package and module price was unchanged again on 13 October 2026. Re-read on 23 December 2026: extra-user and module prices unchanged, and software bought now is still licensed through 31 December 2027.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "$1,680) with additional users at $540; the Complete Tax Suite $2,700 (reg.",
-     "evidence_excerpt": null,
+     "evidence": "As of 23 Dec 2026: Tax Basics 2026 is $1,680 with additional users at $540; the Complete Tax Suite $2,800 with extra users at $756; the Complete Tax Suite plus TaxFolder $3,102 with extra users at $944.",
+     "evidence_excerpt": "As of 23 Dec 2026: Tax Basics 2026 is $1,680 with additional users at $540; the Complete Tax Suite $2,800 with extra users at $756; the Complete Tax Suite plus TaxFolder $3,102 with extra users at $9…",
      "source_url": "https://www.taxcycle.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-05"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
@@ -6689,11 +6688,11 @@
      "evidence_excerpt": "Every module is also priced separately: TaxCycle T1 $618 (+$238/user), T2 $1,102 (+$248), T3 $532 (+$211), T5013 $516 (+$211), T2202 $558 (+$211), T3010 $268 (+$86), Forms $270 (+$27), and the slip m…",
      "source_url": "https://www.taxcycle.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-05"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-05",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
@@ -7109,31 +7108,39 @@
    "domain": "trainual.com",
    "review_url": "https://aibuildermarketplace.com/b2b/trainual-review/",
    "from_price_usd_mo": null,
-   "entry_price": null,
-   "entry_price_terms": null,
-   "pricing_status": "quote_only",
-   "price_note": "(re-read 2026-09-18 and again on 2026-10-05 on trainual.com/pricing) No prices at all. The page lists four plans — Core, Pro, Premium and Enterprise, grouped under a Training, an Operations and a Performance suite — and every one of them carries a “Get a demo” button where a rate would be. The only figure the page publishes is a one-time implementation fee of $1,000, stated in its own FAQ alongside a 4–6 week engagement with an implementation specialist. The FAQ also answers the sizing question directly: “Trainual is best suited for companies with 25 - 1000 employees”, and says pricing varies with team size and the features you need. Pricing is quote-only. An earlier version of this entry carried monthly figures attributed to unnamed third-party sources; those are not on the vendor's page and could not be traced to a named source, so they have been removed rather than repeated.\n\nThere is also no self-serve way to try it. The FAQ question “Can I try Trainual before committing to a subscription?” is answered with an invitation to book a demo, not with a trial, so a sales conversation is the only route in. Two things are quantified beyond the fee: the implementation team aims to have interviews completed and content in the account within 10 business days, and 500+ templates are included, with 400+ expert-built courses sold separately as a premium courses add-on whose price the page does not give. Read on 5 October 2026, the Premium card lists an MCP server for custom AI agents, and Enterprise adds API access with custom integration support, access to SOC 2 security documentation and extended implementation and migration.\n\nRead a third time on 21 October 2026 (served HTML): still no rate on any plan, the same $1,000 implementation fee and the same 25 - 1000 employee fit. The page is now organised around three suites, Training, Operations and Performance, each with its own Get a demo button, above a plan grid that still names Core, Pro, Premium and Enterprise. The per-plan video-storage and version-history figures we quoted from the 5 October reading did not appear in the served page this time, so they rest on that earlier reading. The FAQ now also answers the cancellation question: a cancelled plan runs to the end of the billing cycle with full access, and an account can instead be put on hold for up to three months. Re-read on 15 November 2026 by plain fetch: still no rate on any plan, the same $1,000 one-time implementation fee, the same 25 - 1000 employee fit and the same cancel-or-pause answer.",
+   "entry_price": "$5",
+   "entry_price_terms": "$3,000 a year minimum, per user a month, billed annually",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-23 on trainual.com/pricing) As of 23 Dec 2026, each suite (Training, Operations and Performance) starts at $5 per user a month, billed annually, with a $3,000 minimum annual commitment for any combination of suites and seats, and a one-time implementation fee starting at $1,000. The page names Core, Pro, Premium and Enterprise plans but prints no rate for them. There is no free trial: the route in is a demo, where you can bring a real SOP or training document. Trainual says it fits growing teams of 25 to 1,000+ employees. You can start with one suite and add others later, and a premium courses add-on offers 400+ expert-built courses whose price we did not find on the page. A cancelled subscription runs to the end of the billing cycle, and an account can be put on hold for up to three months. On our readings from 18 September to 15 November 2026 the page showed no rate on any plan, only the $1,000 fee.",
    "flags": [
     {
-     "flag": "quote_only",
-     "evidence": "No published price: Core/Pro/Premium/Enterprise and the Training, Operations and Performance suites all route to Get a demo; only a $1,000 one-time implementation fee is disclosed (read 18 Sep, 5 Oct and 21 Oct 2026)",
-     "evidence_excerpt": null,
+     "flag": "per_seat",
+     "evidence": "(read 2026-12-23 on trainual.com/pricing) As of 23 Dec 2026, each suite (Training, Operations and Performance) starts at $5 per user a month, billed annually, with a $3,000 minimum annual commitment for any combination of suites and seats, and a one-time implementation fee starting at $1,000.",
+     "evidence_excerpt": "(read 2026-12-23 on trainual.com/pricing) As of 23 Dec 2026, each suite (Training, Operations and Performance) starts at $5 per user a month, billed annually, with a $3,000 minimum annual commitment …",
      "source_url": "https://trainual.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-15"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
-     "evidence": "Two things are quantified beyond the fee: the implementation team aims to have interviews completed and content in the account within 10 business days, and 500+ templates are included, with 400+ expert-built courses sold separately as a premium courses add-on whose price the page does not give.",
-     "evidence_excerpt": "Two things are quantified beyond the fee: the implementation team aims to have interviews completed and content in the account within 10 business days, and 500+ templates are included, with 400+ expe…",
+     "evidence": "You can start with one suite and add others later, and a premium courses add-on offers 400+ expert-built courses whose price we did not find on the page.",
+     "evidence_excerpt": null,
      "source_url": "https://trainual.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-15"
+     "verified_at": "2026-12-23"
+    },
+    {
+     "flag": "annual_lock",
+     "evidence": "(read 2026-12-23 on trainual.com/pricing) As of 23 Dec 2026, each suite (Training, Operations and Performance) starts at $5 per user a month, billed annually, with a $3,000 minimum annual commitment for any combination of suites and seats, and a one-time implementation fee starting at $1,000.",
+     "evidence_excerpt": "(read 2026-12-23 on trainual.com/pricing) As of 23 Dec 2026, each suite (Training, Operations and Performance) starts at $5 per user a month, billed annually, with a $3,000 minimum annual commitment …",
+     "source_url": "https://trainual.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-15",
-   "first_observed_at": "2026-09-18"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Tresorit",
@@ -7850,23 +7857,14 @@
    "domain": "zastech.dev",
    "review_url": "https://aibuildermarketplace.com/b2b/zastech-review/",
    "from_price_usd_mo": null,
-   "entry_price": null,
-   "entry_price_terms": null,
-   "pricing_status": "see_details",
-   "price_note": "(read 2026-11-15 on zastech.dev/pricing, US dollars) zastech sells small browser tools and developer APIs. Invoice Maker, Proposal Builder and Client Report Builder are free forever with a small zastech footer, and removing it costs a one-time $9, $15 and $19. Every other browser tool gives three free results with no signup, then a one-time license: Etsy Payout Breakdown, Bank Statement Converter and Data Reconciliation Studio cost $29; Payout Audit, Contract Workspace, Invoice & Receipt Extractor, AR Aging Analyzer, PDF Redactor and Spreadsheet Diff cost $19; CSV Cleaner & Mapper costs $15. A license works on up to three browsers and has no renewal. Developer APIs are prepaid packs of $15 or $19 for 10,000 to 20,000 requests and never renew. The Freelancer Kit (four tools) costs $39 once and the Finance Ops Kit (five tools) $79 once; team plans of 10 or 25 people cost more. Checkout is by Lemon Squeezy, which adds tax. We have not paid for a license.",
-   "flags": [
-    {
-     "flag": "free_tier",
-     "evidence": "Invoice Maker, Proposal Builder and Client Report Builder are free forever with a small zastech footer, and removing it costs a one-time $9, $15 and $19.",
-     "evidence_excerpt": null,
-     "source_url": "https://zastech.dev/pricing/",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-15"
-    }
-   ],
+   "entry_price": "$9",
+   "entry_price_terms": "Invoice Maker Pro · per one-time, one-time",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-23 on zastech.dev/pricing, US dollars) As of 23 Dec 2026, Invoice Maker, Proposal Builder, Expense Report Builder and Client Report Builder are free with a small zastech footer, and Pro for them costs a one-time $9, $15, $15 and $19. The other 26 of the 30 browser tools give three free Pro uses with no signup, then cost $15 to $39 once: Duplicate Payment Finder, Journal Entry Tester and Vendor Master Auditor are $39; Etsy Payout Breakdown, Bank Statement Converter and Data Reconciliation Studio $29; Payout Audit, Contract Workspace, Invoice & Receipt Extractor, AR Aging Analyzer, PDF Redactor and Spreadsheet Diff $19; CSV Cleaner & Mapper $15. zastech also sells 20 business systems at $39 to $149 once. One license unlocks the tool in the browser, on Windows and on Android, with no renewal. Checkout is by Paddle, which shows tax before you pay. The prepaid API packs and kits we listed on 15 November are no longer on the pricing page. We have not paid for a license.",
+   "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-15",
-   "first_observed_at": "2026-11-15"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Zedonk",
