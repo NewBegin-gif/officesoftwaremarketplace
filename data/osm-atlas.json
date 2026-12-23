@@ -204,23 +204,23 @@
    "category": "Finance",
    "domain": "airwallex.com",
    "review_url": "https://aibuildermarketplace.com/b2b/airwallex-review/",
-   "from_price_usd_mo": 12.0,
-   "entry_price": "$12",
-   "entry_price_terms": "a month per active Spend user plus a team-size platform fee",
+   "from_price_usd_mo": 29.0,
+   "entry_price": "$29",
+   "entry_price_terms": "a month, or $0 if you hold at least $10,000",
    "pricing_status": "public",
-   "price_note": "(2026-08-28, read off their own pricing page and fee table; re-read 2026-10-11 on airwallex.com/en-us/pricing: plans, FX, transfer, card and billing rates unchanged; re-read 2026-10-23 on the same page: plans and rates again unchanged, with a 0.4% per-transaction fee for automatic tax calculation in the billing table that our earlier readings did not record, and restamped Yield figures) FX conversion 0.5% above the interbank rate for major currencies and 1% for all others. Local transfers to 120+ countries free; SWIFT transfers $15–$25 each. Payment acceptance 2.8% + $0.30 on domestic cards and 4.30% + $0.30 on international cards; local payment methods $0.30 plus method-specific fees. Corporate cards carry no international fees and up to 2% cash rebate on local USD spend. Account plans: Explore free, Grow $12 per active Spend user/month plus a platform fee that varies with team size, Accelerate custom. Their table adds limits the earlier reading did not record: the first 10 Spend users are free and the $12 rate runs to 250 Spend users; the monthly fee is charged per business legal entity, with up to 3 entities included; for each additional entity the footnote now says only that additional fees may apply (our 28 August reading recorded $1,000); subscription and usage-based billing cost 0.50% per successful transaction while invoicing is free; and USD balances earn a Yield rate that Airwallex restamps daily rather than fixing per plan — on 23 October 2026 the US page showed 3.44% on Explore, 3.59% on Grow and 3.71% on Accelerate (3.42%, 3.57% and 3.69% on 11 October), and its own footnote reads that the indicative rate is the 7-day annualized historical rate of the underlying funds as of October 22, 2026, net of fees. Read those three figures as a moving number carrying the date the page gave it, not as a plan feature: they were 3.21%, 3.36% and 3.48% when we first recorded them on 28 August and 3.22%, 3.37% and 3.49% on 5 and 19 September. Re-read 19 November 2026 on the same page: plans, FX, transfer, card, billing and tax rates unchanged; the Yield cards then showed 3.47%, 3.62% and 3.74% on USD.",
+   "price_note": "(2026-08-28, read off their own pricing page and fee table; re-read 2026-10-11 on airwallex.com/en-us/pricing: plans, FX, transfer, card and billing rates unchanged; re-read 2026-10-23 on the same page: plans and rates again unchanged, with a 0.4% per-transaction fee for automatic tax calculation in the billing table that our earlier readings did not record, and restamped Yield figures) FX conversion 0.5% above the interbank rate for major currencies and 1% for all others. Local transfers to 120+ countries free; SWIFT transfers $15–$25 each. Payment acceptance 2.8% + $0.30 on domestic cards and 4.30% + $0.30 on international cards; local payment methods $0.30 plus method-specific fees. Corporate cards carry no international fees and up to 2% cash rebate on local USD spend. Account plans: Explore $29 a month, or $0 with a minimum balance of $10,000 across Wallet and Yield at the end of the monthly subscription (read 23 December 2026; eligible new customers get the first month free), Grow $12 per active Spend user/month plus a platform fee that varies with team size, Accelerate custom. Their table adds limits the earlier reading did not record: the $12 rate runs to 250 Spend users; the monthly fee is charged per business legal entity, with up to 3 entities included; for each additional entity the footnote now says only that additional fees may apply (our 28 August reading recorded $1,000); subscription and usage-based billing cost 0.50% per successful transaction while invoicing is free; and USD balances earn a Yield rate that Airwallex restamps daily rather than fixing per plan — on 23 October 2026 the US page showed 3.44% on Explore, 3.59% on Grow and 3.71% on Accelerate (3.42%, 3.57% and 3.69% on 11 October), and its own footnote reads that the indicative rate is the 7-day annualized historical rate of the underlying funds as of October 22, 2026, net of fees. Read those three figures as a moving number carrying the date the page gave it, not as a plan feature: they were 3.21%, 3.36% and 3.48% when we first recorded them on 28 August and 3.22%, 3.37% and 3.49% on 5 and 19 September. Re-read 19 November 2026 on the same page: plans, FX, transfer, card, billing and tax rates unchanged; the Yield cards then showed 3.47%, 3.62% and 3.74% on USD. Re-read 23 December 2026: Explore now carries the $29 fee named above, FX and Grow are unchanged, and the Yield cards show 3.72%, 3.87% and 3.99%.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Their table adds limits the earlier reading did not record: the first 10 Spend users are free and the $12 rate runs to 250 Spend users; the monthly fee is charged per business legal entity, with up to 3 entities included; for each additional entity the footnote now says only that additional fees may apply (our 28 August reading recorded $1,000); subscription and usage-based billing cost 0.50% per successful transaction while invoicing is free; and USD balances earn a Yield rate that Airwallex restamps daily rather than fixing per plan — on 23 October 2026 the US page showed 3.44% on Explore, 3.59% on Grow and 3.71% on Accelerate (3.42%, 3.57% and 3.69% on 11 October), and its own footnote reads that the indicative rate is the 7-day annualized historical rate of the underlying funds as of October 22, 2026, net of fees.",
-     "evidence_excerpt": "Their table adds limits the earlier reading did not record: the first 10 Spend users are free and the $12 rate runs to 250 Spend users; the monthly fee is charged per business legal entity, with up t…",
+     "evidence": "Their table adds limits the earlier reading did not record: the $12 rate runs to 250 Spend users; the monthly fee is charged per business legal entity, with up to 3 entities included; for each additional entity the footnote now says only that additional fees may apply (our 28 August reading recorded $1,000); subscription and usage-based billing cost 0.50% per successful transaction while invoicing is free; and USD balances earn a Yield rate that Airwallex restamps daily rather than fixing per plan — on 23 October 2026 the US page showed 3.44% on Explore, 3.59% on Grow and 3.71% on Accelerate (3.42%, 3.57% and 3.69% on 11 October), and its own footnote reads that the indicative rate is the 7-day annualized historical rate of the underlying funds as of October 22, 2026, net of fees.",
+     "evidence_excerpt": "Their table adds limits the earlier reading did not record: the $12 rate runs to 250 Spend users; the monthly fee is charged per business legal entity, with up to 3 entities included; for each additi…",
      "source_url": "https://www.airwallex.com/en-us/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-19"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-19",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-08-28"
   },
   {
@@ -5688,7 +5688,7 @@
    "price_note": "(re-read 21 and 24 November 2026 from the plan data that sanebox.com/pricing embeds for its client-side price cards) Three plans, billed yearly or month to month. The two-year option we recorded on 24 September 2026 (Snack $4.54 a month, $109 every 2 years) is no longer offered: the served page now carries a flag that hides it and no two-year price for any plan. Snack $5.42/mo billed $65 a year, or $9.49 month to month: 1 email account and 2 of the Sane features. Lunch $9.08/mo ($109 a year) or $15.99: 2 accounts and 6 features. Dinner $26.58/mo ($319 a year) or $42.99: 4 accounts, every listed feature, and the AI features SaneDrafts, SaneSummary and Digest Plus. The page states the yearly saving as 43% on Snack and Lunch and 38% on Dinner against twelve monthly payments. The free trial is 7 days. On 24 September the page also offered education, non-profit and government buyers another 25% off on request during the trial; that line was missing from the page served on 21 November, but the rendered page of 1 December 2026 carries it again in its FAQ: 'We offer an additional 25% off for educational, non-profit and government agencies. Reach out to support during your free trial to claim your discount.' The three plan prices were unchanged on 1 December. On 11 December 2026 the pricing page showed the same monthly rates and no two-year option. Snack shows $5.42 a month paid annually or $9.49 month to month for one inbox and two features. Lunch shows $9.08 a month paid annually or $15.99 month to month for two inboxes and six features. Dinner shows $26.58 a month paid annually or $42.99 month to month for four inboxes, all features and the AI Bundle. The annual view quotes a monthly rate. The dollar totals above are from the November reading.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-17",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
@@ -6250,11 +6250,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.smartsuite.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-16"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-16",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-11-16"
   },
   {
@@ -6417,11 +6417,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.sunsama.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-16"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-16",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
