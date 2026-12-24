@@ -1785,6 +1785,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/wpforms-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/wpforms.svg\" width=\"340\" height=\"81\" alt=\"WPForms hands-on test by Office Software Marketplace, 22 Nov 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "wrike",
+  "name": "Wrike",
+  "review_url": "https://officesoftwaremarketplace.com/wrike-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/wrike.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#wrike",
+  "tested_on": "2026-10-29",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "2 confirmed",
+   "Data export: file opened, re-import not tested"
+  ],
+  "alt": "Wrike hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 2 confirmed; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/wrike-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/wrike.svg\" width=\"340\" height=\"115\" alt=\"Wrike hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 2 confirmed; Data export: file opened, re-import not tested\"></a>"
+ },
+ {
   "slug": "xtiles",
   "name": "xTiles",
   "review_url": "https://officesoftwaremarketplace.com/xtiles-review.html",
