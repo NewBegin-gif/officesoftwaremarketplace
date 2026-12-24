@@ -287,7 +287,7 @@ Several things a larger team will want are priced only through sales: the Salesf
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/0L8PX8SMdz8/hqdefault.jpg</video:thumbnail_loc>
       <video:title>EasyDMARC Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>You are buying domains and history, not features, and no longer seats, since every tier now lists unlimited users. Plus covers two domains. Subdomains do not count toward that, the page says they are detected automatically, but a company with a main domain, a second brand and a legacy domain it forgot about is already over. The history window is the part that bites later: three months on Plus means that when you are investigating a spoofing campaign that started in the spring, the reports are gone. And watch the volume ceiling. Read on 4 October 2026, the page&#x27;s own tooltip says that once you pass your monthly quota, additional reports are not processed until the next billing cycle. There is no overage charge, just a gap in the data, and it opens precisely when a spoofing run inflates your report volume. Size the plan on your busiest month, not your average.</video:description>
+      <video:description>You are buying domains and history, not features, and no longer seats, since every tier now lists unlimited users. Plus covers two domains. Subdomains do not count toward that, the page says they are detected automatically, but a company that sends email from a main domain and two brand domains is already over; a parked domain that sends nothing does not count (read 24 December 2026). The history window is the part that bites later: three months on Plus means that when you are investigating a spoofing campaign that started in the spring, the reports are gone. And watch the volume ceiling. Read on 4 October 2026, the page&#x27;s own tooltip says that once you pass your monthly quota, additional reports are not processed until the next billing cycle. There is no overage charge, just a gap in the data, and it opens precisely when a spoofing run inflates your report volume. Size the plan on your busiest month, not your average.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/0L8PX8SMdz8</video:player_loc>
     <video:publication_date>2026-09-06T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -499,7 +499,7 @@ Two things to know before you build a process on it. A new organisation starts w
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/htITOTTkkPU/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Jobber Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>We tested only a quote, a job attempt and an invoice on day 1 of the trial, so sending, payments, scheduling, the app, extra users and export are untested. A quote needs a full property address before it saves. The quote menu had no Convert to invoice, and saving a job from a quote failed in 3 tries. Each plan is priced for 1 user.</video:description>
+      <video:description>We tested only a quote, a job attempt and an invoice on day 1 of the trial, so sending, payments, scheduling, the app, extra users and export are untested. A quote needs a full property address before it saves. The quote menu had no Convert to invoice, and saving a job from a quote failed in 3 tries. The entry prices cover 1 user; for up to 5 users Connect is $149 a month billed yearly instead of $99 (read 24 December 2026).</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/htITOTTkkPU</video:player_loc>
     <video:publication_date>2026-12-08T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -539,7 +539,7 @@ Two things to know before you build a process on it. A new organisation starts w
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/6O9GE61pJaE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Lovable Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>You do not know what a change costs until it is done. Lovable prices each build message by the work it turns out to involve, from about half a credit for a styling tweak to two credits for a page with images, so a credit budget is an estimate, not a price list. The second catch is easy to miss: the app you publish runs its database, hosting and AI features on a separate monthly Cloud grant of 20 credits. Lovable&#x27;s own documentation says a published app stays live when those credits run out, but its backend services and AI features pause, so an app that works on day one can stop saving data later in the month. The larger Pro tiers are no cheaper per credit until 1,200 credits a month, so buying ahead saves nothing below that.</video:description>
+      <video:description>You do not know what a change costs until it is done. Lovable prices each build message by the work it turns out to involve, from about half a credit for a styling tweak to two credits for a page with images, so a credit budget is an estimate, not a price list. The second catch is easy to miss: the app you publish runs its database and hosting on a separate monthly Cloud grant of 20 credits, and its AI features on a grant of 4. Lovable&#x27;s own documentation says a published app stays live when credits run out, but its backend pauses once the Cloud grant and your general credits are both gone (read 24 December 2026), so an app that works on day one can stop saving data later in the month. The larger Pro tiers are no cheaper per credit until 1,200 credits a month, so buying ahead saves nothing below that.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/6O9GE61pJaE</video:player_loc>
     <video:publication_date>2026-10-08T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -609,11 +609,11 @@ One practical limit sits in the reviews rather than the marketing. The FAQ says 
   <url>
     <loc>https://officesoftwaremarketplace.com/momence-review.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/2CXYCesRlBA/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/1KjurAFqcpQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Momence Review (2026) — honest pricing &amp; who should skip it</video:title>
       <video:description>Momence stopped publishing prices in September 2026: on the 25th its pricing page was a &#x27;Let&#x27;s talk pricing&#x27; form with no figure on it. The last public ladder (6 September) made the &#x27;free&#x27; plan the most expensive one at real volume: 5% of every sale overtook Pro&#x27;s $60 flat fee around $29k a year, and Pro lost to the $199 Custom plan above about $67k, while Pro added no features over Basic. Ask whether your quote is a flat fee or a percentage before you ask anything else.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/2CXYCesRlBA</video:player_loc>
-    <video:publication_date>2026-07-09T00:00:00+00:00</video:publication_date>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/1KjurAFqcpQ</video:player_loc>
+    <video:publication_date>2026-12-24T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -933,7 +933,7 @@ Their own pages lag their announcements, too, though less than they did. Passpac
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/ruZtB1BX2G8/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Softr Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Builder seats are billed on top of the plan, and pricing counts builders and app users separately, so a public-facing app with a lot of end users gets expensive fast. Watch the overage rate as well as the plan: extra app users are $1 a month on Pro but $2 on Business, so the dearer plan meters growth at double the rate. It fits internal tools and client portals with a known audience, not an open signup. In our test on 21 October 2026 a new account started on a 7-day Business trial that drops back to Free on its own, and two articles we added did not appear in the template&#x27;s &#x27;Latest articles&#x27; list, although they did appear in their collection and in search.</video:description>
+      <video:description>Builder seats are billed on top of the plan, and pricing counts builders and app users separately, so a public-facing app with a lot of end users gets expensive fast. Watch the overage rate as well as the plan: an extra team user costs $3 a month on Pro and $5 on Business, and an extra client user $1 and $2 (read 24 December 2026), so the dearer plan also charges more for growth. It fits internal tools and client portals with a known audience, not an open signup. In our test on 21 October 2026 a new account started on a 7-day Business trial that drops back to Free on its own, and two articles we added did not appear in the template&#x27;s &#x27;Latest articles&#x27; list, although they did appear in their collection and in search.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/ruZtB1BX2G8</video:player_loc>
     <video:publication_date>2026-07-27T00:00:00+00:00</video:publication_date>
     </video:video>

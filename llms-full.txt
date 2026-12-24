@@ -124,7 +124,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/bill-com-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Bill.com: Essentials $49, Team $65 and Corporate $89 per user per month, plus a quote-only Enterprise - the same four cards as on 15 August 2026.
-- Price: (re-verified 2026-10-30 on bill.com/product/pricing, the Accounts Payable & Receivable tab and the fee tables; the Spend and Expense tab and the accountant prices were last read 2026-09-15) Accounts-payable and receivable plans priced per user: Essentials $49, Team $65 and Corporate $89 per user per month, plus a quote-only Enterprise - the same four cards as on 15 August 2026. The separate Spend and Expense…
+- Price: (re-verified 2026-12-24 on bill.com/product/pricing, the Accounts Payable & Receivable tab, the fee tables and the Spend and Expense plan in the page FAQ; the accountant prices were last read 2026-09-15) Accounts-payable and receivable plans priced per user: Essentials $49, Team $65 and Corporate $89 per user per month, plus a quote-only Enterprise - the same four cards as on 15 August 2026. The separate Spend…
 
 ## BillingNow
 - Review: https://officesoftwaremarketplace.com/billingnow-review.html
@@ -147,13 +147,13 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Bizee
 - Review: https://officesoftwaremarketplace.com/bizee-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Bizee: Basic $0, Standard $199 and Premium $299. The $0 headline leaves out the state filing fee, which Bizee only totals in the order summary.
+- Verdict: Bizee: Basic $0, Standard $199 and Premium $299. The $0 headline leaves out the state filing fee.
 - Price: (re-verified 2026-12-20 on bizee.com, its registered agent page and its cancellation policy; first read in this form 2026-10-15; the cards show $ without naming a currency) Three formation packages, each a one-time payment plus your state's fees and charges: Basic $0, Standard $199 and Premium $299. On 20 December 2026 the homepage lists what each package adds; on 15 October we could only see that after choosing…
 
 ## Blinq
 - Review: https://officesoftwaremarketplace.com/blinq-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: The web dashboard was enough to make and share a card: 'Finish setup' still asked for the app, but nothing we did needed it. The dashboard opened with a ready-made 'Work' card and two sample contacts from…
-- Verdict: Blinq: Free forever for individuals. The core product is honestly cheap: the cost that grows sits in events, at $500 per Campaign on pay as you go.
+- Verdict: Blinq, Free forever for individuals: two cards, unlimited sharing, unlimited lead capture with email enrichment. The core product is honestly cheap.
 - Price: (corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, unlimited lead capture with email enrichment, and the AI Notetaker with notes from the last 30 days. Premium is $9.99 a month billed monthly or $7.33 billed annually, for up to five custom-branded cards without Blinq…
 
 ## Bokun
@@ -297,7 +297,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Credit Repair Cloud
 - Review: https://officesoftwaremarketplace.com/credit-repair-cloud-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Credit Repair Cloud: Personal is $49 for 1 user and up to 3 friends and family, and Start $179 for up to 3 users and 300 active clients.
+- Verdict: Credit Repair Cloud: $143.20, $239.20, $319.20 and $479.20. The business tiers only make sense if you're actually building a client business on it.
 - Price: (price re-verified 2026-08-21 against the vendor's own pricing page, and now with the published limits rather than approximations) There are five plans, priced monthly. Personal is $49 for 1 user and up to 3 friends and family, and Start $179 for up to 3 users and 300 active clients.
 
 ## CrowdStrike
@@ -333,7 +333,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Deftform
 - Review: https://officesoftwaremarketplace.com/deftform-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Deftform: Lifetime is €189 one-time for unlimited forms, or €16 a month for 12 months as an instalment plan. The pricing is easy to misread.
+- Verdict: Deftform: Pre-paid is €4 per form, bought in bulk quantities of 5, with no subscription. Pre-paid forms come only in bundles of five.
 - Price: (read 2026-10-14 in a live browser on deftform.com, pricing section, and the legal notice; re-read 14 December 2026 on deftform.com/pricing.md and deftform.com/llms.txt, amounts unchanged) Three packages, base prices in euros excluding VAT, invoiced by a merchant of record. Pre-paid is €4 per form, bought in bulk quantities of 5, with no subscription.
 
 ## Deputy
@@ -442,7 +442,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/envoy-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Envoy, Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only. None of the prices on that page is a price you can budget from.
-- Price: (2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently and all billed annually. Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only.
+- Price: (2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently, with rates shown for annual billing (Visitors can also be billed monthly). Visitors: Basic free, Premium $362 per location per month, Enterprise quote-only.
 
 ## Evolve
 - Review: https://officesoftwaremarketplace.com/evolve-review.html
@@ -508,7 +508,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/flexiquiz-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: Ten questions saved. The form for an eleventh opened normally, and only on Save did FlexiQuiz say 'There is a maximum of 10 questions on the free plan. Upgrade to add more questions'; the eleventh was not…
 - Verdict: FlexiQuiz: Essentials $25/mo billed monthly or $17/mo billed yearly ($204/yr), 500 responses a month. The monthly response caps are the business model.
-- Price: (re-verified 2026-10-30 on flexiquiz.com/Home/Plans, every amount unchanged since 22 September; the monthly-billed rates were read from the page's own billing-toggle script, the yearly rates from the rendered cards) Free: 20 responses a month, no card required; in our test on 20 October 2026 a free quiz also stopped at 10 questions ('There is a maximum of 10 questions on the free plan'). Essentials $25/mo billed…
+- Price: (re-verified 2026-12-24 on flexiquiz.com/Home/Plans, every amount unchanged since 22 September 2026; the monthly-billed rates were read from the page's own billing-toggle script, the yearly rates from the rendered cards) Free: 20 responses a month, no card required; in our test on 20 October 2026 a free quiz also stopped at 10 questions ('There is a maximum of 10 questions on the free plan'). Essentials $25/mo…
 
 ## Flippa
 - Review: https://officesoftwaremarketplace.com/flippa-review.html
@@ -543,7 +543,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Gamma
 - Review: https://officesoftwaremarketplace.com/gamma-review.html
 - Hands-on: tested by us on 2026-09-28
-- Verdict: Gamma: Plus is €10 / €8 with 1,000 monthly credits and Gamma branding removed. The credit model means heavy generation eats your monthly allowance.
+- Verdict: Gamma: Plus is €10 / €8 with 1,500 monthly credits and Gamma branding removed. The credit model means heavy generation eats your monthly allowance.
 - Price: (re-verified 2026-09-29 in a rendered browser that got past the bot challenge: the individual plans are unchanged from our 16 and 26 August readings, the business side is not. Served to us in euros from a Dutch address, so your own checkout may quote dollars) Free €0 with 400 one-time credits at signup and up to 10 slides per generation.
 
 ## GCheck
@@ -766,7 +766,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/make-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Schedule settings with At regular intervals says Must be higher than or equal to 15. The webhook scenario ran Immediately as data arrives, five runs between 13:50:23 and 13:50:32, so the 15 minutes apply…
 - Verdict: Make: Free costs $0 for 1,000 credits a month, with a 15-minute minimum scheduling interval. Billing is by credits and the price moves with the slider.
-- Price: Read 7 December 2026 on make.com/pricing. Free costs $0 for 1,000 credits a month, with a 15-minute minimum scheduling interval.
+- Price: Read 24 December 2026 on make.com/pricing. Free costs $0 for 1,000 credits a month, with a 15-minute minimum scheduling interval.
 
 ## Melio
 - Review: https://officesoftwaremarketplace.com/melio-review.html
@@ -916,7 +916,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/pangram-review.html
 - Hands-on: tested by us on 2026-10-01
 - Verdict: Pangram: Llms.txt says funds from $5 to $2,000. The unavoidable honest limit of every AI detector, including accurate ones: it is never infallible.
-- Price: (re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowances) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day. Individual $20/mo or $15/mo…
+- Price: (re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowances) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 4 image scans a day (read 24 December 2026).…
 
 ## Papaya Global
 - Review: https://officesoftwaremarketplace.com/papaya-global-review.html
@@ -993,7 +993,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Plansom
 - Review: https://officesoftwaremarketplace.com/plansom-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Plansom, Free Plan: $0, 'Full access, free forever. The price is now public, but what it buys is not fully spelled out.
+- Verdict: Plansom, Free Plan: €0, 'Full access, free forever. The price list changed completely between 30 November and 24 December 2026.
 - Price: Read 24 December 2026 on plansom.com/pricing.html, both billing toggles, in a browser. Free Plan: €0, 'Full access, free forever.
 
 ## Plesk
