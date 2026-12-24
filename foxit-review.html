@@ -598,7 +598,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
 <table><caption>PDF Editor for your team</caption><thead><tr><th scope="col">Users</th><th scope="col">Price a year, paid in full</th></tr></thead><tbody><tr><td>1</td><td><b>$129.99</b></td></tr><tr><td>5</td><td><b>$649.95</b></td></tr><tr><td>20</td><td><b>$2,599.80</b></td></tr></tbody></table>
 <p class="op-klein">Paid by the month it is $10.99 per user on a yearly contract, so $131.88 a year. Foxit says volume discounts start at 10 licences, so ask before you buy 20. Prices read 23 December 2026.</p>
 <div class="op-actie"><p class="op-klein">Not an affiliate link. We earn nothing if you buy the editor.</p><a class="op-knop op-licht" href="https://www.foxit.com/pdf-editor/" target="_blank" rel="nofollow noopener" data-loc="hero">Try Foxit PDF Editor &rarr;</a></div></div>
-<div class="op-weg" id="op-api"><span class="op-stempel">Hands-on &middot; tested 7 Dec 2026</span><h3>The API is free for 500 operations a year</h3>
+<div class="op-weg" id="op-api"><span class="op-stempel">Hands-on &middot; tested 7 Dec 2026</span><h3>The API is free for 500 shared credits a year</h3>
 <p>We sent one invoice of our own through it: HTML to PDF, the text back out, then a smaller file. All three worked and used 3 credits.</p>
 <figure><img src="/shots/foxit-review/op-invoice-pdf.webp" alt="The PDF that Foxit&#x27;s API made from our own test invoice, with two lines and a total of EUR 136.50" width="636" height="218" loading="eager" decoding="async"><figcaption>The PDF Foxit made from our HTML. It took 8.6 seconds.</figcaption></figure>
 <div class="op-reken" id="op-api-reken" hidden><label>Documents a month<input name="doc" type="number" inputmode="numeric" min="1" step="1" value="40"></label><label>Operations per document<input name="ops" type="number" inputmode="numeric" min="1" step="1" value="1"></label><output aria-live="polite"></output></div>
@@ -702,7 +702,7 @@ d.oninput=o.oninput=t;r.hidden=false;t()})();</script><p class="ao-omvang" style
 <p>Read on 8 December 2026 from <a href="https://partnerstack.foxit.com/9nxma1w823gf" rel="sponsored noopener nofollow" target="_blank">Foxit's API pricing page</a> and from the "Credits Explained" and "Limits" pages in <a href="https://app.developer-api.foxit.com/documentation/foxit-apis.yaml">Foxit's API reference</a>. We have not tested these limits ourselves except where this section says so.</p>
 <ul>
 <li>Price: free. 500 shared credits a year; our account showed 500 credits valid until 7 December 2027.</li>
-<li>The free plan includes PDF Services and Document Generation, eSign as a time-limited trial (documents carry a watermark) and PDF Embed with starter access.</li>
+<li>The free plan includes PDF Services and Document Generation, eSign as a 30-day trial in test mode (up to 25 watermarked envelopes, 5 credits each) and PDF Embed with starter access.</li>
 <li>Credits reset yearly and do not roll over. A PDF Services call costs 1 credit when it succeeds; failed requests, uploads, status checks and downloads cost none. Our test matched this.</li>
 <li>Rate limits per application: 15 requests a minute in Sandbox mode and 100 in Production mode, over a rolling 60 seconds, counting every HTTP method. The free plan allows up to 10 applications.</li>
 <li>File size: Foxit's reference gives 100 MB for uploads and for the HTML input of HTML to PDF. We found no stated limit for PDF to text or compress in the parts we read. We only sent a few kilobytes.</li>
