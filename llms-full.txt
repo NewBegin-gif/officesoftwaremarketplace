@@ -346,7 +346,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/descript-review.html
 - Hands-on: tested by us on 2026-09-30
 - Verdict: Descript: Free plan with 60 minutes a month and watermarked 720p exports. Heavy podcast or video volume burns through the caps fast.
-- Price: (re-verified 2026-08-17, 2026-10-01 and again 2026-11-16) Free plan with 60 minutes a month and watermarked 720p exports. Paid, per person per month, annual against monthly: Hobbyist $16 / $24, Creator $24 / $35, Business $50 / $65, with annual billing advertised as "Saving up to 35%"; worked out from the listed prices the saving is 33% on Hobbyist, 31% on Creator and 23% on Business.
+- Price: (re-verified 2026-08-17, 2026-10-01, 2026-11-16 and again 2026-12-24) Seats are capped per plan: Hobbyist includes 1 person, Creator goes up to a team of 3 and Business up to a team of 5, each person billed; a bigger team needs Enterprise, priced on request. Free plan with 60 minutes a month and watermarked 720p exports.
 
 ## Devs.ai
 - Review: https://officesoftwaremarketplace.com/devs-ai-review.html
@@ -1269,8 +1269,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Synthesia
 - Review: https://officesoftwaremarketplace.com/synthesia-review.html
 - Hands-on: tested by us on 2026-10-01
-- Verdict: Synthesia: , Pro $89 or $59 billed yearly ($708), Team $99 or $79 billed yearly ($948). Fantastic for avatar-led training and explainers without a studio.
-- Price: (re-read 17 December 2026: list prices unchanged, Starter $19 a month or $14 billed yearly ($168), Pro $89 or $59 billed yearly ($708), Team $99 or $79 billed yearly ($948), and the Pro credit ladder still tops out at 48,000 credits for $676 a month. The Holiday Season offer still runs to 10:00 GMT on 21 December 2026 for new customers and free-plan users: Starter $9 and Pro $49 for the first month, Team $29 for…
+- Verdict: Synthesia: The site banner now reads 'Get Pro from $19, or Team from $29'. A small edit generated again cost us 4 credits rather than the whole video.
+- Price: (read 24 December 2026 from the Netherlands, in euros: Starter €19 a month or €12 billed yearly, Pro €79 a month, with a New Year offer of €19 for the first month or €36 a month billed yearly; the page counts down to about 11 January 2027.) (re-read 17 December 2026: list prices unchanged, Starter $19 a month or $14 billed yearly ($168), Pro $89 or $59 billed yearly ($708), Team $99 or $79 billed yearly ($948),…
 
 ## Tally
 - Review: https://officesoftwaremarketplace.com/tally-review.html
@@ -1449,7 +1449,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Wondershare PDFelement
 - Review: https://officesoftwaremarketplace.com/wondershare-pdfelement-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Wondershare PDFelement: The 2-Year Plan is US$109.99 (list US$149) and renews manually. A perpetual licence covers PDFelement 13, not later major versions.
+- Verdict: Wondershare PDFelement: The 2-Year Plan is US$109.99 (list US$149) and renews manually. The prices on the store are sale prices next to higher list prices.
 - Price: (read 2026-12-23 on pdf.wondershare.com/store/windows-individuals.html, USD, Windows, individuals, single-platform tab, under a Christmas Sale banner) All three prices are shown as a sale price next to a struck-through list price. The Yearly Plan is US$79.99 a year (list US$129) and renews automatically.
 
 ## WordPerfect Office
