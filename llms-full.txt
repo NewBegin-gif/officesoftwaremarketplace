@@ -94,7 +94,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/atto-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: Clocking in from the browser needed no app: the Time Clock page has a large CLOCK IN button, after which the status read 'On the Clock', location 'Web Clock In', job code Uncategorized, with options to add…
 - Verdict: Atto: Billed monthly the same tiers are $6.95, $9.95, $12.95 and $19.95. Roll it out as 'accurate paychecks and fewer timesheet fights', involve the team.
-- Price: (re-read 2026-09-24 from the plan data behind attotime.com/pricing; amounts unchanged since 5 Sep) Per user per month, billed annually: Starter $5.65, Plus $7.95 (job codes, breaks and notes), Advanced $10.75 (job costing), Expert $16.55 (talk to sales). Billed monthly the same tiers are $6.95, $9.95, $12.95 and $19.95, so annual billing saves about 19% on Starter, 20% on Plus and 17% on Advanced and Expert.
+- Price: (re-read 2026-09-24 from the plan data behind attotime.com/pricing; amounts unchanged since 5 Sep) Per user per month, billed annually: Starter $5.65, Plus $7.95 (team chat, live GPS tracking and basic time off), Advanced $10.75 (job costing), Expert $16.55 (talk to sales). Billed monthly the same tiers are $6.95, $9.95, $12.95 and $19.95, so annual billing saves about 19% on Starter, 20% on Plus and 17% on…
 
 ## Backlog
 - Review: https://officesoftwaremarketplace.com/backlog-review.html
@@ -657,7 +657,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Hubstaff
 - Review: https://officesoftwaremarketplace.com/hubstaff-review.html
 - Hands-on: tested by us on 2026-10-31. Measured 2026-10-31: Grow plan card says 4 seats minimum, while the annual Grow checkout says 2 seats minimum and shows $180.00 subtotal.
-- Verdict: Hubstaff: Starter $4.99, Grow $7.50, Team $10, Enterprise $25 per seat per month. The seat definition is the whole story and they state it plainly.
+- Verdict: Hubstaff, Billed annually: Starter $4.99, Grow $7.50, Team $10 per seat per month. The seat definition is the whole story and they state it plainly.
 - Price: (2026-08-29, read on their own pricing page) Priced per seat, with both billing columns published. Billed annually: Starter $4.99, Grow $7.50, Team $10 per seat per month; Enterprise has a custom price (read 25 December 2026).
 
 ## IDrive
@@ -1065,7 +1065,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Remote People
 - Review: https://officesoftwaremarketplace.com/remote-people-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Remote People: US PEO from $99 per employee a month and US payroll from $29. The monthly rates are the cheapest we have on file for this category.
+- Verdict: Remote People: US PEO from $99 per employee a month and US payroll from $29. The monthly rates are well below Deel's, the closest rival we have on file.
 - Price: (read 2026-11-12 and re-read unchanged 2026-11-22, 2026-11-25 and 2026-12-01 on their own pricing page. NEW since our readings of 2026-08-07, 2026-10-06 and 2026-10-09, which showed EOR Flex from $199 and EOR Plus from $399) Priced per service rather than per plan, and every figure is a floor.
 
 ## Replit
@@ -1185,7 +1185,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## SignThis
 - Review: https://officesoftwaremarketplace.com/signthis-review.html
 - Hands-on: tested by us on 2026-11-14. Measured 2026-11-14: Three signers cost one document: the counter went from 3 of 3 to 2 of 3 free documents left this month, and Review and send said Uses 1 of your 3 remaining free documents. One click on Place signature…
-- Verdict: SignThis has a free plan that sends 3 documents a month with no card and no end date. Built for senders who sign a few documents a month for free.
+- Verdict: SignThis has a free plan that sends 3 documents a month with no card and no end date. The standout feature, sender-required palm verification.
 - Price: (read 2026-12-19 on signthis.pro/plans and signthis.pro/ai, plus signthis.pro/reviewers as read on 2026-11-14 where it still applies; US dollars before tax) SignThis has a free plan that sends 3 documents a month with no card and no end date; the allowance renews on the first day of each month (UTC) and is shared by every workspace one person creates. Individual plans have no annual commitment: Basic is $14.99 a…
 
 ## SimplyBook.me
@@ -1323,7 +1323,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## TheTop
 - Review: https://officesoftwaremarketplace.com/thetop-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: TheTop publishes prices again. Transparency moves between $150 and $500 a month with your AI spend, Governance is metered per million tokens.
+- Verdict: TheTop does not publish a price list. TheTop quotes a base platform fee plus variable costs tied to your AI use (read 25 December 2026).
 - Price: (read 23 November 2026 on thetop.com/pricing) TheTop does not publish a price list. On 19 September 2026 that URL returned a 404 and every button said Book a demo; it now shows only custom enterprise pricing, a base platform fee plus variable costs tied to your AI use, with no public rate card (read 25 December 2026).
 
 ## Thryv
@@ -1484,7 +1484,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Wrike
 - Review: https://officesoftwaremarketplace.com/wrike-review.html
-- Hands-on: tested by us on 2026-10-29. Measured 2026-10-29: The trial is a 'free 14-day Pinnacle trial', Wrike's top plan, which has no listed price. It says you can 'continue on our Free plan' afterwards. The workspace came with a sample project already filled in.
+- Hands-on: tested by us on 2026-10-29. Measured 2026-10-29: The trial is a 'free 14-day Pinnacle trial', a plan with no listed price. It says you can 'continue on our Free plan' afterwards. The workspace came with a sample project already filled in.
 - Verdict: Wrike: A permanent free plan at $0 per user, with no user cap named on the plan card; Team $10 per user a month for 2 to 15 users.
 - Price: (price re-verified 2026-09-25 and re-read 2026-11-27, every amount the same) A permanent free plan at $0 per user, with no user cap named on the plan card; Team $10 per user a month for 2 to 15 users; Business $25 per user a month for 5 to 200 users. Pinnacle and Apex publish no amount at all — both carry only a Contact us button and the line "Connect with us for pricing".
 
