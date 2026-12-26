@@ -53,8 +53,8 @@ Consensus,IT & Productivity,consensus.app,12.0,per_seat|usage_metered|free_tier,
 Contractor Foreman,Operations & Workflow,contractorforeman.com,49.0,annual_lock,https://aibuildermarketplace.com/b2b/contractor-foreman-review/,2026-07,$49,Basic · per month billed annually for the whole company with 1 user,public,2026-11-20
 Credit Repair Cloud,Financial Operations,creditrepaircloud.com,49.0,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/credit-repair-cloud-review/,2026-07,$49,a month for one user,public,2026-11-29
 CrowdStrike,Security,crowdstrike.com,,,https://aibuildermarketplace.com/b2b/crowdstrike-review/,2026-07,$7.99,"Falcon Go · per device per month, or $59.99 per device a year",public,2026-11-20
-Database Mart,IT & Productivity,databasemart.com,2.99,addons_extra,https://aibuildermarketplace.com/b2b/database-mart-review/,2026-07,$2.99,"Express Linux VPS · per month, 2 CPU cores, 4GB RAM, 60GB SSD",public,2026-12-02
-Databox,Operations & Workflow,databox.com,399.0,usage_metered|addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/databox-review/,2026-07,$399,per month billed annually ($499 monthly),public,2026-11-12
+Database Mart,IT & Productivity,databasemart.com,5.99,addons_extra,https://aibuildermarketplace.com/b2b/database-mart-review/,2026-07,$5.99,"Express Linux VPS · per month, 2 CPU cores, 4GB RAM, 60GB SSD",public,2026-12-02
+Databox,Operations & Workflow,databox.com,399.0,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/databox-review/,2026-07,$399,per month billed annually ($499 monthly),public,2026-11-12
 Datarails,Financial Operations,datarails.com,,quote_only|addons_extra,https://aibuildermarketplace.com/b2b/datarails-review/,2026-07,,,quote_only,2026-11-20
 Deel,HR & People,deel.com,14.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/deel-review/,2026-07,$14,a month per worker for Find talent (hiring),public,2026-11-16
 Deftform,IT & Productivity,deftform.com,,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/deftform-review/,2026-07,,,see_details,2026-12-14
@@ -64,7 +64,7 @@ Devs.ai,IT & Productivity,devs.ai,15.0,per_seat|usage_metered|annual_lock|free_t
 Dext,Financial Operations,dext.com,25.21,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/dext-review/,2026-07,$25.21,per month billed annually ($31.50 billed monthly),public,2026-12-18
 Dify,IT & Productivity,dify.ai,59.0,usage_metered,https://aibuildermarketplace.com/b2b/dify-review/,2026-07,$59,a month ($590/yr) per workspace,public,2026-11-29
 DigiParser,Operations & Workflow,digiparser.com,69.0,usage_metered,https://aibuildermarketplace.com/b2b/digiparser-review/,2026-07,$69,"Starter · per month billed monthly for 500 pages a month, 5 parsers and 3 team…",public,2026-11-22
-Digit,Operations & Workflow,heysutton.com,600.0,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/digit-review/,2026-07,$600,"Starter · per month billed annually ($7,200 a year) including 10 users",public,2026-12-23
+Digit,Operations & Workflow,heysutton.com,600.0,usage_metered|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/digit-review/,2026-07,$600,"Starter · per month billed annually ($7,200 a year) including 10 users",public,2026-12-23
 Disputifier,Financial Operations,disputifier.com,,usage_metered,https://aibuildermarketplace.com/b2b/disputifier-review/,2026-07,,,see_details,2026-12-20
 DocHub,IT & Productivity,dochub.com,,free_tier,https://aibuildermarketplace.com/b2b/dochub-review/,2026-07,€8,"Basic · per month, Basic billed yearly, before tax, as the page showed it from a European…",public,2026-12-22
 DocSend,IT & Productivity,docsend.com,10.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/docsend-review/,2026-07,$10,"Personal · per user per month billed yearly, one user, no data rooms",public,2026-11-30
@@ -95,7 +95,7 @@ FreshBooks,Financial Operations,freshbooks.com,23.0,per_seat|renewal_jump|addons
 Freshservice,IT & Productivity,freshservice.com,19.0,per_seat|usage_metered|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/freshservice-review/,2026-07,$19,"per agent a month, billed annually ($29 billed monthly)",public,2026-12-22
 Future Skills Academy,Business Operations,futureskillsacademy.com,25.0,,https://aibuildermarketplace.com/b2b/future-skills-academy-review/,2026-07,$25,Standard · Standard shown as $25 a month billed yearly…,public,2026-11-14
 Gamma,Operations & Workflow,gamma.app,,per_seat|usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/gamma-review/,2026-07,€8,per seat a month billed annually (€10 monthly),public,2026-09-29
-GCheck,HR & People,gcheck.com,,,https://aibuildermarketplace.com/b2b/gcheck-review/,2026-07,$18.95,"Basic · per year, per background check, current county of residence only",public,2026-11-12
+GCheck,HR & People,gcheck.com,,addons_extra,https://aibuildermarketplace.com/b2b/gcheck-review/,2026-07,$3.95,per year,public,2026-11-12
 Getscreen,IT & Productivity,getscreen.me,4.17,free_tier,https://aibuildermarketplace.com/b2b/getscreen-review/,2026-07,$4.17,"a month per technician plus $0.08 per device, billed annually",public,2026-12-03
 Glide,IT & Productivity,glideapps.com,19.0,per_seat|usage_metered|addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/glide-review/,2026-07,$19,per month billed yearly ($25 monthly),public,2026-12-22
 Goflow,Operations & Workflow,goflow.com,499.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/goflow-review/,2026-07,$499,"entry plan (750 orders) · per month for 750 orders, month-to-month",public,2026-11-23
@@ -110,7 +110,7 @@ HelpRange,Productivity,helprange.com,49.0,,https://aibuildermarketplace.com/b2b/
 HiBob,Operations & Workflow,hibob.com,,quote_only|per_seat|annual_lock,https://aibuildermarketplace.com/b2b/hibob-review/,2026-07,,,quote_only,2026-11-19
 HireHawk,HR & People,hirehawk.com,,,https://aibuildermarketplace.com/b2b/hirehawk-review/,2026-07,,,see_details,2026-12-24
 Hive,Operations & Workflow,hive.com,5.0,per_seat|usage_metered|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/hive-review/,2026-07,$5,Starter · per user a month billed annually ($7 billed monthly),public,2026-12-13
-HOL Guard,Security,hol.org,4.99,per_seat|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/hol-guard-review/,2026-07,$4.99,Solo · per month,public,2026-11-18
+HOL Guard,Security,hol.org,8.0,per_seat|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/hol-guard-review/,2026-07,$8,Blue · per month for 2 devices,public,2026-11-18
 Hopp,IT & Productivity,gethopp.com,,,https://aibuildermarketplace.com/b2b/hopp-review/,2026-07,,,see_details,2026-11-23
 Hostinger,IT & Productivity,hostinger.com,2.99,renewal_jump,https://aibuildermarketplace.com/b2b/hostinger-review/,2026-07,$2.99,"a month (48-month prepaid term, $143.52 upfront), renews at $10.99/mo",public,2026-11-29
 HostPapa,IT & Productivity,hostpapa.com,,renewal_jump,https://aibuildermarketplace.com/b2b/hostpapa-review/,2026-07,$2.95,"Web Hosting Essentials · per month on a 3-year discounted first term, new customers only",public,2026-11-22
@@ -155,7 +155,7 @@ Netart,IT & Productivity,netart.com,18.75,addons_extra,https://aibuildermarketpl
 NexGen Virtual Office,IT & Productivity,nexgenvirtualworkplace.net,25.0,per_seat,https://aibuildermarketplace.com/b2b/nexgen-virtual-office-review/,2026-07,$25,"SMB Monthly · per user, paid monthly, for 1 to 100 employees with self implementation",public,2026-12-23
 Ngram,IT & Productivity,ngram.com,29.0,usage_metered|annual_lock,https://aibuildermarketplace.com/b2b/ngram-review/,2026-07,$29,"per month, or $23.20/mo billed annually ($278.40/yr)",public,2026-11-29
 Nifty,Productivity,niftypm.com,10.0,per_seat|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/nifty-review/,2026-07,$10,"Pro · per month, Pro per member, billed yearly, before tax, as the in-app plan screen…",public,2026-11-21
-Niural AI,HR & People,niural.com,100.0,per_seat|usage_metered,https://aibuildermarketplace.com/b2b/niural-ai-review/,2026-07,$100,per month platform fee plus $20 per employee a month,public,2026-11-03
+Niural AI,HR & People,niural.com,100.0,per_seat|usage_metered,https://aibuildermarketplace.com/b2b/niural-ai-review/,2026-07,$100,per month platform fee plus $20 per employee a month,public,2026-12-25
 NordPass,IT & Productivity,nordpass.com,,per_seat|renewal_jump|free_tier,https://aibuildermarketplace.com/b2b/nordpass-review/,2026-07,€1.99,per month for the first year,public,2026-12-17
 NordVPN,IT & Productivity,nordvpn.com,,per_seat|renewal_jump|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/nordvpn-review/,2026-07,€3.49,per month on the two-year plan (€94.23 for the first 27 months),public,2026-10-14
 Nouswise,IT & Productivity,nouswise.com,19.99,annual_lock,https://aibuildermarketplace.com/b2b/nouswise-review/,2026-07,$19.99,"Essential · per month, billed monthly",public,2026-12-19
@@ -167,7 +167,7 @@ Pagely,IT & Productivity,pagely.com,99.0,usage_metered,https://aibuildermarketpl
 Pangram,Operations & Workflow,pangram.com,20.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/pangram-review/,2026-07,$20,per month ($15 billed yearly),public,2026-11-28
 Papaya Global,HR & People,papayaglobal.com,499.0,per_seat,https://aibuildermarketplace.com/b2b/papaya-global-review/,2026-07,$499,"Employer of Record · per employee per month, and a published 'starting from' floor under…",public,2026-12-08
 Parallels,IT & Productivity,parallels.com,,,https://aibuildermarketplace.com/b2b/parallels-review/,2026-07,€99.99,"Standard · Standard subscription list price per year for one Mac, 8 GB vRAM…",public,2026-11-08
-Parim,HR & People,parim.co,,,https://aibuildermarketplace.com/b2b/parim-review/,2026-07,£47,per month monthly starting price.,public,2026-11-29
+Parim,HR & People,parim.co,,,https://aibuildermarketplace.com/b2b/parim-review/,2026-07,£47,per month monthly starting price,public,2026-11-29
 Passpack,IT & Productivity,passpack.com,,per_seat,https://aibuildermarketplace.com/b2b/passpack-review/,2026-07,$20,per user per year up to 20 people,public,2026-11-17
 Payoneer,Financial Operations,payoneer.com,,usage_metered,https://aibuildermarketplace.com/b2b/payoneer-review/,2026-07,,,see_details,2026-10-02
 PayRewards,Financial Operations,payrewards.com,,,https://aibuildermarketplace.com/b2b/payrewards-review/,2026-07,,,see_details,2026-12-15
@@ -189,7 +189,7 @@ QuickBooks UK,Finance & Accounting,quickbooks.intuit.com,,renewal_jump|addons_ex
 QuickSigner,IT & Productivity,quicksigner.com,5.0,per_seat|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/quicksigner-review/,2026-07,$5,"per user a month ($48/yr), unlimited documents",public,2026-11-13
 QuillBot,Operations & Workflow,quillbot.com,,free_tier,https://aibuildermarketplace.com/b2b/quillbot-review/,2026-07,$8.33,a month billed annually ($99.95 a year); $19.95 month to month when last visible on 26 September,public,2026-12-02
 Reclaim.ai,Operations & Workflow,reclaim.ai,10.0,per_seat|free_tier,https://aibuildermarketplace.com/b2b/reclaim-ai-review/,2026-07,$10,per seat a month billed yearly ($12 monthly),public,2026-11-18
-Recruit CRM,HR & People,recruitcrm.io,,per_seat|usage_metered|annual_lock,https://aibuildermarketplace.com/b2b/recruit-crm-review/,2026-07,€109,Business · per user a month billed annually (€135 billed monthly),public,2026-11-02
+Recruit CRM,HR & People,recruitcrm.io,,per_seat|usage_metered|annual_lock,https://aibuildermarketplace.com/b2b/recruit-crm-review/,2026-07,€109,Business · per user a month billed annually (€135 billed monthly),public,2026-12-25
 Remote People,HR & People,remotepeople.com,199.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/remote-people-review/,2026-07,$199,"EOR Select, per employee · Starting monthly service fee per employee",public,2026-12-22
 Replit,IT & Productivity,replit.com,18.0,usage_metered,https://aibuildermarketplace.com/b2b/replit-review/,2026-07,$18,"a month, billed annually ($20 billed monthly)",public,2026-11-27
 Rippling,HR & People,rippling.com,8.0,per_seat,https://aibuildermarketplace.com/b2b/rippling-review/,2026-07,$8,per employee a month plus a $40 monthly base fee (published floor),public,2026-12-20
@@ -249,19 +249,19 @@ Unleashed Software,Operations & Workflow,unleashedsoftware.com,399.0,addons_extr
 UPDF,IT & Productivity,updf.com,,usage_metered|renewal_jump|free_tier,https://aibuildermarketplace.com/b2b/updf-review/,2026-07,$54.99,"UPDF Pro Yearly · per year, Black Friday sale price on 4 November 2026 (list US$89.99), auto-renews…",public,2026-11-04
 Upwork,HR & People,upwork.com,,per_seat,https://aibuildermarketplace.com/b2b/upwork-review/,2026-07,,,see_details,2026-10-23
 UserHelp.co,Operations & Workflow,userhelp.co,,addons_extra|free_tier,https://aibuildermarketplace.com/b2b/userhelp-co-review/,2026-07,$59,"Pro · one-time payment, use on as many sites as you need, no watermark",public,2026-11-26
-VEA,Operations & Workflow,vea.ai,30.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/vea-review/,2026-07,$30,"per user a month, or $25 billed annually",public,2026-11-15
+VEA,Operations & Workflow,vea.ai,30.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/vea-review/,2026-07,$30,per user per month,public,2026-11-15
 Velora,Operations & Workflow,joinvelora.com,,quote_only,https://aibuildermarketplace.com/b2b/velora-review/,2026-07,,,quote_only,2026-11-30
 VideoScribe,Operations & Workflow,videoscribe.co,,usage_metered,https://aibuildermarketplace.com/b2b/videoscribe-review/,2026-07,€13.75,"Lite · per month, per licence, billed annually at €165",public,2026-11-26
 WebCatalog,IT & Productivity,webcatalog.io,5.0,per_seat|free_tier,https://aibuildermarketplace.com/b2b/webcatalog-review/,2026-07,$5,"per user a month billed annually, or $6 monthly",public,2026-10-21
 Wing Assistant,Operations & Workflow,wingassistant.com,699.0,,https://aibuildermarketplace.com/b2b/wing-assistant-review/,2026-07,$699,General Virtual… · per month as published,public,2026-12-21
 WiseStamp,IT & Productivity,wisestamp.com,9.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/wisestamp-review/,2026-07,$9,"Pro+ · Pro+ $9 a month billed $108 yearly on wisestamp.com/pricing, read…",public,2026-11-29
-Wondershare PDFelement,IT & Productivity,pdf.wondershare.com,,addons_extra,https://aibuildermarketplace.com/b2b/wondershare-pdfelement-review/,2026-07,,,see_details,2026-12-23
+Wondershare PDFelement,IT & Productivity,pdf.wondershare.com,,addons_extra,https://aibuildermarketplace.com/b2b/wondershare-pdfelement-review/,2026-07,$79.99,"Yearly Plan… · per year, Christmas Sale price, struck-through price US$129",public,2026-12-23
 WordPerfect Office,IT & Productivity,wordperfect.com,,addons_extra,https://aibuildermarketplace.com/b2b/wordperfect-office-review/,2026-07,$99.99,Home & Student · one-time purchase of the download as shown on the US English product…,public,2026-12-20
 World Businesses for Sale,Financial Operations,worldbusinessesforsale.com,,,https://aibuildermarketplace.com/b2b/world-businesses-for-sale-review/,2026-07,£49,"a month (£147 per six months), broker plans from £395",public,2026-11-15
 WP Rocket,IT & Productivity,wp-rocket.me,,,https://aibuildermarketplace.com/b2b/wp-rocket-review/,2026-07,$59,per year for one site,public,2026-11-13
 WPForms,IT & Productivity,wpforms.com,,renewal_jump,https://aibuildermarketplace.com/b2b/wpforms-review/,2026-07,$49.50,"Basic · per year, Basic introductory price for the first year, 1 site",public,2026-11-05
 WPLP,Security,wplegalpages.com,,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/wplp-review/,2026-07,$48,3 Sites · per year for up to 3 WordPress sites with every feature,public,2026-12-14
-Wrike,Operations & Workflow,wrike.com,10.0,per_seat|free_tier,https://aibuildermarketplace.com/b2b/wrike-review/,2026-07,$10,"per user a month, for 2 to 15 users",public,2026-11-27
+Wrike,Operations & Workflow,wrike.com,10.0,per_seat|free_tier,https://aibuildermarketplace.com/b2b/wrike-review/,2026-07,$10,"per user a month, for 2 to 15 users, billed yearly",public,2026-11-27
 Xero,Financial Operations,xero.com,27.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/xero-review/,2026-07,$27,Early · standard monthly price after the promotion,public,2026-12-03
 xTiles,Productivity,xtiles.app,19.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/xtiles-review/,2026-07,$19,"Plus, per user · per user per month billed monthly",public,2026-12-18
 Your Company Formations,Financial Operations,yourcompanyformations.co.uk,,renewal_jump,https://aibuildermarketplace.com/b2b/your-company-formations-review/,2026-07,£2.48,"Digital · one-off, per formation, excluding 20% VAT",public,2026-11-13

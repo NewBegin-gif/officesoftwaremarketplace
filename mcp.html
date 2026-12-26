@@ -580,8 +580,7 @@ never changes the verdict. Dossier data is CC BY 4.0.</p></div>
       var h = 'unknown';
       try { h = new URL(a.href).hostname.replace(/^(www|try|get|go|join|start|now|refer|partners?|affiliates?|psref)\./,''); } catch(_){}
       if (window.gtag) gtag('event', 'affiliate_click', {
-        partner: h,
-        link_url: a.href.split('?')[0],
+        partner: h, link_location: ((a.closest('[data-loc]') || a).getAttribute('data-loc') || (a.className || 'tekst').split(' ')[0]), link_url: a.href.split('?')[0],
         transport_type: 'beacon'
       });
     }catch(_){}
