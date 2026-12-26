@@ -821,14 +821,15 @@
   "badge_svg": "https://officesoftwaremarketplace.com/badges/lindy-ai.svg",
   "badge_page": "https://officesoftwaremarketplace.com/badges/#lindy-ai",
   "tested_on": "2026-10-31",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 3",
    "1 contradicted · 2 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Lindy.ai hands-on test by Office Software Marketplace, 31 Oct 2026: Vendor claims checked 3; 1 contradicted · 2 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://officesoftwaremarketplace.com/lindy-ai-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/lindy-ai.svg\" width=\"340\" height=\"115\" alt=\"Lindy.ai hands-on test by Office Software Marketplace, 31 Oct 2026: Vendor claims checked 3; 1 contradicted · 2 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Lindy.ai sign-up attempt by Office Software Marketplace, 31 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 1 contradicted · 2 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/lindy-ai-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/lindy-ai.svg\" width=\"340\" height=\"132\" alt=\"Lindy.ai sign-up attempt by Office Software Marketplace, 31 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 1 contradicted · 2 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "make",
@@ -1099,14 +1100,15 @@
   "badge_svg": "https://officesoftwaremarketplace.com/badges/planday.svg",
   "badge_page": "https://officesoftwaremarketplace.com/badges/#planday",
   "tested_on": "2026-10-31",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 5",
    "4 confirmed · 1 not testable",
    "Data export: file opened, re-import not tested"
   ],
-  "alt": "Planday hands-on test by Office Software Marketplace, 31 Oct 2026: Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: file opened, re-import not tested",
-  "snippet": "<a href=\"https://officesoftwaremarketplace.com/planday-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/planday.svg\" width=\"340\" height=\"115\" alt=\"Planday hands-on test by Office Software Marketplace, 31 Oct 2026: Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
+  "alt": "Planday sign-up attempt by Office Software Marketplace, 31 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/planday-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/planday.svg\" width=\"340\" height=\"132\" alt=\"Planday sign-up attempt by Office Software Marketplace, 31 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
   "slug": "prezi",
