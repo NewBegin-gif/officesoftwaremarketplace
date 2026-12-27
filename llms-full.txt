@@ -100,7 +100,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/backlog-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Backlog, Free: $0, up to 10 users, 1 project, 100 MB storage, Git and Subversion, Board. The free plan allows one project and locks the Gantt chart.
-- Price: (read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent) Free: $0, up to 10 users, 1 project, 100 MB storage, Git and Subversion, Board. Starter: $35, up to 30 users, 5 projects, 1 GB, subtasks.
+- Price: (read 2026-12-03 on nulab.com/pricing/backlog, monthly billing view, USD per month; yearly billing saves 17 percent: Starter $30, Standard $84 and Premium $146 a month, read 27 December 2026) Free: $0, up to 10 users, 1 project, 100 MB storage, Git and Subversion, Board. Starter: $35, up to 30 users, 5 projects, 1 GB, subtasks.
 
 ## BackupMaster
 - Review: https://officesoftwaremarketplace.com/backupmaster-review.html
