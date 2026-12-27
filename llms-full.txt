@@ -86,7 +86,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Assembly
 - Review: https://officesoftwaremarketplace.com/assembly-review.html
-- Hands-on: tested by us on 2026-10-24. Measured 2026-10-24: Settings > Plans in the new Free workspace showed 'Build credits 50 available' and 'Used this billing period 0 of 50 monthly', with the credits expiring on 24 Nov 2026.
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Assembly: $39 a month billed yearly or $69 monthly, 50 active contacts, 1 internal user. Active contacts bite first: Starter stops at 50.
 - Price: (read 23 December 2026 on assembly.com/pricing, both billing tabs and the full comparison table) Assembly, the client-portal platform at assembly.com, publishes five tiers. Free, a free-forever plan: $0 with 5 active contacts, 1 internal user, 50 build credits a month and 3 apps.
 

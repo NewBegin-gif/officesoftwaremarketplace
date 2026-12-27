@@ -2797,8 +2797,8 @@
    "domain": "gcheck.com",
    "review_url": "https://aibuildermarketplace.com/b2b/gcheck-review/",
    "from_price_usd_mo": null,
-   "entry_price": "$3.95",
-   "entry_price_terms": "per year",
+   "entry_price": "$18.95",
+   "entry_price_terms": "Basic, per background check; court, state and DMV fees extra",
    "pricing_status": "public",
    "price_note": "(re-verified 2026-10-16 on gcheck.com/pricing-packages after GCheck's partner mail announced a lower Basic price, and again on 2026-11-12 with its comparison page; first read 2026-09-29, including its FAQ) Three packages, each priced per background check, with no setup fees, no minimums and no long-term contracts. Basic is $18.95 per check (it was $19.95 when we first read the page on 29 September) and covers an SSN trace and address history, a national criminal database search, the nationwide sex offender registry, the OIG excluded parties list, OFAC sanctions lists, global watchlists and a county criminal search in the candidate's current county of residence only. Standard, marked Most Popular, is $39.95 per check and adds biometric identity verification and county criminal searches in every county of residence over the last seven years (read 24 December 2026). Advanced, marked Recommended, is $49.95 per check and adds a federal criminal search across every federal district on that same address history. Court, state and DMV fees are extra, passed through at cost with no markup, and GCheck lists them by state and county on its pass-through fees page (read 26 December 2026). Employers running more than 50 checks a year are pointed to a custom quote, which is where the page places ATS and HRIS integrations and customised workflows, and GCheck states that volume pricing and merit-based nonprofit discounts exist without publishing either. Drug tests cost $37.95 for a 5-panel lab or DOT test and $42.95 for a 10-panel lab test, motor vehicle records cost $6.95 plus the state DMV fee of $2.00 to $27.50, and employment verification costs $11.95, plus $130.96 per employer if you ask for The Work Number (read 24 December 2026). GCheck also publishes these prices (read 26 December 2026): reference, education (plus any clearinghouse fee) and professional license verification $11.95 each; social media screening $28.95; credit report $10.95; bankruptcy, lien and judgment report $10.95; Form I-9 $5.95, E-Verify $5.95 or both $9.95; adverse action emails $2.00; additional county $9.95; statewide search $10.95 per state; California metro search $34.95 plus $20 in county fees; federal district $9.95; identity verification $3.95, listed at $4.95 on its own; wallet credential $3.95 a year, $6.95 with verification; reverification $2.95; sex offender search $3.95; OIG $5.95; SAM and OFAC $3.95 each; FACIS Level 3 $7.95; CDL report $6.95 plus the state fee. Monthly monitoring per person: criminal $2.95, driver court records $2.95 or $3.95 with criminal, MVR $3.95, OIG $3.95, SAM $3.95, both $5.95. Fingerprinting, alias, terrorist watchlist, eviction and PSP searches are priced on request, and international searches by country. GCheck is based at 8335 W Sunset Blvd, Los Angeles, and gives its phone number as 844-424-3254. Re-read on 12 November 2026: the three prices are unchanged. The plan cards still say Standard covers \"a candidate's full address history\", but the FAQ on the same page and GCheck's comparison page (gcheck.com/pricing-packages/compare, \"Prices checked November 2026\") limit the county searches on Standard and Advanced to counties of residence in the last 7 years, and the federal search on Advanced to districts on that seven-year history. The comparison page also states a charge the cards do not show: on every package, if the national database search finds possible records in counties the package does not cover, those counties are searched automatically at $9.95 each, and court fees may come on top.",
    "flags": [
@@ -3643,7 +3643,7 @@
    "entry_price": "$29",
    "entry_price_terms": "Core · Core $29 a month billed yearly ($49 billed monthly) for 1 user…",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-02 on getjobber.com/pricing in a real browser, USD per month, each plan for 1 user; the site blocked a later automated re-read) Core: $29 billed yearly, $49 billed monthly; online booking, quotes, invoices, website. Connect: $99 billed yearly, $139 billed monthly; adds automatic reminders, online payments, checklists. Grow: $149 billed yearly, $199 billed monthly; adds rich quotes, time tracking, job costing, text messages, workflows. Larger teams (read 24 December 2026 in a browser): Connect costs $99, $149, $229 and $299 a month billed yearly for 1, 5, 10 and 15 users ($139, $199, $299 and $399 billed monthly). Grow costs $149, $229, $299 and $399 a month billed yearly for 1, 5, 10 and 15 users ($199, $299, $399 and $499 billed monthly). Core is shown for 1 user only. Each user beyond the plan costs $29 a month. New customers who subscribe before 31 December 2026 pay less at first. Add-ons: Marketing Tools $99 a month, Receptionist $99 a month. A 14-day free trial is offered and the page says no credit card is required.",
+   "price_note": "(read 2026-12-02 on getjobber.com/pricing in a real browser, USD per month, each plan for 1 user; the site blocked a later automated re-read) Core: $29 billed yearly, $49 billed monthly; online booking, quotes, invoices, website. Connect: $99 billed yearly, $139 billed monthly; adds automatic reminders, online payments, checklists. Grow: $149 billed yearly, $199 billed monthly; adds rich quotes, time tracking, job costing, text messages, workflows. Larger teams (read 26 December 2026 in a browser): Connect costs $99, $149, $229 and $299 a month billed yearly for 1, 5, 10 and 15 users ($139, $199, $299 and $399 billed monthly). Grow costs $149, $229, $299 and $399 a month billed yearly for 1, 5, 10 and 15 users ($199, $299, $399 and $499 billed monthly). Core is shown for 1 user only. Each user beyond the plan costs $29 a month. New customers who prepay a year before the end of 31 December 2026 pay $22, $75 and $112 a month for Core, Connect and Grow for 1 user during the first 12 months (read 26 December 2026). Add-ons: Marketing Tools $99 a month, Receptionist $99 a month. A 14-day free trial is offered and the page says no credit card is required.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -7503,7 +7503,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Pro+ · Pro+ $9 a month billed $108 yearly on wisestamp.com/pricing, read…",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-24 on wisestamp.com/pricing, USD, billed yearly) Personal: free, 1 signature with WiseStamp branding, only for one person on a personal webmail address, with 1 of 5 layouts and no automatic sync to the mail client (read 26 December 2026). Pro+: $9 a month, $108 a year, for you plus a free seat for a colleague. Business: $19 a month plus $1 per employee. Business with the Marketing add-on: $39 a month more. Business with the Complete add-on: $149 a month more, Marketing included. Enterprise: custom price. 14 day money back guarantee. Plans renew automatically; cancelling the auto-renewal deactivates your account but keeps your details stored (read 26 December 2026).",
+   "price_note": "(read 2026-12-24 on wisestamp.com/pricing, USD, billed yearly) Personal: free, 1 signature with WiseStamp branding, only for one person on a personal webmail address, with 1 of 5 layouts and no automatic sync to the mail client (read 26 December 2026). Pro+: $9 a month, $108 a year, for you plus a free seat for a colleague. Business: $19 a month plus $1 per employee. Business with the Marketing add-on: $39 a month more, so $58 a month plus $1 per employee. Business with the Complete add-on: $149 a month more, Marketing included, so $168 a month plus $1 per employee. Enterprise: custom price. 14 day money back guarantee. Plans renew automatically; cancelling the auto-renewal deactivates your account but keeps your details stored (read 26 December 2026).",
    "flags": [
     {
      "flag": "per_seat",
@@ -7515,7 +7515,7 @@
     },
     {
      "flag": "addons_extra",
-     "evidence": "Business with the Marketing add-on: $39 a month more.",
+     "evidence": "Business with the Marketing add-on: $39 a month more, so $58 a month plus $1 per employee.",
      "evidence_excerpt": null,
      "source_url": "https://www.wisestamp.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -7613,7 +7613,7 @@
    "entry_price": "$49.50",
    "entry_price_terms": "Basic · per year, Basic introductory price for the first year, 1 site",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-05 on wpforms.com/pricing) WPForms sells yearly licences for WordPress, by the number of sites. The licence is priced by how many sites you run: $49.50 a year for one site (Basic), $99.50 for three (Plus), $199.50 for five (Pro) and $299.50 for unlimited sites (Elite). Those are \"special introductory pricing\" shown as 50% off the normal prices of $99, $199, $399 and $599 a year, and the page states that all renewals are at full price. Every plan has unlimited forms, submissions and users, and a 14-day money-back guarantee for the first 14 days of a new paid account, not for renewals (read 26 December 2026). Stripe, Square and PayPal payments work on every plan, but not at the same cost: the free Lite version or an inactive licence adds a 3% platform fee, Basic and Plus add a processing fee whose size the page does not state, and Pro and Elite add none (read 24 December 2026). Authorize.Net needs Elite. All pricing is in USD and you can change plans or cancel at any time, but support, updates and plugin downloads stop after the paid year unless you renew (read 26 December 2026). WPForms Lite is free. The introductory price is shown without an end date, so we do not know how long it stays.",
+   "price_note": "(read 2026-11-05 on wpforms.com/pricing and re-verified there on 2026-12-26 with every amount unchanged) WPForms sells yearly licences for WordPress, by the number of sites. The licence is priced by how many sites you run: $49.50 a year for one site (Basic), $99.50 for three (Plus), $199.50 for five (Pro) and $299.50 for unlimited sites (Elite). Those are \"special introductory pricing\" shown as 50% off the normal prices of $99, $199, $399 and $599 a year, and the page states that all renewals are at full price. Every plan has unlimited forms, submissions and users, and a 14-day money-back guarantee for the first 14 days of a new paid account, not for renewals (read 26 December 2026). Stripe, Square and PayPal payments work on every plan, but not at the same cost: the free Lite version or an inactive licence adds a 3% platform fee, Basic and Plus add a processing fee whose size the page does not state, and Pro and Elite add none (read 26 December 2026). Authorize.Net needs Elite. All pricing is in USD and you can change plans or cancel at any time, but support, updates and plugin downloads stop after the paid year unless you renew (read 26 December 2026). WPForms Lite is free. The introductory price is shown without an end date, so we do not know how long it stays.",
    "flags": [
     {
      "flag": "renewal_jump",
@@ -7621,11 +7621,11 @@
      "evidence_excerpt": null,
      "source_url": "https://wpforms.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-05"
+     "verified_at": "2026-12-26"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-05",
+   "price_verified_at": "2026-12-26",
    "first_observed_at": "2026-11-05"
   },
   {
