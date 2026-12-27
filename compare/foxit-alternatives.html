@@ -120,8 +120,7 @@ document.addEventListener('click',function(e){if(!n.contains(e.target)){zetMeer(
 <span class="pill">ALTERNATIVES · EVERY PRICE READ ON THE VENDOR'S PAGE</span>
 <h1>Foxit alternatives: cheaper ways to edit and sign PDFs</h1>
 <p class="lede">Foxit is already cheaper than Acrobat, so people looking past it usually want something else. Some expected a monthly plan they can cancel and found a 12-month commitment. Others want to buy once and keep the AI, or send far more than 150 documents a year for signature.</p>
-<p class="disc">Most tools on this page are affiliate partners of ours, Foxit included: we may earn a commission if you
-sign up through a button here, at no extra cost to you. That is why the page also says when to stay with Foxit.</p>
+<p class="disc">UPDF, Wondershare PDFelement and PDF Agile are affiliate partners of ours: we may earn a commission if you sign up through their buttons on this page, at no extra cost to you. We earn nothing from the Foxit and QuickSigner links on this page. That is why the page also says when to stay with Foxit.</p>
 <div class="oordeel"><b>Short answer</b>If you edit on a laptop and a phone and want to pay once, UPDF covers 4 devices on one licence. If you want a one-time desktop editor on Windows or Mac, PDFelement sells a perpetual licence. Students and teachers on a budget can look at PDF Agile, which is for personal use only. If signing is the real problem, QuickSigner offers unlimited documents. Stay with Foxit if you deploy many seats or sign a modest number of documents through Editor+.</div>
 <h2>Why people look beyond Foxit</h2>
 <div class="kaart"><ul><li>There is no month-to-month plan: both price columns are twelve-month plans, so PDF Editor at $10.99 a month comes to $131.88 over the year against $129.99 paid up front (Foxit pricing page, read 22 September 2026).</li><li>Buying once leaves things out: the $209.99 perpetual Foxit PDF Editor 14 has no web app, no AI Assistant, no Smart Redact, no document management system and no cloud features (same page, 22 September 2026).</li><li>Editor+ includes Foxit eSign with 150 envelopes a year; beyond that, eSign Business is $300 per licence a year with a five-licence minimum (pricing pages, read 22 September 2026).</li><li>AI beyond the 300 free credits per user a month is a separate add-on at $49.99 a year, and it cannot be added to a perpetual licence.</li></ul><p class="bron">Foxit today: PDF Editor $129.99 per user per year upfront, or $10.99 per user per month on a 12-month plan (read 27 Nov 2026)</p></div>
@@ -179,6 +178,24 @@ document.addEventListener('submit',function(e){if(e.target.hasAttribute('data-nb
 var q=document.getElementById('hp-q'),bezig=0;function laad(){if(bezig)return;bezig=1;var s=document.createElement('script');s.src='/assets/home/home-zoek.js?v=52d4de3755';document.head.appendChild(s);}
 if(q){q.addEventListener('focus',laad);q.addEventListener('input',laad);}
 })();</script>
+<script id="aff-click-tracker">
+(function(){try{
+  if (window.__affTrack) return; window.__affTrack = 1;
+  document.addEventListener('click', function(e){
+    try{
+      var t = e.target;
+      var a = t && t.closest ? t.closest('a[rel~="sponsored"]') : null;
+      if (!a || !a.href || a.href.indexOf('http') !== 0) return;
+      var h = 'unknown';
+      try { h = new URL(a.href).hostname.replace(/^(www|try|get|go|join|start|now|refer|partners?|affiliates?|psref)\./,''); } catch(_){}
+      if (window.gtag) gtag('event', 'affiliate_click', {
+        partner: h, link_location: ((a.closest('[data-loc]') || a).getAttribute('data-loc') || (a.className || 'tekst').split(' ')[0]), link_url: a.href.split('?')[0],
+        transport_type: 'beacon'
+      });
+    }catch(_){}
+  }, true);
+}catch(_){}})();
+</script>
 <script defer src="https://aibuildermarketplace.com/shortlist.js"></script>
 </body>
 </html>
