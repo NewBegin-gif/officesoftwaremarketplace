@@ -238,7 +238,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/christiansteven-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: ChristianSteven sells four report-automation products. Only the smallest PBRS tier has a public price.
-- Price: (read 2026-11-12 on go.christiansteven.com/pbrs-pricing-purchase, US dollars) ChristianSteven sells four report-automation products: PBRS for Power BI and SSRS, ATRS for Tableau, CRD for Crystal Reports and IntelliFront BI. We read the PBRS pricing page.
+- Price: (read 2026-12-27 on go.christiansteven.com/pbrs-pricing-purchase, US dollars) ChristianSteven sells four report-automation products: PBRS for Power BI and SSRS, ATRS for Tableau, CRD for Crystal Reports and IntelliFront BI. We read the PBRS pricing page.
 
 ## Claude
 - Review: https://officesoftwaremarketplace.com/claude-review.html
@@ -1000,7 +1000,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/plesk-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Plesk: $69.99/month, or $64.16 on the yearly term. The domain caps are the real tier-driver: growing past 10 or 30 domains bumps you up a license.
-- Price: (read 2026-08-30 on plesk.com/pricing from a US exit; re-verified 2026-09-20 and, for the euro figures, 2026-11-11 from the Netherlands against the page's own PleskPricing rate card, which carries every currency) Per-server licences, priced per edition by domain count. On a VPS: Web Admin $16.99/month (10 domains), Web Pro $29.99 (30 domains), Web Host $62.99 (unlimited domains).
+- Price: (read 2026-08-30 on plesk.com/pricing from a US exit; re-verified 2026-09-20 and, for the euro figures, 2026-11-11 from the Netherlands against the page's own PleskPricing rate card, which carries every currency; the US-dollar table re-read unchanged on 2026-12-27) Per-server licences, priced per edition by domain count. On a VPS: Web Admin $16.99/month (10 domains), Web Pro $29.99 (30 domains), Web Host $62.99…
 
 ## Prezi
 - Review: https://officesoftwaremarketplace.com/prezi-review.html
