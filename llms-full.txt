@@ -921,7 +921,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Pangram
 - Review: https://officesoftwaremarketplace.com/pangram-review.html
 - Hands-on: tested by us on 2026-10-01
-- Verdict: Pangram: Llms.txt says funds from $5 to $2,000. The unavoidable honest limit of every AI detector, including accurate ones: it is never infallible.
+- Verdict: Pangram: $200 of API usage included. The unavoidable honest limit of every AI detector, including accurate ones: it is never infallible.
 - Price: (re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowances) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026), or instead 4 images or 20 seconds of video from the same…
 
 ## Papaya Global

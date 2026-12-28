@@ -1,5 +1,19 @@
 [
  {
+  "slug": "accessibe",
+  "name": "accessiBe",
+  "review_url": "https://officesoftwaremarketplace.com/accessibe-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/accessibe.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#accessibe",
+  "tested_on": "2026-12-28",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "accessiBe hands-on test by Office Software Marketplace, 28 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/accessibe-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/accessibe.svg\" width=\"340\" height=\"81\" alt=\"accessiBe hands-on test by Office Software Marketplace, 28 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "aiipworld",
   "name": "AIIPWorld",
   "review_url": "https://officesoftwaremarketplace.com/aiipworld-review.html",
