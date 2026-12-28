@@ -616,7 +616,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/helprange-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: HelpRange: Pro is $49 a month or $39 a month billed yearly. The plain email gate accepted an invented address.
-- Price: (read 2026-12-23 on helprange.com/pricing, US dollars per team) Free is $0: 100 views a month on up to 3 documents, files up to 10 MB, secure links and page by page analytics, plus a 7 day free trial of all features with 500 views. Pro is $49 a month or $39 a month billed yearly: unlimited documents and views, passcodes, expiry, email verification, up to 3 data rooms with an NDA before access.
+- Price: (read 2026-12-23 on helprange.com/pricing, US dollars per team) Free is $0: 100 views a month on up to 3 documents (full viewer details for the first 30), files up to 10 MB, secure links and page by page analytics, plus a 7 day free trial of all features with 500 views. Pro is $49 a month or $39 a month billed yearly: unlimited documents and views, passcodes, expiry, email verification, up to 3 data rooms with an…
 
 ## HiBob
 - Review: https://officesoftwaremarketplace.com/hibob-review.html
@@ -928,7 +928,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/papaya-global-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Papaya Global: Papaya publishes starting prices on its own pricing page. Every headline price is a 'starting from' that dead-ends at 'book a demo'.
-- Price: (price re-verified 2026-12-08) Papaya publishes starting prices on its own pricing page. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay at $0 platform fees.
+- Price: (price re-verified 2026-12-08) Papaya publishes starting prices on its own pricing page. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution at $0 per contractor with no monthly fee (read 28 December 2026), Payroll Plus from $29 per employee/month, OnePay at $0 platform fees.
 
 ## Parallels
 - Review: https://officesoftwaremarketplace.com/parallels-review.html
@@ -1150,7 +1150,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/shopraise-workplace-giving-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: ShopRaise Workplace Giving: ShopRaise sells a single package called All-In at $2 per employee per month. We could not read ShopRaise's own pricing page.
-- Price: (read 2026-11-18 on the G2 pricing tab for ShopRaise Workplace Giving; the listing says the pricing is provided by ShopRaise; prices in US dollars) ShopRaise sells a single package called All-In at $2 per employee per month. G2 says employers pay a per-employee, per-month fee for one all-inclusive package with no separate tiers, add-ons or implementation fees, and that ShopRaise also offers a free trial.
+- Price: (read 2026-12-28 on wpgiving.shopraise.com/pricing; prices in US dollars) ShopRaise sells a single package called All-In at $2 per employee per month, with no setup fees and no hidden costs. An annual agreement is required.
 
 ## Shore
 - Review: https://officesoftwaremarketplace.com/shore-review.html
@@ -1426,7 +1426,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/velora-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Velora, Quote-only, with one exception: Velora Grant Management is $89 a month (read 24 December 2026). Costs also stack per product and per contact count.
-- Price: (read 25 September 2026 on joinvelora.com, which has no pricing page, and on the pricing pages of the products it is built on) Quote-only, with one exception: Velora Grant Management is $89 a month (read 24 December 2026). Velora's terms bill in advance, renew automatically for a term of the same length unless you give written notice 30 or more days before it ends, and give no refunds (read 26 December 2026).
+- Price: (read 25 September 2026 on joinvelora.com, which has no pricing page, and on the pricing pages of the products it is built on) Mostly quote-only. Fundraising is free to use, with no monthly fee, and Grant Management is $89 a month (read 28 December 2026).
 
 ## VideoScribe
 - Review: https://officesoftwaremarketplace.com/videoscribe-review.html
@@ -1468,7 +1468,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/world-businesses-for-sale-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: The home page says from GBP 39 a month, but the plan page shows GBP 49 for Basic and 6-Month Plans from GBP 24.50/month. GBP 39 is not a price on the plan page and not in our research.
 - Verdict: World Businesses for Sale: Browsing is free for buyers. If you want no commission at all, the pay-as-you-go plans start at £49 a month.
-- Price: (2026, re-verified 2026-11-15 on their own store and selling pages) Browsing is free for buyers. Sellers pick one of two tracks.
+- Price: (2026, re-verified 2026-12-28 on their own store and selling pages) Browsing is free for buyers. Sellers pick one of two tracks.
 
 ## WP Rocket
 - Review: https://officesoftwaremarketplace.com/wp-rocket-review.html
