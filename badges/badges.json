@@ -237,6 +237,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/browse-ai-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/browse-ai.svg\" width=\"340\" height=\"115\" alt=\"Browse.ai hands-on test by Office Software Marketplace, 13 Nov 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "buddypunch",
+  "name": "BuddyPunch",
+  "review_url": "https://officesoftwaremarketplace.com/buddypunch-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/buddypunch.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#buddypunch",
+  "tested_on": "2026-10-29",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 2",
+   "1 confirmed · 1 not testable",
+   "Data export: file opened, re-import not tested"
+  ],
+  "alt": "BuddyPunch hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/buddypunch-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/buddypunch.svg\" width=\"340\" height=\"115\" alt=\"BuddyPunch hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
+ },
+ {
   "slug": "bugherd",
   "name": "BugHerd",
   "review_url": "https://officesoftwaremarketplace.com/bugherd-review.html",

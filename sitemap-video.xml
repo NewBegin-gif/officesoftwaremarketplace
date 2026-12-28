@@ -145,6 +145,16 @@ The most useful review on the page is the critical one. In April 2026 a merchant
     </video:video>
   </url>
   <url>
+    <loc>https://officesoftwaremarketplace.com/buddypunch-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9Gq4TKbs3y8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>BuddyPunch Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>That flat $19 base fee makes it pricey for very small teams: at three or four users the base fee dominates the bill, so it&#x27;s better value once you&#x27;re past a handful of employees. Two further limits come from Buddy Punch&#x27;s own documentation. The free administrator seat cannot clock its own time, so a working owner pays for a second login. And outbound webhooks do not yet cover punches or time cards, so a payroll or HR system that needs live punch events has to poll the API instead.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/9Gq4TKbs3y8</video:player_loc>
+    <video:publication_date>2026-07-26T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://officesoftwaremarketplace.com/bulkcertpdf-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/GL80Sj_DQgQ/hqdefault.jpg</video:thumbnail_loc>
@@ -169,7 +179,7 @@ The most useful review on the page is the critical one. In April 2026 a merchant
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/86DVrHi6_to/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Claude Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max or Ultra is a real $100 or $200 a month: you&#x27;re buying headroom, not extra features. It also doesn&#x27;t generate images, so if that&#x27;s your main need it&#x27;s the wrong tool, and it has fewer third-party plugins than ChatGPT.</video:description>
+      <video:description>The honest catch is usage limits: even on Pro you can hit a ceiling mid-session on a heavy day, and the step up to Max or Ultra is a real $100 or $200 a month: you&#x27;re buying mostly headroom, plus a monthly API credit of $100 on Max or $200 on Ultra (read 28 December 2026). It also doesn&#x27;t generate images, so if that&#x27;s your main need it&#x27;s the wrong tool, and it has fewer third-party plugins than ChatGPT.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/86DVrHi6_to</video:player_loc>
     <video:publication_date>2026-07-23T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -219,7 +229,7 @@ The most useful review on the page is the critical one. In April 2026 a merchant
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/83ka0Ff3q8I/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Descript Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>It&#x27;s per-editor pricing with two meters running underneath: media hours AND monthly AI credits. Heavy podcast or video volume burns through the caps fast, and the free tier watermarks 720p exports: model your real production hours before picking a tier. The API changes the arithmetic rather than escaping it. Their own API page states access is included for paying users at no additional cost, but the work it does draws from the same AI credits and media minutes, so automating a pipeline burns the caps faster, not slower. It also stops just short of the finish: the same page says direct media file exports are not supported yet, so the export step stays a manual one in the app. (read on their own API page, 2026-08-14)</video:description>
+      <video:description>It&#x27;s per-editor pricing with two meters running underneath: media hours AND monthly AI credits. Heavy podcast or video volume burns through the caps fast, and the free tier watermarks 720p exports: model your real production hours before picking a tier. The API changes the arithmetic rather than escaping it. Their own API page states access is included for paying users at no additional cost, but the work it does draws from the same AI credits and media minutes, so automating a pipeline burns the caps faster, not slower. It also stops just short of the finish: the same page says direct media file exports are not supported yet, so the export step stays a manual one there; its Zapier action does return a download URL after publishing (read 28 December 2026). (read on their own API page, 2026-08-14)</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/83ka0Ff3q8I</video:player_loc>
     <video:publication_date>2026-07-10T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -901,7 +911,7 @@ Their own pages lag their announcements, too, though less than they did. Passpac
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/ZZGSJuobS64/hqdefault.jpg</video:thumbnail_loc>
       <video:title>SignThis Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The standout feature, sender-required palm verification, needs the Very app on every signer&#x27;s phone, is included on the free plan for one document per account, and costs 60 cents per extra signature past the monthly allowance of palm-verified signatures on paid plans (read 25 December 2026), and we have not tested it. SignThis&#x27;s plans page of 19 December 2026 also says one document per account includes palm verification for up to 4 signers, while our free-plan test of 14 November 2026 was refused at Review and send; we could not confirm whether that allowance applies to free accounts. The product leaves out notarization, identity-document checks, contract lifecycle management and ready-made integrations.</video:description>
+      <video:description>The standout feature, sender-required palm verification, needs the Very app on every signer&#x27;s phone, is included on the free plan for one document per account, and costs 60 cents per extra signature with auto pay, or $10 for a pack of 10 (read 28 December 2026), past the monthly allowance of palm-verified signatures on paid plans (read 25 December 2026), and we have not tested it. SignThis&#x27;s plans page of 19 December 2026 also says one document per account includes palm verification for up to 4 signers, while our free-plan test of 14 November 2026 was refused at Review and send; we could not confirm whether that allowance applies to free accounts. The product leaves out notarization, identity-document checks, contract lifecycle management and ready-made integrations.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/ZZGSJuobS64</video:player_loc>
     <video:publication_date>2026-12-10T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1194,7 +1204,7 @@ The one critical review is a warning about putting a script in front of your sto
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/MN8N3QhK2Eg/hqdefault.jpg</video:thumbnail_loc>
       <video:title>xTiles Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The free plan keeps only the current and the previous week of planner history open (the pricing page says two weeks; in our test on 21 October 2026 everything older was greyed out behind Plus) and caps uploads at 5MB, so a daily planner user who needs older weeks will need Plus. Pro&#x27;s headline is AI control of your workspace, but several of its AI permissions, including editing structure and access rights, are still marked soon. Refund windows are short on monthly plans, 72 hours, and discounted plans are not refundable at all. Only annual Plus can be upgraded to Pro with a credit for what you paid. Prices are per user and VAT may apply. The user count on the site is xTiles&#x27; own claim. Our team tested the free plan on 21 October 2026; the findings are further down this page.</video:description>
+      <video:description>The free plan keeps only the current and the previous week of planner history open (the pricing page says two weeks; in our test on 21 October 2026 everything older was greyed out behind Plus) and caps uploads at 5MB, so a daily planner user who needs older weeks will need Plus. Pro&#x27;s headline is AI control of your workspace, but several of its AI permissions, including editing structure and access rights, are still marked soon. Refund windows are short on monthly plans, 72 hours, and discounted plans are not refundable at all. xTiles disagrees with itself: the pricing FAQ limits the credited upgrade to annual Plus, the help article says any Plus subscriber gets the remaining value subtracted. Prices are per user and VAT may apply. The user count on the site is xTiles&#x27; own claim. Our team tested the free plan on 21 October 2026; the findings are further down this page.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/MN8N3QhK2Eg</video:player_loc>
     <video:publication_date>2026-12-21T00:00:00+00:00</video:publication_date>
     </video:video>
