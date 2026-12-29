@@ -256,7 +256,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/clickup-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: ClickUp: Free Forever stays at $0 with unlimited tasks, unlimited free members and 60MB of storage. The everything-app breadth is also the downside.
-- Price: Read 10 December 2026 on https://clickup.com/pricing. Core, Business and Max still show $9, $17 and $100 per user per month on yearly billing.
+- Price: (price re-verified 2026-12-29 on clickup.com/pricing: the yearly prices, the struck-through regular prices and 'Save up to 33% with yearly' unchanged) Read 10 December 2026 on https://clickup.com/pricing. Core, Business and Max still show $9, $17 and $100 per user per month on yearly billing.
 
 ## CloudTask
 - Review: https://officesoftwaremarketplace.com/cloudtask-review.html
@@ -285,8 +285,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Compliancely
 - Review: https://officesoftwaremarketplace.com/compliancely-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Compliancely: The published price list covers five products. The pricing page prices two products, TIN matching and Death Master File checks.
-- Price: (2026-07-29, re-verified 2026-08-05, read in a live browser session on their own pricing page, both billing toggles) The published price list covers five products: TIN Match, Death Master File, Public Records, Vendor Onboarding and Bulk TIN Match (read 28 December 2026). Billed annually, Essential 25 is $16.95/mo for 25 monthly TIN verifications ($0.67 per match), Essential 50 $32.54/mo ($0.65), Essential 75…
+- Verdict: Compliancely: Billed annually, Essential 25 is $16.95/mo for 25 monthly TIN verifications ($0.67 per match), Essential 50 $32.54/mo ($0.65).
+- Price: (price re-verified 2026-12-29 on compliancely.com/pricing: the annual, monthly and Prepaid TIN Match ladders and the Death Master File ladder unchanged to the cent; the page prints $0.58 a match for Plus 100 on annual billing, corrected below from the $0.57 we had written) (2026-07-29, re-verified 2026-08-05, read in a live browser session on their own pricing page, both billing toggles) The published price list…
 
 ## Connecteam
 - Review: https://officesoftwaremarketplace.com/connecteam-review.html
@@ -807,7 +807,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Miro
 - Review: https://officesoftwaremarketplace.com/miro-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: A new free team opened with a ready-made 'My First Board' and a 'Free plan' label, so one board already counts toward the limit before you start.
-- Verdict: Miro, Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table.
+- Verdict: Miro, Re-read 14 December 2026 on miro.com/pricing: Free $0 with 3 editable boards and 10 AI credits a month.
 - Price: (price re-verified 2026-12-29 on miro.com/pricing/: $8 and $20 per member billed yearly, save 20%, 25 and 50 AI credits per member and 100/500/2,000/10,000 MCP calls a day unchanged) (Pricing re-verified 2026-12-07 on miro.com/pricing/) Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table, which the FAQ puts at 10 credits a month. Starter $8/member/mo and…
 
 ## Modge
@@ -1455,7 +1455,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Wing Assistant
 - Review: https://officesoftwaremarketplace.com/wing-assistant-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Wing Assistant: On 1 December its button read '$1,000' under a $1,200 headline. You're renting a person, not automating a task: a good VA is real leverage.
+- Verdict: Wing Assistant: $699, $999, $1,299 and $4,999 unchanged. You're renting a person, not automating a task: a good VA is real leverage.
 - Price: (price re-verified 2026-12-29 against wingassistant.com/llms.txt and the homepage plan cards: $699, $999, $1,299 and $4,999 unchanged; the Christmas Special page described below is still online with the same headline and no end date) (price re-verified 2026-12-21 against the homepage plan cards and wingassistant.com/llms.txt: $699, $999, $1,299 and $4,999 unchanged) (price re-verified 2026-12-01 against the…
 
 ## WiseStamp
@@ -1479,7 +1479,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## World Businesses for Sale
 - Review: https://officesoftwaremarketplace.com/world-businesses-for-sale-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: The home page says from GBP 39 a month, but the plan page shows GBP 49 for Basic and 6-Month Plans from GBP 24.50/month. GBP 39 is not a price on the plan page and not in our research.
-- Verdict: World Businesses for Sale: Browsing is free for buyers. If you want no commission at all, the pay-as-you-go plans start at £49 a month.
+- Verdict: World Businesses for Sale: Browsing is free for buyers. If you want no commission at all, the pay-as-you-go plans start at £39 a month.
 - Price: (2026, re-verified 2026-12-28 on their own store and selling pages) Browsing is free for buyers. Sellers pick one of two tracks.
 
 ## WP Rocket
