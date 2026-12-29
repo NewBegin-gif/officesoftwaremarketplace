@@ -807,8 +807,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Miro
 - Review: https://officesoftwaremarketplace.com/miro-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: A new free team opened with a ready-made 'My First Board' and a 'Free plan' label, so one board already counts toward the limit before you start.
-- Verdict: Miro, Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table.
-- Price: (Pricing re-verified 2026-12-07 on miro.com/pricing/) Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table, which the FAQ puts at 10 credits a month. Starter $8/member/mo and Business $20/member/mo, both billed yearly; Enterprise custom priced from 30 members.
+- Verdict: Miro, Re-read 14 December 2026 on miro.com/pricing: Free $0 with 3 editable boards and 10 AI credits a month.
+- Price: (price re-verified 2026-12-29 on miro.com/pricing/: $8 and $20 per member billed yearly, save 20%, 25 and 50 AI credits per member and 100/500/2,000/10,000 MCP calls a day unchanged) (Pricing re-verified 2026-12-07 on miro.com/pricing/) Free plan: 3 editable boards workspace-wide, unlimited members, AI shown as a limited trial in the plan table, which the FAQ puts at 10 credits a month. Starter $8/member/mo and…
 
 ## Modge
 - Review: https://officesoftwaremarketplace.com/modge-review.html
@@ -1114,7 +1114,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/sendcloud-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Sendcloud, (2026) Re-read 14 December 2026 on sendcloud.com/pricing: Free €0 up to 20 parcels a month; Lite €28.
-- Price: (price re-verified 2026-12-21 against the vendor's own pricing page, read from our EU server; earlier readings 2026-12-14, 2026-11-23, 2026-11-17, 2026-09-22 from a Dutch exit and 31 Aug 2026; subscriptions, label fees, caps, users and integrations identical across all of them; several carrier rates moved between September and December, see below) Free plan €0/mo: up to 20 parcels a month, no courier contract, no…
+- Price: (price re-verified 2026-12-29 on sendcloud.com/pricing from our EU server: subscriptions, label fees, monthly caps, the €0.15 over-cap surcharge and user counts unchanged) (price re-verified 2026-12-21 against the vendor's own pricing page, read from our EU server; earlier readings 2026-12-14, 2026-11-23, 2026-11-17, 2026-09-22 from a Dutch exit and 31 Aug 2026; subscriptions, label fees, caps, users and…
 
 ## Sentaro
 - Review: https://officesoftwaremarketplace.com/sentaro-review.html
@@ -1455,8 +1455,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Wing Assistant
 - Review: https://officesoftwaremarketplace.com/wing-assistant-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Wing Assistant: On 1 December its button read '$1,000' under a $1,200 headline. You're renting a person, not automating a task: a good VA is real leverage.
-- Price: (price re-verified 2026-12-21 against the homepage plan cards and wingassistant.com/llms.txt: $699, $999, $1,299 and $4,999 unchanged) (price re-verified 2026-12-01 against the homepage plan cards and wingassistant.com/llms.txt: $699 part-time, $999 full-time, Executive Assistant $1,299 and Super Assistant $4,999 unchanged) (re-verified 2026-11-21 and 2026-11-24 against the homepage plan cards and…
+- Verdict: Wing Assistant: $699, $999, $1,299 and $4,999 unchanged. You're renting a person, not automating a task: a good VA is real leverage.
+- Price: (price re-verified 2026-12-29 against wingassistant.com/llms.txt and the homepage plan cards: $699, $999, $1,299 and $4,999 unchanged; the Christmas Special page described below is still online with the same headline and no end date) (price re-verified 2026-12-21 against the homepage plan cards and wingassistant.com/llms.txt: $699, $999, $1,299 and $4,999 unchanged) (price re-verified 2026-12-01 against the…
 
 ## WiseStamp
 - Review: https://officesoftwaremarketplace.com/wisestamp-review.html
