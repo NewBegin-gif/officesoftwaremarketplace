@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 275,
-  "flags": 454,
+  "flags": 470,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on officesoftwaremarketplace.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -17,7 +17,7 @@
    "entry_price": "$3.99",
    "entry_price_terms": "Individual · per month, regular rate billed annually",
    "pricing_status": "public",
-   "price_note": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. Personal plans Individual $3.99/mo and Families $5.99/mo on annual billing, or $4.99 and $7.99 month-to-month; the $2.99 and $4.49 shown on the cards are a 25% discount for the first 12 months, new customers only. No free tier; 14-day free trial (re-verified 2026-10-01 and 2026-11-21). On 21 November 2026 1password.com/pricing/personal and /pricing/business, rendered in a browser on both billing tabs, gave the same USD rates: Individual $3.99 ($2.99 first-year promotion, $4.99 monthly), Families $5.99 ($4.49, $7.99), Business $8.99 per user ($10.99 monthly). The Teams Starter Pack card is now shown per user, $2.49 billed yearly or $2.99 monthly with a 10-user minimum and a 20-user maximum, while the business FAQ on the same page still prices the pack at $24.95 a month on annual billing ($299.40 a year) and extra seats at $4.99. Ten seats at the card rate come to $24.90, so the two figures differ by 5 cents. Re-read 24 November 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user, the Teams Starter Pack card at $2.49 per user (10 to 20 users) and the FAQ still at $24.95 a month with extra seats at $4.99; unchanged. Re-read 30 November 2026 on the same two pages: every amount above is unchanged, including the Starter Pack card at $2.49 per user next to the FAQ's flat $24.95 and $4.99 extra seats. The site menu now heads the 25% discount for the first 12 months 'Holiday sale: Save 25%', and the pricing page gives no end date for it. The bare 1password.com/pricing address now opens the Enterprise page, where Unified Access and each of its products are sold only on quote. Re-read 8 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user, the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly and extra seats at $4.99; unchanged. Re-read 14 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user ($107.88 a year), the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly ($299.40 a year) and extra seats at $4.99; unchanged. Re-read 21 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months, the menu still headed 'Holiday sale: Save 25%'), Business $8.99 per user ($107.88 a year), the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly ($299.40 a year) and extra seats at $4.99; unchanged. The billing toggle now reads 'Yearly (Save up to 40%)'.",
+   "price_note": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. Personal plans Individual $3.99/mo and Families $5.99/mo on annual billing, or $4.99 and $7.99 month-to-month; the $2.99 and $4.49 shown on the cards are a 25% discount for the first 12 months, new customers only. No free tier; 14-day free trial (re-verified 2026-10-01 and 2026-11-21). On 21 November 2026 1password.com/pricing/personal and /pricing/business, rendered in a browser on both billing tabs, gave the same USD rates: Individual $3.99 ($2.99 first-year promotion, $4.99 monthly), Families $5.99 ($4.49, $7.99), Business $8.99 per user ($10.99 monthly). The Teams Starter Pack card is now shown per user, $2.49 billed yearly or $2.99 monthly with a 10-user minimum and a 20-user maximum, while the business FAQ on the same page still prices the pack at $24.95 a month on annual billing ($299.40 a year) and extra seats at $4.99. Ten seats at the card rate come to $24.90, so the two figures differ by 5 cents. Re-read 24 November 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user, the Teams Starter Pack card at $2.49 per user (10 to 20 users) and the FAQ still at $24.95 a month with extra seats at $4.99; unchanged. Re-read 30 November 2026 on the same two pages: every amount above is unchanged, including the Starter Pack card at $2.49 per user next to the FAQ's flat $24.95 and $4.99 extra seats. The site menu now heads the 25% discount for the first 12 months 'Holiday sale: Save 25%', and the pricing page gives no end date for it. The bare 1password.com/pricing address now opens the Enterprise page, where Unified Access and each of its products are sold only on quote. Re-read 8 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user, the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly and extra seats at $4.99; unchanged. Re-read 14 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user ($107.88 a year), the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly ($299.40 a year) and extra seats at $4.99; unchanged. Re-read 21 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months, the menu still headed 'Holiday sale: Save 25%'), Business $8.99 per user ($107.88 a year), the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly ($299.40 a year) and extra seats at $4.99; unchanged. The billing toggle now reads 'Yearly (Save up to 40%)'. Re-read 28 December 2026 on 1password.com/pricing/personal and /pricing/business: Individual $3.99 and Families $5.99 a month regular (promotion $2.99 and $4.49 for the first 12 months), Business $8.99 per user ($107.88 a year), the Teams Starter Pack card at $2.49 per user with 10 users required at $24.95 a month billed yearly ($299.40 a year) and extra seats at $4.99, and the toggle still 'Save up to 40%'; unchanged. The 'Holiday sale' menu heading was not in the page text we fetched that day, so whether the sale still runs is not confirmed; the cards still show the 25% first-year promotion.",
    "flags": [
     {
      "flag": "per_seat",
@@ -25,7 +25,7 @@
      "evidence_excerpt": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (b…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-21"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "annual_lock",
@@ -33,11 +33,11 @@
      "evidence_excerpt": "Teams Starter Pack about $24.95/mo flat for 10 members (billed annually, $29.95 month-to-month), with up to 10 further seats at $4.99 each per month on annual billing; Business about $8.99/user/mo (b…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-21"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-21",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": null
   },
   {
@@ -120,7 +120,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(2026-08-15, read on their own site) ADP shows no public pricing for RUN anywhere on its site, and we checked four places before saying so. /pricing returns a 404, and so does /pricing.md. The RUN product page offers only a “Get Pricing” button. And the dedicated package-comparison page lists all four tiers with “Get pricing” under each one and not a single figure. The tiers are Essential Payroll, Enhanced Payroll (adds ZipRecruiter, State Unemployment Insurance and garnishment payments), Complete Payroll & HR Plus (adds basic HR support) and HR Pro Payroll & HR (enhanced HR support and staff perks). A promotion was running when we read it: three months of free payroll, marked “Ends 8/27”, with terms behind an asterisk. Re-checked 11 October 2026 in a live browser: the package-comparison page still shows Get pricing under all four tiers and no figure. On 11 October 2026 the banner read 'Get 3 months FREE when you sign up for small business payroll. Ends 10/22.' That offer date has passed. On 12 November 2026 the package-comparison page shows a banner 'Switch your payroll & HR before November 26th and get up to 6 months FREE!*' and still no price figure. Its terms (adp.com/terms/3-month-offer-terms.aspx) said the sales order must be signed and payroll started by October 22, 2026 (read 11 October; the terms page now says November 26, 2026, read 12 November), processing must continue for three consecutive months at the original bundle, pay frequency and discount level, fees must be paid by direct debit, and the free months are credited to months 4, 5 and 6, not the first three. The offer is for new RUN clients with 1-49 employees in the continental U.S.; non-payroll services, pass-through costs, delivery and off-cycle fees are excluded. Re-read 20 November 2026: the package-comparison page shows the same banner and 'Get Pricing' under every tier with no figure, and the terms page still sets November 26, 2026 and describes three free months, so the banner's 'up to 6 months' is not explained there.",
+   "price_note": "(2026-08-15, read on their own site) ADP shows no public pricing for RUN anywhere on its site, and we checked four places before saying so. /pricing returns a 404, and so does /pricing.md. The RUN product page offers only a “Get Pricing” button. And the dedicated package-comparison page lists all four tiers with “Get pricing” under each one and not a single figure. The tiers are Essential Payroll, Enhanced Payroll (adds ZipRecruiter, State Unemployment Insurance and garnishment payments), Complete Payroll & HR Plus (adds basic HR support) and HR Pro Payroll & HR (enhanced HR support and staff perks). A promotion was running when we read it: three months of free payroll, marked “Ends 8/27”, with terms behind an asterisk. Re-checked 11 October 2026 in a live browser: the package-comparison page still shows Get pricing under all four tiers and no figure. On 11 October 2026 the banner read 'Get 3 months FREE when you sign up for small business payroll. Ends 10/22.' That offer date has passed. On 12 November 2026 the package-comparison page shows a banner 'Switch your payroll & HR before November 26th and get up to 6 months FREE!*' and still no price figure. Its terms (adp.com/terms/3-month-offer-terms.aspx) said the sales order must be signed and payroll started by October 22, 2026 (read 11 October; the terms page now says November 26, 2026, read 12 November), processing must continue for three consecutive months at the original bundle, pay frequency and discount level, fees must be paid by direct debit, and the free months are credited to months 4, 5 and 6, not the first three. The offer is for new RUN clients with 1-49 employees in the continental U.S.; non-payroll services, pass-through costs, delivery and off-cycle fees are excluded. Re-read 20 November 2026: the package-comparison page shows the same banner and 'Get Pricing' under every tier with no figure, and the terms page still sets November 26, 2026 and describes three free months, so the banner's 'up to 6 months' is not explained there. On 28 December 2026 the banner reads 'Switch your payroll & HR by January 21st and get up to 6 months FREE!' and separate six-month terms (adp.com/terms/6-month-offer-terms-sbs.aspx) credit the free months to months 4, 5, 6, 13, 14 and 15, for new clients with 5 to 49 employees.",
    "flags": [
     {
      "flag": "quote_only",
@@ -369,7 +369,16 @@
    "entry_price_terms": null,
    "pricing_status": "see_details",
    "price_note": "Free for households, and re-verified as such on 2026-08-17, on 2026-10-06 and again on 2026-10-09. Arbor has no pricing page at all — the URL 404s — and neither our July nor our August 2026 capture produced a figure. That is consistent with the model: Arbor is paid a referral fee by the winning electricity supplier, not by you. US-only: its own FAQ (read 6 October 2026) lists 12 states plus Washington DC (CT, DE, IL, MA, MD, ME, NH, NJ, NY, OH, PA and RI), and Texas is not on that list even though the site footer carries a Texas broker registration, so check your zip code before assuming coverage. It acts only on the supply portion of your bill. The delivery charges from your utility are untouched, so the saving applies to part of the bill rather than to all of it.",
-   "flags": [],
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "Free for households — Arbor is paid a referral fee by the winning electricity supplier, not by you",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-10-09"
+    }
+   ],
    "researched": "2026-07",
    "price_verified_at": "2026-10-09",
    "first_observed_at": null
@@ -923,7 +932,7 @@
    "entry_price": "$19",
    "entry_price_terms": "a month billed annually (12,000 credits/yr), or $48/mo billed monthly",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-11-27 on www.browse.ai/pricing with a plain fetch, with browse.ai/llms.txt, last updated 2026-11-17, read alongside it; first re-verified 2026-09-21) Credit-metered, prices in USD. Free is $0 with 50 credits a month, 2 domains and 3 team members. Personal is $19 a month billed annually ($228 a year, all credits upfront) for 12,000 credits a year, 10 domains and 3 team members. Professional is $69 a month billed annually ($828 a year) for 60,000 credits a year, 50 domains and 10 team members. Premium starts at $500 a month billed annually, with custom credits, unlimited domains and Browse AI's own data engineers building the robots; the page quotes Premium volume 'from $0.010 a credit'. The amounts are the same as on 21 September 2026, but the allowances moved: that day the page sold 5 websites on Personal and 10 on Professional. A domain includes its subdomains, so company.com/pricing, help.company.com and jobs.company.com count as one. Month to month, the page's own FAQ data gives Personal at $48 and Professional at $87; the monthly credit buckets sit behind a toggle this reading could not operate (on 21 September they were 2,000 and 5,000 credits a month). The FAQ says annual billing saves 20%, which it puts at $216 a year on Professional and $120 on Personal at the same volume. Our sum for Professional: $87 x 12 = $1,044 against $828, a $216 difference or 20.7%. The comparison table gives the plan cost per credit as $0.019 on Personal and $0.014 to $0.011 on Professional, and the credit range per plan as 12K to 24K a year on Personal and 60K to 360K on Professional. Credit top-ups cost more than plan credits: $0.024 a credit on Personal and $0.017 to $0.013 on Professional, sold on any paid plan, monthly or annual, 1,000 credits minimum (read 24 December 2026). Extra domains are $4 a month on Personal and $2.40 on Professional, paid annually. Setup and onboarding by Browse AI's team is from $399, on annual Professional and Premium plans only. Browse AI advertises a 60-day refund guarantee with conditions (refund policy, read 26 December 2026): renewals are refunded if no credits were used; a new annual plan within 30 days, or a new monthly plan within 14, only if it did not work and support could not fix it; top-ups are not refundable. Plan credits reset at the end of the billing cycle and do not roll over, but top-up credits do on a paid plan (read 24 December 2026); when they run out, robots pause rather than run up a bill; a plan change charges the new plan in full and starts a fresh billing period. Data retention is 90 days on the three self-serve plans and the maximum task run time is 60 minutes. Monitoring frequency differs by plan: hourly on Free, every 5 minutes on Personal and Professional, and every minute on Premium (read 24 December 2026). The FAQ adds that checks can run as rarely as monthly. On 21 September the page gave the same split for Free and paid plans. The older inconsistency in llms.txt, which listed Starter $49, Professional $149 and Team $399 plans, is gone: the file now names Free, Personal, Professional and Premium and says Starter and Team are out of date. The bigger in-plan credit buckets we read on 14 September 2026 (Personal 24,000 credits a year at $38/mo, Professional 120,000 at $129, 240,000 at $239 and 360,000 at $319) sit behind a selector this reading could not operate, so they stay dated 14 September and not re-checked; the FAQ's $120 saving on Personal matches the $38 tier ($48 x 12 = $576 against $38 x 12 = $456).",
+   "price_note": "(price re-verified 2026-11-27 on www.browse.ai/pricing with a plain fetch, with browse.ai/llms.txt, last updated 2026-11-17, read alongside it; first re-verified 2026-09-21) Credit-metered, prices in USD. Free is $0 with 50 credits a month, 2 domains and 3 team members. Personal is $19 a month billed annually ($228 a year, all credits upfront) for 12,000 credits a year, 10 domains and 3 team members. Professional is $69 a month billed annually ($828 a year) for 60,000 credits a year, 50 domains and 10 team members. Premium starts at $500 a month billed annually, with custom credits, unlimited domains and Browse AI's own data engineers building the robots; the page quotes Premium volume 'from $0.010 a credit'. The amounts are the same as on 21 September 2026, but the allowances moved: that day the page sold 5 websites on Personal and 10 on Professional. A domain includes its subdomains, so company.com/pricing, help.company.com and jobs.company.com count as one. Month to month, the page's own FAQ data gives Personal at $48 and Professional at $87; the monthly credit buckets sit behind a toggle this reading could not operate (on 21 September they were 2,000 and 5,000 credits a month). The FAQ says annual billing saves 20%, which it puts at $216 a year on Professional and $120 on Personal at the same volume. Our sum for Professional: $87 x 12 = $1,044 against $828, a $216 difference or 20.7%. The comparison table gives the plan cost per credit as $0.019 on Personal and $0.014 to $0.011 on Professional, and the credit range per plan as 12K to 24K a year on Personal and 60K to 360K on Professional. Credit top-ups cost more than plan credits. On annual plans they are $0.024 a credit on Personal and $0.017 to $0.013 on Professional; on monthly plans $0.030 and $0.022 to $0.017. The minimum is 1,000 credits (read 28 December 2026). Extra domains are $4 a month on Personal and $2.40 on Professional, paid annually. Setup and onboarding by Browse AI's team is from $399, on annual Professional and Premium plans only. Browse AI advertises a 60-day refund guarantee with conditions (refund policy, read 26 December 2026): renewals are refunded if no credits were used; a new annual plan within 30 days, or a new monthly plan within 14, only if it did not work and support could not fix it; top-ups are not refundable. Plan credits reset at the end of the billing cycle and do not roll over, but top-up credits do on a paid plan (read 24 December 2026); when they run out, robots pause rather than run up a bill; a plan change charges the new plan in full and starts a fresh billing period. Data retention is 90 days on the three self-serve plans and the maximum task run time is 60 minutes. Monitoring frequency differs by plan: hourly on Free, every 5 minutes on Personal and Professional, and every minute on Premium (read 24 December 2026). The FAQ adds that checks can run as rarely as monthly. On 21 September the page gave the same split for Free and paid plans. The older inconsistency in llms.txt, which listed Starter $49, Professional $149 and Team $399 plans, is gone: the file now names Free, Personal, Professional and Premium and says Starter and Team are out of date. The bigger in-plan credit buckets we read on 14 September 2026 (Personal 24,000 credits a year at $38/mo, Professional 120,000 at $129, 240,000 at $239 and 360,000 at $319) sit behind a selector this reading could not operate, so they stay dated 14 September and not re-checked; the FAQ's $120 saving on Personal matches the $38 tier ($48 x 12 = $576 against $38 x 12 = $456).",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1321,7 +1330,16 @@
    "entry_price_terms": null,
    "pricing_status": "see_details",
    "price_note": "(re-verified 2026-10-02 and again on 2026-10-06, read in their own help centre) Free for buyers. Clutch's help centre describes the Project Brief as the buyer's route in, and the article on sending one states that Clutch matches you with up to 5 service providers that best fit your project requirements (read 24 December 2026), with no fee named anywhere in that flow. Clutch is a B2B services marketplace — the providers being listed pay for visibility, the buyer does not, and the help centre says plainly that directory listings are sorted by sponsored providers and Clutch rank. A free provider profile covers the listing, client review collection, badges and widgets, contributed content, awards eligibility, up to 3 sharable case studies and a profile on sister-site The Manifest; Sponsorship, Featured Listings and Clutch Verified (previously Clutch+) are the paid upgrades on top.",
-   "flags": [],
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "Free for buyers — the providers being listed pay for visibility, the buyer does not",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-10-06"
+    }
+   ],
    "researched": "2026-07",
    "price_verified_at": "2026-10-06",
    "first_observed_at": "2026-10-02"
@@ -1414,7 +1432,7 @@
    "entry_price": "$12",
    "entry_price_terms": "a month, billed annually ($20 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 28 September and 30 November 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month. Pro: $20 a month billed monthly, or $12 a month billed annually ($144 a year), with unlimited Pro messages, 15 Deep reviews a month and '5x API & MCP usage', then '$0.05/credit for additional usage'. Deep: $65 monthly, or $45 a month billed annually ($540 a year), with 200 Deep reviews and '20x API & MCP usage' at the same $0.05 a credit beyond it. Students and faculty with a school email and US healthcare professionals with an NPI number can get up to 40% off. Team and Enterprise carry no amount on the page; the vendor's machine-readable pricing file puts Team at up to 200 seats with 50 Deep searches per seat and Enterprise on contract, and on 28 September it still gave Free 15 Pro messages where the rendered page said 10; re-read on 21 October 2026, that file has been aligned at 10 Pro messages and 3 Deep Searches a month, and it describes the student discount as 40% off for 12 months with a verified .edu or student email. The unit that matters is Deep reviews rather than seats. Correction: our earlier reading, which we could not confirm at the time, put Pro at about $15 a month or roughly $10 annually. The paid amounts are rendered in the browser from Stripe and could not be re-read on 21 October 2026 without one, so the dollar figures above dated from 28 September. Re-read 30 November 2026 in a rendered browser on both tabs: all four paid amounts are unchanged, and the annual tab now spells out the saving, 'Saving $96/yr' on Pro and 'Saving $240/yr' on Deep, which matches twelve monthly payments ($240 and $780) against the annual price. What changed is how API and MCP use is described: on 28 September the page gave Pro 500 uses with paid overage up to 1,000 and Deep 2,000 uses up to 10,000; on 30 November it gives Free 'API & MCP usage to try it out', Pro '5x' and Deep '20x' usage with no absolute count, and the MCP rate-limit table in llms-full.txt now gives only labels: Limited on Free, Expanded on Pro and Teams, and Maximum on Deep (read 25 December 2026). That file still gives the per-search paper cap: 300 on Free, Pro and Teams, 750 on Deep, 1,000 on Enterprise, with every 100 papers counted as one search.",
+   "price_note": "(re-verified 28 September and 30 November 2026 in a rendered browser, monthly and annual tabs) Free: $0 with limited usage. Pro: $20 a month billed monthly, or $12 a month billed annually ($144 a year), with expanded usage, then '$0.05/credit for additional usage'. Deep: $65 monthly, or $45 a month billed annually ($540 a year), with maximum usage at the same $0.05 a credit beyond it. The counts we listed in November (10 Pro messages on Free and 3, 15 or 200 Deep reviews) are gone: each plan has one shared monthly allowance without a published number (read 28 December 2026). Students and faculty with a school email and US healthcare professionals with an NPI number can get up to 40% off. Team and Enterprise carry no amount on the page; the vendor's machine-readable pricing file puts Team at up to 200 seats with 50 Deep searches per seat and Enterprise on contract, and on 28 September it still gave Free 15 Pro messages where the rendered page said 10; re-read on 21 October 2026, that file has been aligned at 10 Pro messages and 3 Deep Searches a month, and it describes the student discount as 40% off for 12 months with a verified .edu or student email. Correction: our earlier reading, which we could not confirm at the time, put Pro at about $15 a month or roughly $10 annually. The paid amounts are rendered in the browser from Stripe and could not be re-read on 21 October 2026 without one, so the dollar figures above dated from 28 September. Re-read 30 November 2026 in a rendered browser on both tabs: all four paid amounts are unchanged, and the annual tab now spells out the saving, 'Saving $96/yr' on Pro and 'Saving $240/yr' on Deep, which matches twelve monthly payments ($240 and $780) against the annual price. What changed is how API and MCP use is described: on 28 September the page gave Pro 500 uses with paid overage up to 1,000 and Deep 2,000 uses up to 10,000; on 30 November it gives Free 'API & MCP usage to try it out', Pro '5x' and Deep '20x' usage with no absolute count, and the MCP rate-limit table in llms-full.txt now gives only labels: Limited on Free, Expanded on Pro and Teams, and Maximum on Deep (read 25 December 2026). That file still gives the per-search paper cap: 300 on Free, Pro and Teams, 750 on Deep, 1,000 on Enterprise, with every 100 papers counted as one search.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1434,7 +1452,7 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 28 September and 30 November 2026 in a rendered browser, monthly and annual tabs) Free: $0, 10 Pro messages and up to 3 Deep reviews a month.",
+     "evidence": "(re-verified 28 September and 30 November 2026 in a rendered browser, monthly and annual tabs) Free: $0 with limited usage.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
@@ -1454,7 +1472,7 @@
    "entry_price": "$49",
    "entry_price_terms": "Basic · per month billed annually for the whole company with 1 user",
    "pricing_status": "public",
-   "price_note": "(re-verified 20 Nov 2026 on their own pricing page: annual and monthly prices unchanged since 11 Oct 2026, annual prices unchanged since 1 Aug 2026; the quarterly option recorded on 28 Aug 2026 has been replaced by monthly billing) Priced for the company rather than per seat, with unlimited projects on every tier, and annual plans open with 30 days free before the first bill; monthly plans are charged at sign-up. Annual: Basic $49/month ($588 a year, 1 user), Standard $105 ($1,264, 3 users), Plus $166 ($1,997, 8 users), Pro $221 ($2,654, 15 users), Unlimited $332 ($3,984, unlimited users). Monthly billing costs more for the same plans: Standard $139, Plus $199, Pro $279, Unlimited $399 a month; Basic is 'Available for Annual' only. The page's 'Save' figures match twelve monthly payments against the annual total: $404, $391, $694 and $804. Their own wording: the fee listed is the fee for the company as a whole. Card payments taken through the built-in Stripe integration are billed separately at 2.9% + $0.30 a transaction (3.9% + $0.30 for Amex, 1% + $0.30 capped at $10.00 for ACH).",
+   "price_note": "(plan prices re-read 28 Dec 2026 and unchanged; re-verified 20 Nov 2026 on their own pricing page: annual and monthly prices unchanged since 11 Oct 2026, annual prices unchanged since 1 Aug 2026; the quarterly option recorded on 28 Aug 2026 has been replaced by monthly billing) Priced for the company rather than per seat, with unlimited projects on every tier, and annual plans open with 30 days free before the first bill; monthly plans are charged at sign-up. Annual: Basic $49/month ($588 a year, 1 user), Standard $105 ($1,264, 3 users), Plus $166 ($1,997, 8 users), Pro $221 ($2,654, 15 users), Unlimited $332 ($3,984, unlimited users). Monthly billing costs more for the same plans: Standard $139, Plus $199, Pro $279, Unlimited $399 a month; Basic is 'Available for Annual' only. The page's 'Save' figures match twelve monthly payments against the annual total: $404, $391, $694 and $804. Their own wording: the fee listed is the fee for the company as a whole. The feature table (read 28 December 2026) puts scheduling, crew schedule, daily logs, time cards and QuickBooks Online on Plus and higher; Basic and Standard have a calendar and to-dos instead. Card payments taken through the built-in Stripe integration are billed separately at 2.9% + $0.30 a transaction (3.9% + $0.30 for Amex, 1% + $0.30 capped at $10.00 for ACH).",
    "flags": [
     {
      "flag": "annual_lock",
@@ -1462,11 +1480,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-20"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-20",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": null
   },
   {
@@ -1842,6 +1860,14 @@
     {
      "flag": "usage_metered",
      "evidence": "Cloud plans include message credits for supported model providers; once those run out you connect your own provider API key and pay that provider directly.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-29"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free Sandbox",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
@@ -2258,6 +2284,14 @@
      "flag": "annual_lock",
      "evidence": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently, with rates shown for annual billing (Visitors can also be billed monthly).",
      "evidence_excerpt": "(2026-08-29, read on their own pricing page and their platform page; re-read unchanged on 2026-10-04) Five products, each metered differently, with rates shown for annual billing (Visitors can also b…",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-28"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Visitors free, Premium $362 per location per month",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-11-28"
@@ -3135,8 +3169,17 @@
    "entry_price": "$49",
    "entry_price_terms": "per month ($39 yearly)",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-23 on helprange.com/pricing, US dollars per team) Free is $0: 100 views a month on up to 3 documents, files up to 10 MB, secure links and page by page analytics, plus a 7 day free trial of all features with 500 views. Pro is $49 a month or $39 a month billed yearly: unlimited documents and views, passcodes, expiry, email verification, up to 3 data rooms with an NDA before access. Deal is $87 a month or $69 billed yearly: unlimited data rooms, Q&A and request lists. Firm is $174 a month or $139 billed yearly: Deal plus a custom domain and single sign-on. The Deal Room Pass is $299 once for 90 days with no subscription. Prices are per team, not per user.",
-   "flags": [],
+   "price_note": "(read 2026-12-23 on helprange.com/pricing, US dollars per team) Free is $0: 100 views a month on up to 3 documents (full viewer details for the first 30), files up to 10 MB, secure links and page by page analytics, plus a 7 day free trial of all features with 500 views. Pro is $49 a month or $39 a month billed yearly: unlimited documents and views, passcodes, expiry, email verification, up to 3 data rooms with an NDA before access. Deal is $87 a month or $69 billed yearly ($835 a year): unlimited data rooms, Q&A and request lists. Firm is $174 a month or $139 billed yearly ($1,670 a year): Deal plus a custom domain and single sign-on. The Deal Room Pass is $299 once for 90 days with no subscription. Prices are per team, not per user.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "Free ($0, 100 views/mo (full viewer details for the first 30))",
+     "evidence_excerpt": null,
+     "source_url": "https://www.helprange.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-23"
+    }
+   ],
    "researched": "2026-07",
    "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-12-23"
@@ -3308,7 +3351,7 @@
    "entry_price": "$2.99",
    "entry_price_terms": "a month (48-month prepaid term, $143.52 upfront), renews at $10.99/mo",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99. Unlimited is $3.99 ($191.52, regular $911.52; unlimited websites, 50 GB NVMe, daily backups) renewing at $16.99. Cloud Startup is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99. The Business tier we listed in August is no longer on the page. VPS is a separate ladder on a 24-month term — KVM 1 at $6.49/mo (1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth) renewing at $11.99, then KVM 2 $8.99 renewing $14.99, KVM 4 $12.99 renewing $28.99 and KVM 8 $25.99 renewing $49.99. Every plan is paid upfront for the whole term, the monthly figure being the total divided by the months, and every plan is sold with a 30-day money-back guarantee whose conditions sit in the refund policy: the free domain is not refunded, and a VPS refund needs 180 days since your last one. Both the shared plans and the VPS plans include a free domain for one year; the shared plans' mailboxes are free for one year. On 29 November 2026, during the Black Friday sale, the same pages showed Premium at $1.99 a month ($95.52 for 48 months, list price $11.99), Unlimited at $2.79 ($133.92, list $18.99) and Cloud Startup unchanged at $7.99 ($383.52, list $27.99), all three still renewing at $10.99, $16.99 and $25.99. A countdown on the page showed about 14 hours left when we read it, so these are sale prices for a few more hours, not the new baseline. On VPS, KVM 1 stayed at $6.49 ($155.76 for 24 months) and KVM 4 and KVM 8 at $12.99 and $25.99, while KVM 2 read $8.79 ($210.96 for 24 months) where the October reading had $8.99; renewals $11.99, $14.99, $28.99 and $49.99 were unchanged.",
+   "price_note": "(re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99. Unlimited is $3.99 ($191.52, regular $911.52; unlimited websites, 50 GB NVMe, daily backups) renewing at $16.99. Pro, which we listed as Cloud Startup until November, is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99 (read 28 December 2026). The Business tier we listed in August is no longer on the page. VPS is a separate ladder on a 24-month term — KVM 1 at $6.49/mo (1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth) renewing at $11.99, then KVM 2 $8.99 renewing $14.99, KVM 4 $12.99 renewing $28.99 and KVM 8 $25.99 renewing $49.99. Every plan is paid upfront for the whole term, the monthly figure being the total divided by the months, and every plan is sold with a 30-day money-back guarantee whose conditions sit in the refund policy: the free domain is not refunded, and a VPS refund needs 180 days since your last one. Both the shared plans and the VPS plans include a free domain for one year; the shared plans' mailboxes are free for one year. On 29 November 2026, during the Black Friday sale, the same pages showed Premium at $1.99 a month ($95.52 for 48 months, list price $11.99), Unlimited at $2.79 ($133.92, list $18.99) and Cloud Startup unchanged at $7.99 ($383.52, list $27.99), all three still renewing at $10.99, $16.99 and $25.99. A countdown on the page showed about 14 hours left when we read it, so these are sale prices for a few more hours, not the new baseline. On VPS, KVM 1 stayed at $6.49 ($155.76 for 24 months) and KVM 4 and KVM 8 at $12.99 and $25.99, while KVM 2 read $8.79 ($210.96 for 24 months) where the October reading had $8.99; renewals $11.99, $14.99, $28.99 and $49.99 were unchanged.",
    "flags": [
     {
      "flag": "renewal_jump",
@@ -3416,6 +3459,14 @@
     {
      "flag": "annual_lock",
      "evidence": "IDrive Personal is $9.99/month for 5 TB, shown discounted to $6.99/month with annual billing (save 30%), scaling up to $99.99/month ($69.99 discounted) at 100 TB.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.idrive.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-27"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "IDrive Basic is free with 10 GB of storage and no card (idrive.com/pricing, read 28 December 2026).",
      "evidence_excerpt": null,
      "source_url": "https://www.idrive.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -3553,6 +3604,14 @@
      "flag": "usage_metered",
      "evidence": "Starter is $20 a seat a month on either billing (400 credits a seat a month, up to 5 seats), Plus $50 a seat annually or $60 monthly (2,000 credits, up to 10 seats) and Max $100 a seat annually or $150 monthly (5,000 credits, up to 20 seats; 8,000- and 10,000-credit sizes are offered (read 24 December 2026) but not priced in the served page).",
      "evidence_excerpt": "Starter is $20 a seat a month on either billing (400 credits a seat a month, up to 5 seats), Plus $50 a seat annually or $60 monthly (2,000 credits, up to 10 seats) and Max $100 a seat annually or $1…",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-09-24"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "The free plan covers the manual editor only; AI generation needs a paid plan (invideo.io, read 28 December 2026).",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-09-24"
@@ -3761,6 +3820,14 @@
      "flag": "annual_lock",
      "evidence": "Katana scopes your setup and quotes one price under a custom annual contract, which the FAQ says covers unlimited users, inventory, manufacturing, purchasing, traceability, warehouse management, the shop floor app, integrations, implementation, an implementation manager and a customer success manager, with no per-user charge.",
      "evidence_excerpt": "Katana scopes your setup and quotes one price under a custom annual contract, which the FAQ says covers unlimited users, inventory, manufacturing, purchasing, traceability, warehouse management, the …",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-24"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free up to 30 SKUs",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-12-24"
@@ -4258,7 +4325,7 @@
    "entry_price": "$9",
    "entry_price_terms": "per seat a month",
    "pricing_status": "public",
-   "price_note": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves euros with the same numerals on all three paid tiers and the AI-credit line with its equal 'special monthly discount' is unchanged; re-read 2026-10-21 from a Dutch connection, same euro numerals, the same 18% yearly saving and the same AI-credit lines; re-read 2026-10-23 with a plain fetch, again unchanged; re-read 2026-12-19 with a plain fetch from our server, which was served euros with the same numerals: €9, €12 and €19 per seat at 10 seats on yearly billing, totals of €90, €120 instead of €140 and €190 instead of €220, the same 18% yearly saving and the same AI-credit lines) Free covers two seats. Basic is $9 per seat a month, a total of $90; Standard is $12, a total of $120; Pro is $19, a total of $190. The page strikes through $140 and $220 next to those totals, but the difference is the price of the included AI credits, which a special monthly discount cancels for now. The seat price itself was not cut (checked again in euros on 27 December 2026). Enterprise is quoted. On 27 December 2026 the page showed the same per-seat figures, in euros, at 3 and at 10 seats; pick your own team size on the page before you budget. Yearly billing is marked as 18% off, and each paid tier carries its own monthly AI-credit allowance, shown on the pricing page as a separate line that a special monthly discount currently cancels out, with more credits available to buy (read 26 December 2026).",
+   "price_note": "(read 2026-08-26 on monday.com/pricing over a US connection, at their default of 10 seats on yearly billing; re-read 2026-09-29 in a rendered browser from a Dutch connection, where the page serves euros with the same numerals on all three paid tiers and the AI-credit line with its equal 'special monthly discount' is unchanged; re-read 2026-10-21 from a Dutch connection, same euro numerals, the same 18% yearly saving and the same AI-credit lines; re-read 2026-10-23 with a plain fetch, again unchanged; re-read 2026-12-19 with a plain fetch from our server, which was served euros with the same numerals: €9, €12 and €19 per seat at 10 seats on yearly billing, totals of €90, €120 instead of €140 and €190 instead of €220, the same 18% yearly saving and the same AI-credit lines) Free covers two seats. Basic is $9 per seat a month, a total of $90; Standard is $12, a total of $120; Pro is $19, a total of $190. The page strikes through $140 and $220 next to those totals, but the difference is the price of the included AI credits, which a special monthly discount cancels for now. The seat price itself was not cut (checked again in euros on 27 December 2026). Enterprise is quoted. You cannot buy an exact number of seats: the page offers 3, 5, 10, 15, 20, 25, 30, 40, 50, 100 or 200+ (read 28 December 2026), so a team of four pays for five seats, which is $45 a month on Basic with yearly billing. On 27 December 2026 the page showed the same per-seat figures, in euros, at 3 and at 10 seats; pick your own team size on the page before you budget. Yearly billing is marked as 18% off, and each paid tier carries its own monthly AI-credit allowance, shown on the pricing page as a separate line that a special monthly discount currently cancels out, with more credits available to buy (read 26 December 2026).",
    "flags": [
     {
      "flag": "per_seat",
@@ -4279,6 +4346,14 @@
     {
      "flag": "addons_extra",
      "evidence": "A sales team that wants the CRM is buying a second subscription on top of whatever Work Management costs, with a three-seat minimum of its own.",
+     "evidence_excerpt": null,
+     "source_url": "https://monday.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-19"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free (2 seats)",
      "evidence_excerpt": null,
      "source_url": "https://monday.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -4451,6 +4526,14 @@
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-11-27"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free (Business, up to 300 employees",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-27"
     }
    ],
    "researched": "2026-07",
@@ -4527,6 +4610,14 @@
     {
      "flag": "annual_lock",
      "evidence": "(read 29 November 2026 on ngram.com/pricing) Credit-based, three published tiers plus a quote-only Enterprise, with annual billing 20% off.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-29"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free (monthly credit allowance, no downloads)",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
@@ -4706,7 +4797,7 @@
    "entry_price": "$19.99",
    "entry_price_terms": "Essential · per month, billed monthly",
    "pricing_status": "public",
-   "price_note": "(2026-08-12, read on their own pricing page; re-verified 2026-08-26 and again 2026-09-05) Four tiers, billed monthly: Starter at 0$/month, Essential at 19.99$/month and Pro at 49.99$/month, printed as “49,99$” with a comma on the page itself. Enterprise is “Contact us for custom plan”, with no figure at all. In August 2026 a banner offered the first 30 days of the Enterprise plan free with a demo; it was gone on 19 December 2026. The Monthly / Yearly toggle advertised Yearly (-20%) on 12 Aug, was absent on 18 Aug, and has read Yearly (-17%) since 26 Aug. What it does not do is print an annual figure — with Yearly selected, every paid card still reads “billed monthly” at the monthly price, so the page offers 17% off and never says off what. Nouswise confirmed on 18 Aug that annual billing exists, so ask for the annual rate in writing before you commit to it. What you get per tier is capped rather than priced separately, and two rows moved between 26 Aug and 5 Sep: sources now run 100 on Starter (was 50) and 300 on Essential, 1,000 on Pro, unlimited only on Enterprise (read 25 December 2026); and audio recap now runs 5 / 20 / 120 per day plus unlimited on Enterprise, so the old anomaly where Essential's ceiling sat above Pro's is gone. File size runs 100 MB / 300 MB / 2 GB / unlimited. Video recap and discover sources carry a tick on all four tiers. Reports, flashcards, quizzes, mind maps, deep research, data tables, infographics and slide decks run 8 / 25 / 120 per day, unlimited on Enterprise, under a footnote reading “Limits are accumulative”. Projects are unlimited everywhere. Three capabilities are not metered but switched off lower down: MCP tools, web search and the shared workspace carry a cross on Starter and Essential and appear from Pro up. Six more are Enterprise-only — dashboard and analytics, knowledge gap analysis, access management, custom data sources, connectors and enterprise data security carry a cross on Starter, Essential and Pro alike. Customer support is Discord on Starter, Discord + email on both Essential and Pro, and an SLA on Enterprise. Workflow customization reads Limited on all three paid-visible tiers and Custom on Enterprise. Read the caps before the price: on the individual tiers the source limit and the per-day ceilings, not the monthly fee, decide whether this fits. Re-verified 12 October 2026 on nouswise.com/pricing: Starter 0$, Essential 19.99$ and Pro 49.99$ a month (the Pro card still prints both '49.99$' and '49,99$'), Enterprise 'Contact us for custom plan', the Yearly (-17%) toggle still without an annual figure, and the plan-comparison caps unchanged. The homepage source read the same day still carries $10.00 for Essential and $40.00 for Professional. Re-read 19 December 2026 on nouswise.com/pricing (rendered in a browser): Starter 0$, Essential 19.99$ and Pro 49.99$ a month, billed monthly, are unchanged and the Yearly (-17%) toggle is still there (we did not switch it this time). Three things changed. Pro now carries a cap of 1,000 sources, with unlimited sources only on Enterprise. The page now says 'First paid plan includes a 7-day refund window. Cancel anytime.' Enterprise reads 'Contact us for custom pricing and billing terms' and the 30-day Enterprise trial banner was not on the page. Deep research is listed again among the per-day activity rows, at 8 on Starter, 25 on Essential and 120 on Pro, and the rendered page shows no Enterprise figure for it (read 24 December 2026). The rendered text does not show the ticks and crosses, so the feature switches (MCP tools, web search, workspace and the Enterprise-only rows) were not re-read this time.",
+   "price_note": "(2026-08-12, read on their own pricing page; re-verified 2026-08-26 and again 2026-09-05) Four tiers, billed monthly: Starter at 0$/month, Essential at 19.99$/month and Pro at 49.99$/month, printed as “49,99$” with a comma on the page itself. Enterprise is “Contact us for custom plan”, with no figure at all. In August 2026 a banner offered the first 30 days of the Enterprise plan free with a demo; it was gone on 19 December 2026. The Monthly / Yearly toggle advertised Yearly (-20%) on 12 Aug, was absent on 18 Aug, and has read Yearly (-17%) since 26 Aug. What it does not do is print an annual figure — with Yearly selected, every paid card still reads “billed monthly” at the monthly price, so the page offers 17% off and never says off what. Nouswise confirmed on 18 Aug that annual billing exists, so ask for the annual rate in writing before you commit to it. What you get per tier is capped rather than priced separately, and two rows moved between 26 Aug and 5 Sep: sources now run 100 on Starter (was 50) and 300 on Essential, 1,000 on Pro and unlimited on Enterprise (the narrow view of the page says unlimited on Pro too, read 28 December 2026); and audio recap now runs 5 / 20 / 120 per day plus unlimited on Enterprise, so the old anomaly where Essential's ceiling sat above Pro's is gone. File size runs 100 MB / 300 MB / 2 GB / unlimited. Video recap and discover sources carry a tick on all four tiers. Reports, flashcards, quizzes, mind maps, deep research, data tables, infographics and slide decks run 8 / 25 / 120 per day, unlimited on Enterprise, under a footnote reading “Limits are accumulative”. Projects are unlimited everywhere. Three capabilities are not metered but switched off lower down: MCP tools, web search and the shared workspace carry a cross on Starter and Essential and appear from Pro up. Six more are Enterprise-only — dashboard and analytics, knowledge gap analysis, access management, custom data sources, connectors and enterprise data security carry a cross on Starter, Essential and Pro alike. Customer support is Discord on Starter, Discord + email on both Essential and Pro, and an SLA on Enterprise. Workflow customization reads Limited on all three paid-visible tiers and Custom on Enterprise. Read the caps before the price: on the individual tiers the source limit and the per-day ceilings, not the monthly fee, decide whether this fits. Re-verified 12 October 2026 on nouswise.com/pricing: Starter 0$, Essential 19.99$ and Pro 49.99$ a month (the Pro card still prints both '49.99$' and '49,99$'), Enterprise 'Contact us for custom plan', the Yearly (-17%) toggle still without an annual figure, and the plan-comparison caps unchanged. The homepage source read the same day still carries $10.00 for Essential and $40.00 for Professional. Re-read 19 December 2026 on nouswise.com/pricing (rendered in a browser): Starter 0$, Essential 19.99$ and Pro 49.99$ a month, billed monthly, are unchanged and the Yearly (-17%) toggle is still there (we did not switch it this time). Three things changed. Pro now carries a cap of 1,000 sources, with unlimited sources only on Enterprise. The page now says 'First paid plan includes a 7-day refund window. Cancel anytime.' Enterprise reads 'Contact us for custom pricing and billing terms' and the 30-day Enterprise trial banner was not on the page. Deep research is listed again among the per-day activity rows, at 8 on Starter, 25 on Essential and 120 on Pro, and the rendered page shows no Enterprise figure for it (read 24 December 2026). The rendered text does not show the ticks and crosses, so the feature switches (MCP tools, web search, workspace and the Enterprise-only rows) were not re-read this time.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -4736,6 +4827,14 @@
      "flag": "per_seat",
      "evidence": "Core is $3.99 a month, or $3.25 a month billed yearly ($39 a year): automated monthly removals from 390+ sites (160+ without enabling Expanded Reach, read 25 December 2026), for at most one name and one city and state per user, fully automated with no human Privacy Agent.",
      "evidence_excerpt": "Core is $3.99 a month, or $3.25 a month billed yearly ($39 a year): automated monthly removals from 390+ sites (160+ without enabling Expanded Reach, read 25 December 2026), for at most one name and …",
+     "source_url": "https://www.optery.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-27"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free Basic (self-service)",
+     "evidence_excerpt": null,
      "source_url": "https://www.optery.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-12-27"
@@ -4906,12 +5005,12 @@
    "entry_price": "$499",
    "entry_price_terms": "Employer of Record · per employee per month, and a published 'starting from' floor under…",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-08) Papaya publishes starting prices on its own pricing page. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay at $0 platform fees. Workforce OS and Contingent OS carry no figure — quote only. The same amounts appeared in our September and October 2026 readings. Each listed rate is a starting price. Papaya asks you to request a quote.",
+   "price_note": "(price re-verified 2026-12-08) Papaya publishes starting prices on its own pricing page. EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution at $0 per contractor with no monthly fee (read 28 December 2026), Payroll Plus from $29 per employee/month, OnePay at $0 platform fees. Workforce OS and Contingent OS carry no figure — quote only. The same amounts appeared in our September and October 2026 readings. Each listed rate is a starting price. Papaya asks you to request a quote.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay at $0 platform fees.",
-     "evidence_excerpt": "EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution from $5 per contractor/month, Payroll Plus from $29 per employee/month, OnePay a…",
+     "evidence": "EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution at $0 per contractor with no monthly fee (read 28 December 2026), Payroll Plus from $29 per employee/month, OnePay at $0 platform fees.",
+     "evidence_excerpt": "EOR from $499 per employee/month, Contractor of Record from $199 per contractor/month, the lighter Contractor solution at $0 per contractor with no monthly fee (read 28 December 2026), Payroll Plus f…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-12-08"
@@ -5045,6 +5144,14 @@
      "flag": "annual_lock",
      "evidence": "For teams, Business is €9.99 per user a month with 1 TB per user (€7.99 on annual billing, read 24 December 2026) and Business Pro €14.98 per user a month with 2 TB per user (€44.94 a month for 3 users, marked down from €59.94, for new accounts only), both with a minimum of 3 users and pCloud Encryption included; Business has a 30-day free trial.",
      "evidence_excerpt": "For teams, Business is €9.99 per user a month with 1 TB per user (€7.99 on annual billing, read 24 December 2026) and Business Pro €14.98 per user a month with 2 TB per user (€44.94 a month for 3 use…",
+     "source_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-20"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free 2 GB (up to 10 GB)",
+     "evidence_excerpt": null,
      "source_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-12-20"
@@ -5238,7 +5345,7 @@
    "entry_price": "€6.50",
    "entry_price_terms": "a month, billed annually (read 25 November 2026)",
    "pricing_status": "public",
-   "price_note": "Prezi has a free plan called Basic. The paid Individual plans are Standard €6.50, Plus €19 and Premium €32 a month, all billed annually, as read on prezi.com/pricing on 25 November 2026. On 28 September 2026 we opened every section of the comparison table on prezi.com/gts/pricing from a Netherlands exit. The paid plans were on the Individual tab. Basic had its own tab, next to Plus. Every paid plan on the page requires annual billing: there is no monthly-billing switch and no monthly-billed price, and the page advertises a 14-day free trial. Basic lets you make up to 5 projects that anyone can see, with 500 Prezi AI credits, and has no PDF export or PowerPoint converter. The comparison table is where the gates actually are: Prezi AI is 500 credits on Standard, with no period given, and unlimited above it. Its presentation exports, Export to PDF and portable presentations, start at Plus, as do video download and downloading as files in the Videos and Infographics sections; Standard is ticked on none of them, nor on presentation recording, smart branding, presenter view, voice-over or live remote presenting. On the Individual tab, presentation analytics and priority technical support are Premium only, as are five infographic rows: SQL connectors, iFrame import integrations, callouts, page linking and custom map import. The table has no PowerPoint-export row, and Prezi's help-centre article on downloading a presentation as PowerPoint names no plan either; the PowerPoint converter the table ticks on all three paid tiers, including Standard, is an import tool, even though the Plus card advertises PowerPoint import as a Plus benefit. The Business tab lists Plus €15 a month, Premium €25 a month and Teams €39 a month per user, all billed annually, and a Students & Educators tab has its own EDU plans that need a valid school email address. When we signed up on 28 September 2026, Prezi's plan screen offered Plus €15, Premium €25 and Teams €39 a month (billed annually) with a trial, and an option to continue with Basic, but not Standard: the same lineup as the Business tab at the time.",
+   "price_note": "Prezi has a free plan called Basic. The paid Individual plans are Standard €6.50, Plus €19 and Premium €32 a month, all billed annually, as read on prezi.com/pricing on 25 November 2026. On 28 September 2026 we opened every section of the comparison table on prezi.com/gts/pricing from a Netherlands exit. The paid plans were on the Individual tab. Basic had its own tab, next to Plus. Every paid plan on the page requires annual billing: there is no monthly-billing switch and no monthly-billed price, and the page advertises a 14-day free trial. Basic lets you make up to 5 projects that anyone can see, with 500 Prezi AI credits, and has no PDF export or PowerPoint converter. The comparison table is where the gates actually are: Prezi AI is 500 credits on Standard, with no period given, and unlimited above it. Its presentation exports, Export to PDF and portable presentations, start at Plus, as do video download and downloading as files in the Videos and Infographics sections; Standard is ticked on none of them, nor on presentation recording, smart branding, presenter view, voice-over or live remote presenting. On the Individual tab, presentation analytics and priority technical support are Premium only, as are five infographic rows: SQL connectors, iFrame import integrations, callouts, page linking and custom map import. The table has no PowerPoint-export row, and Prezi's help-centre article on downloading a presentation as PowerPoint names no plan either; the PowerPoint converter the table ticks on all three paid tiers, including Standard, is an import tool, even though the Plus card advertises PowerPoint import as a Plus benefit. The Business tab lists Plus €19 a month, Premium €32 a month and Teams €49 a month per user, all billed annually (read 28 December 2026), and a Students & Educators tab has its own EDU plans that need a valid school email address. When we signed up on 28 September 2026, Prezi's plan screen offered Plus €15, Premium €25 and Teams €39 a month (billed annually) with a trial, and an option to continue with Basic, but not Standard: the same lineup as the Business tab at the time.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -5398,11 +5505,11 @@
    "entry_price": "$320",
    "entry_price_terms": "Basic · per YEAR (1,200 SAR at the 3.75 peg) for 1 user and 1 location",
    "pricing_status": "public",
-   "price_note": "(prices read 2026-08-18 in-browser on app.qoyod.com/home/select_plan_en; the marketing site returns 403 to plain fetches) Billed in Saudi riyal, which is pegged to the dollar at 3.75, so the conversion is exact rather than approximate. Annual pricing runs four tiers. Basic is 1,200 SAR (~$320) for 1 user and 1 location, covering ZATCA Phase 1, invoices, payments and credit notes. Pro is 1,800 SAR (~$480) for 3 users and 3 locations, adding ZATCA Phase 2, quotations and the full procurement cycle. Advanced is 2,211 SAR (~$590) for 5 users and 5 locations, adding fixed-asset management, depreciation and accounting dimensions; that price is shown struck through from 3,300 SAR (~$880) under a “33% off for a 3-year term” banner. Enterprise is quote-only, with unlimited users, custom API integrations and a dedicated account manager. A free trial is offered, and the monthly toggle costs more — the site advertises “save up to 20%” on annual. Add-ons are priced per year on top: payroll 120 SAR per active employee (~$32), POS 600 SAR per user (~$160), extra system users 240 SAR each (~$64) and extra locations 480 SAR each (~$128). (Re-verified 2026-09-18 on app.qoyod.com/home/select_plan, where the _en path then redirected to the Arabic view, and again on 2026-10-05, when the _en path served the English page: every tier and add-on unchanged, and the page names the trial as 14 days with no credit card required. Note for the next reader that the page renders the riyal sign as a glyph font rather than text, so copied text shows bare numbers -- read the currency from the markup, because mistaking these for dollars is a factor of 3.75.)",
+   "price_note": "(prices read 2026-08-18 in-browser on app.qoyod.com/home/select_plan_en; the marketing site returns 403 to plain fetches) Billed in Saudi riyal, which is pegged to the dollar at 3.75, so the conversion is exact rather than approximate. Annual pricing runs four tiers. Basic is 1,200 SAR (~$320) for 1 user and 1 location, covering ZATCA Phase 1, invoices, payments and credit notes. Pro is 1,800 SAR (~$480) for 3 users and 3 locations, adding ZATCA Phase 2, quotations and the full procurement cycle. Advanced is 2,211 SAR (~$590) for 5 users and 5 locations, adding fixed-asset management, depreciation and accounting dimensions; that price is shown struck through from 3,300 SAR (~$880) under a “33% off for a 3-year term” banner. Enterprise is quote-only, with unlimited users, custom API integrations and a dedicated account manager. A free trial is offered, and the monthly toggle costs more — the site advertises “save up to 20%” on annual. Add-ons are priced per year on top: POS 600 SAR per user (~$160), extra system users 240 SAR each (~$64) and extra locations 480 SAR each (~$128). Payroll is no longer listed as an add-on (read 28 December 2026). (Re-verified 2026-09-18 on app.qoyod.com/home/select_plan, where the _en path then redirected to the Arabic view, and again on 2026-10-05, when the _en path served the English page: every tier and add-on unchanged, and the page names the trial as 14 days with no credit card required. Note for the next reader that the page renders the riyal sign as a glyph font rather than text, so copied text shows bare numbers -- read the currency from the markup, because mistaking these for dollars is a factor of 3.75.)",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "Add-ons are priced per year on top: payroll 120 SAR per active employee (~$32), POS 600 SAR per user (~$160), extra system users 240 SAR each (~$64) and extra locations 480 SAR each (~$128).",
+     "evidence": "Add-ons are priced per year on top: POS 600 SAR per user (~$160), extra system users 240 SAR each (~$64) and extra locations 480 SAR each (~$128).",
      "evidence_excerpt": null,
      "source_url": "https://app.qoyod.com/home/select_plan_en",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -5410,7 +5517,7 @@
     },
     {
      "flag": "addons_extra",
-     "evidence": "Add-ons are priced per year on top: payroll 120 SAR per active employee (~$32), POS 600 SAR per user (~$160), extra system users 240 SAR each (~$64) and extra locations 480 SAR each (~$128).",
+     "evidence": "Add-ons are priced per year on top: POS 600 SAR per user (~$160), extra system users 240 SAR each (~$64) and extra locations 480 SAR each (~$128).",
      "evidence_excerpt": null,
      "source_url": "https://app.qoyod.com/home/select_plan_en",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -5948,28 +6055,20 @@
    "entry_price": "$2",
    "entry_price_terms": "per employee per month",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-18 on the G2 pricing tab for ShopRaise Workplace Giving; the listing says the pricing is provided by ShopRaise; prices in US dollars) ShopRaise sells a single package called All-In at $2 per employee per month. G2 says employers pay a per-employee, per-month fee for one all-inclusive package with no separate tiers, add-ons or implementation fees, and that ShopRaise also offers a free trial. G2 also says ShopRaise does not require a company-funded rewards or donation budget, and that final cost negotiations must be conducted with the seller. ShopRaise's own site (wpgiving.shopraise.com) returned a country block from Amazon CloudFront when we tried it, so we could not check the figure on the vendor's own pricing page.",
+   "price_note": "(read 2026-12-28 on wpgiving.shopraise.com/pricing; prices in US dollars) ShopRaise sells a single package called All-In at $2 per employee per month, with no setup fees and no hidden costs. An annual agreement is required. Employers with 2,000 or more staff can ask for volume pricing. G2 (read 18 November 2026) also lists a free trial; the pricing page does not mention one.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(read 2026-11-18 on the G2 pricing tab for ShopRaise Workplace Giving; the listing says the pricing is provided by ShopRaise; prices in US dollars) ShopRaise sells a single package called All-In at $2 per employee per month.",
-     "evidence_excerpt": "(read 2026-11-18 on the G2 pricing tab for ShopRaise Workplace Giving; the listing says the pricing is provided by ShopRaise; prices in US dollars) ShopRaise sells a single package called All-In at $…",
-     "source_url": "https://www.g2.com/products/shopraise-workplace-giving/pricing",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
-    },
-    {
-     "flag": "addons_extra",
-     "evidence": "G2 says employers pay a per-employee, per-month fee for one all-inclusive package with no separate tiers, add-ons or implementation fees, and that ShopRaise also offers a free trial.",
+     "evidence": "(read 2026-12-28 on wpgiving.shopraise.com/pricing; prices in US dollars) ShopRaise sells a single package called All-In at $2 per employee per month, with no setup fees and no hidden costs.",
      "evidence_excerpt": null,
-     "source_url": "https://www.g2.com/products/shopraise-workplace-giving/pricing",
+     "source_url": "https://wpgiving.shopraise.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-18",
-   "first_observed_at": "2026-11-18"
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "Shore",
@@ -5980,7 +6079,7 @@
    "entry_price": "€49.90",
    "entry_price_terms": "per month billed yearly, €59.90 monthly (Booking, up to 5 staff)",
    "pricing_status": "public",
-   "price_note": "(2026-09-26, list prices re-read unchanged 2026-11-27, read on shore.com/en/pricing and its 'All features compared' page, in euros, excluding VAT, for businesses only) Five packages on two product lines, each with a yearly-billing and a monthly-billing rate a flat EUR 10 apart ('Yearly (Save EUR 120)'). Appointments: Booking EUR 49.90 a month billed yearly or EUR 59.90 monthly, up to 5 staff; Booking + Marketing EUR 69.90 / EUR 79.90, unlimited staff. Till: POS EUR 49.90 / EUR 59.90, up to 5 staff; POS+ EUR 69.90 / EUR 79.90, unlimited staff. Both: All-in-One EUR 119.90 / EUR 129.90, unlimited staff. On 27 November 2026 a 'New Year's Sale' ('up to 40%', for a limited time) had replaced the September 'Oktoberfest Sale' and cuts the first 12 months to EUR 39.90 / 49.90 (Booking and POS), EUR 49.90 / 59.90 (Booking + Marketing and POS+) and EUR 89.90 / 99.90 (All-in-One, whose card also offers a free iPad for the POS instead of a discount); list price applies from month 13. A banner offers 'up to €360 off or a free iPad', valid until 26 December 2026 (read 25 December 2026). In September the Booking and POS sale price was EUR 29.90 / 39.90. Card-reader fees are no longer published: they are 'based on your sales' and quoted on request. Cloud TSE EUR 9/month, professional website EUR 65/month, branded web app EUR 40/month; more than 10 locations goes to Key Account. Hardware: Shore Complete bundle EUR 1,499, card reader EUR 69, dock EUR 49, stand EUR 199, cash drawer EUR 99, Epson receipt printer EUR 269. The POS is only sold in Germany, Austria and Switzerland. 14-day free trial. Yearly payment carries a 12-month initial term; monthly billing cancels with 14 days' notice to the end of the period.",
+   "price_note": "(2026-09-26, list prices re-read unchanged 2026-11-27, read on shore.com/en/pricing and its 'All features compared' page, in euros, excluding VAT, for businesses only) Five packages on two product lines, each with a yearly-billing and a monthly-billing rate a flat EUR 10 apart ('Yearly (Save EUR 120)'). Appointments: Booking EUR 49.90 a month billed yearly or EUR 59.90 monthly, up to 5 staff; Booking + Marketing EUR 69.90 / EUR 79.90, unlimited staff. Till: POS EUR 49.90 / EUR 59.90, up to 5 staff; POS+ EUR 69.90 / EUR 79.90, unlimited staff. Both: All-in-One EUR 119.90 / EUR 129.90, unlimited staff. On 27 November 2026 a 'New Year's Sale' ('up to 40%', for a limited time) had replaced the September 'Oktoberfest Sale' and cuts the first 12 months to EUR 39.90 / 49.90 (Booking and POS), EUR 49.90 / 59.90 (Booking + Marketing and POS+) and EUR 89.90 / 99.90 (All-in-One, whose card also offers a free iPad for the POS instead of a discount); list price applies from month 13. A banner offers 'up to €360 off or a free iPad', valid until 26 December 2026 (read 25 December 2026). On 28 December 2026 no sale is shown and the list prices apply. In September the Booking and POS sale price was EUR 29.90 / 39.90. Card-reader fees are no longer published: they are 'based on your sales' and quoted on request. Cloud TSE EUR 9/month, professional website EUR 65/month, branded web app EUR 40/month; more than 10 locations goes to Key Account. Hardware: Shore Complete bundle EUR 1,499, card reader EUR 69, dock EUR 49, stand EUR 199, cash drawer EUR 99, Epson receipt printer EUR 269. The POS is only sold in Germany, Austria and Switzerland. 14-day free trial. Yearly payment carries a 12-month initial term; monthly billing cancels with 14 days' notice to the end of the period.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-27",
@@ -6641,7 +6740,7 @@
    "entry_price": "€20",
    "entry_price_terms": "Pro · per month, Pro billed yearly, as the pricing page and the in-app upgrade screen…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-21 on tally.so/pricing and in the Tally app) The free plan lists unlimited forms and submissions as long as you stay within the fair usage guidelines. Pro is EUR 20 a month billed yearly (EUR 250 a year) or EUR 25 a month billed monthly. Business is EUR 65 a month billed yearly (EUR 790 a year) or EUR 79 a month billed monthly. We paid nothing and stopped at the plan screen.",
+   "price_note": "(read 2026-11-21 on tally.so/pricing and in the Tally app) The free plan lists unlimited forms and submissions as long as you stay within the fair usage guidelines. Pro is EUR 20 a month billed yearly (EUR 250 a year) or EUR 25 a month billed monthly. Business is EUR 65 a month billed yearly (EUR 790 a year) or EUR 79 a month billed monthly. Tally rounds the yearly rate down: EUR 250 a year is EUR 20.83 a month, and EUR 790 is EUR 65.83. We paid nothing and stopped at the plan screen.",
    "flags": [
     {
      "flag": "free_tier",
@@ -7072,7 +7171,7 @@
    "entry_price": "$47",
    "entry_price_terms": "per user a month",
    "pricing_status": "public",
-   "price_note": "Per user, per month, quoted in USD on tradifyhq.com/pricing and re-verified 2026-10-02: Lite $47, Pro $51 and Plus $61 per user, plus a Custom tier for large teams that is priced on request. The 14-day free trial includes all features. The Instant Website add-on is $12 a month. There is no free plan and no volume ladder published on the page — the per-user rate is flat within a plan. One thing to get right before you search: the product lives at tradifyhq.com. The shorter tradify.com is a parked holding page that reads \"Launching Soon\" and is not the vendor (checked 14 September 2026). Re-read on 28 November 2026 with a plain fetch of tradifyhq.com/pricing: Lite $47, Pro $51 and Plus $61 USD per user a month, Custom by request, Instant Website $12 a month on every plan, all unchanged.",
+   "price_note": "Per user, per month, quoted in USD on tradifyhq.com/pricing and re-verified 2026-10-02: Lite $47, Pro $51 and Plus $61 per user, plus a Custom tier for large teams that is priced on request. The 14-day free trial includes all features. The Instant Website add-on is $12 a month. There is no free plan and no volume ladder published on the page — the per-user rate is flat within a plan. One thing to get right before you search: the product lives at tradifyhq.com. The shorter tradify.com is a parked holding page that reads \"Launching Soon\" and is not the vendor (checked 14 September 2026). Re-read on 28 November 2026 with a plain fetch of tradifyhq.com/pricing: Lite $47, Pro $51 and Plus $61 USD per user a month, Custom by request, Instant Website $12 a month on every plan, all unchanged. Unchanged again on 28 December 2026. Reminders to customers for appointments, quotes and invoices start on Pro.",
    "flags": [
     {
      "flag": "per_seat",
@@ -7080,7 +7179,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-28"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "addons_extra",
@@ -7088,11 +7187,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-28"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-28",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": null
   },
   {
@@ -7117,6 +7216,14 @@
     {
      "flag": "annual_lock",
      "evidence": "Annual billing saves 10% and there are no long-term contracts.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.trainerize.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-10-22"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free Basic (1 client)",
      "evidence_excerpt": null,
      "source_url": "https://www.trainerize.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -7432,7 +7539,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(read 25 September 2026 on joinvelora.com, which has no pricing page, and on the pricing pages of the products it is built on) Quote-only, with one exception: Velora Grant Management is $89 a month (read 24 December 2026). Velora's terms bill in advance, renew automatically for a term of the same length unless you give written notice 30 or more days before it ends, and give no refunds (read 26 December 2026). joinvelora.com (read in a browser on 5 September 2026) has no pricing page; every call to action is 'Talk to sales'. Velora bundles Keela (CRM), Aplos (accounting) and Raisely (fundraising) for nonprofits, and the individual product prices are not shown on the unified site. The products' own pricing pages still publish them — read 25 September 2026, Keela from $164 a month billed annually ($190 monthly) for up to 1,000 contacts, Aplos Lite at $79 a month, and Raisely with no monthly fee — but whether a Velora contract uses those rates is something only sales can confirm. Our earlier note of Keela 'from about $134' is out of date. Re-read 30 November 2026: joinvelora.com still has no pricing page (/pricing returns 404) and every call to action is 'Talk to sales'; the site now also lists Velora Grant Management and a Mission Assistant. The product pages are unchanged: Keela from $164 a month billed annually or $190 monthly for up to 1,000 contacts, Aplos Lite $79 a month (with a year-end code, YEAREND26, for 50% off for three months, $39.50), and Raisely with no monthly fee, a 4% flat fee if donor tips are switched off, and Raisely Pro at US$119 a month or US$714 a year.",
+   "price_note": "(read 25 September 2026 on joinvelora.com, which has no pricing page, and on the pricing pages of the products it is built on) Mostly quote-only. Fundraising is free to use, with no monthly fee, and Grant Management is $89 a month (read 28 December 2026). Velora's terms bill in advance, renew automatically for a term of the same length unless you give written notice 30 or more days before it ends, and give no refunds (read 26 December 2026). joinvelora.com (read in a browser on 5 September 2026) has no pricing page; every call to action is 'Talk to sales'. Velora bundles Keela (CRM), Aplos (accounting) and Raisely (fundraising) for nonprofits, and the individual product prices are not shown on the unified site. The products' own pricing pages still publish them — read 25 September 2026, Keela from $164 a month billed annually ($190 monthly) for up to 1,000 contacts, Aplos Lite at $79 a month, and Raisely with no monthly fee — but whether a Velora contract uses those rates is something only sales can confirm. Our earlier note of Keela 'from about $134' is out of date. Re-read 30 November 2026: joinvelora.com still has no pricing page (/pricing returns 404) and every call to action is 'Talk to sales'; the site now also lists Velora Grant Management and a Mission Assistant. The product pages are unchanged: Keela from $164 a month billed annually or $190 monthly for up to 1,000 contacts, Aplos Lite $79 a month (with a year-end code, YEAREND26, for 50% off for three months, $39.50), and Raisely with no monthly fee, a 4% flat fee if donor tips are switched off, and Raisely Pro at US$119 a month or US$714 a year.",
    "flags": [
     {
      "flag": "quote_only",
@@ -7544,6 +7651,14 @@
      "source_url": "https://www.wisestamp.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-11-29"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "Free Personal plan",
+     "evidence_excerpt": null,
+     "source_url": "https://www.wisestamp.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
@@ -7604,14 +7719,14 @@
    "domain": "worldbusinessesforsale.com",
    "review_url": "https://aibuildermarketplace.com/b2b/world-businesses-for-sale-review/",
    "from_price_usd_mo": null,
-   "entry_price": "£49",
-   "entry_price_terms": "a month (£147 per six months), broker plans from £395",
+   "entry_price": "£39",
+   "entry_price_terms": "a month on monthly billing, broker plans from £295",
    "pricing_status": "public",
-   "price_note": "(2026, re-verified 2026-11-15 on their own store and selling pages) Browsing is free for buyers. Sellers pick one of two tracks. Broker plans: Basic £395 (3% commission, 6-month contract), Standard £499 (2% commission, 9 months), Premium £999 (1% commission, 12-month contract, stays live until sold with free renewals) — every tier states commission is due only if they introduce the buyer. Or no-commission pay-as-you-go listings (inc. VAT), now sold only as subscriptions: a Monthly Plan at Basic £49, Standard £75 or Premium £99 a month, or a 6-Month Plan at 50% off — £147, £225 or £297 per six months (the store's 'from £24.50/month'), renewing automatically every six months; you can cancel future renewals, and the listing stays active to the end of the paid period. You keep 100% of the sale price. Historical: until 15 October 2026 the broker plans were Standard £749 and Premium £1,500, and on 15 November 2026 the selling page showed £499 and £999. On 13 October 2026 we read these as one-off 30-day listings with 10% off monthly (£44.10 / £67.50 / £89.10) and 20% off for six months (£235.20 / £360.00 / £475.20). Free 24/7 chat guidance before you commit. Sources: broker plan prices, commissions and contract lengths from the selling page on 15 November 2026; pay-as-you-go prices from the no-commission page on 15 November 2026.",
+   "price_note": "(2026, re-verified 2026-12-28 on their own store and selling pages) Browsing is free for buyers. Sellers pick one of two tracks. Broker plans: Basic £295 (3% commission, 6-month contract), Standard £499 (2% commission, 9 months), Premium £999 (1% commission, 12-month contract, stays live until sold with free renewals) — every tier states commission is due only if they introduce the buyer. Or no-commission pay-as-you-go listings (inc. VAT), now sold only as subscriptions: a Monthly Plan at Basic £39, Standard £75 or Premium £99 a month, or a 6-Month Plan at half price: the Basic product page shows £117 for six months, while the selling page still says £147 upfront, renewing automatically every six months; you can cancel future renewals, and the listing stays active to the end of the paid period. You keep 100% of the sale price. Historical: until 15 October 2026 the broker plans were Standard £749 and Premium £1,500, and on 15 November 2026 the selling page showed £499 and £999. On 13 October 2026 we read these as one-off 30-day listings with 10% off monthly (£44.10 / £67.50 / £89.10) and 20% off for six months (£235.20 / £360.00 / £475.20). Free 24/7 chat guidance before you commit. Sources: broker plan prices, commissions and contract lengths from the selling page on 15 November 2026; pay-as-you-go prices from the no-commission page on 15 November 2026.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-15",
-   "first_observed_at": "2026-11-15"
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "WP Rocket",
@@ -7642,6 +7757,14 @@
     {
      "flag": "renewal_jump",
      "evidence": "The introductory price is shown without an end date, so we do not know how long it stays.",
+     "evidence_excerpt": null,
+     "source_url": "https://wpforms.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-26"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "WPForms Lite free",
      "evidence_excerpt": null,
      "source_url": "https://wpforms.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -7853,19 +7976,27 @@
    "entry_price": "$19.99",
    "entry_price_terms": "Professional · Free $0 with 100 tasks a month and two-step Zaps",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month. Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. The page has a Pay yearly toggle that saves 33%, and the starting prices are the yearly rate: the page now labels $19.99 as billed annually (read 25 December 2026), and $29.99 is the monthly rate. A new account gets a 14-day trial of Professional with no card. You can cancel at any time and keep the plan until the billing cycle ends. A task is any successful action. We have not paid for a plan.",
+   "price_note": "(read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month. Paid yearly, Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. Paid monthly, they start from $29.99 and $103.50 (read 28 December 2026). Tasks above the plan limit are billed as overages by default, up to three times the limit. A new account gets a 14-day trial of Professional with no card. You can cancel at any time and keep the plan until the billing cycle ends. A task is any successful action. We have not paid for a plan.",
    "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "Tasks above the plan limit are billed as overages by default, up to three times the limit.",
+     "evidence_excerpt": null,
+     "source_url": "https://zapier.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-28"
+    },
     {
      "flag": "free_tier",
      "evidence": "Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month.",
      "evidence_excerpt": null,
      "source_url": "https://zapier.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-16"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-16",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": "2026-11-16"
   },
   {

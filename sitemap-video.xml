@@ -195,6 +195,16 @@ The most useful review on the page is the critical one. In April 2026 a merchant
     </video:video>
   </url>
   <url>
+    <loc>https://officesoftwaremarketplace.com/consensus-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/IkmX_A1VOgI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Consensus Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>It searches peer-reviewed literature, which is its strength and its boundary: it can tell you what published studies found, not whether those studies are good. Study quality, sample sizes and conflicting results still need your judgment, and the AI summary layer can smooth over genuine scientific disagreement. Treat it as a dramatically faster literature scan, not an oracle; click through to the papers that matter. Consensus&#x27;s own developer notes (read 21 October 2026) add three limits worth knowing before you pay. The corpus is English-first: non-English papers are indexed where metadata exists, but ranking and summaries are tuned for English. It is not a news feed: papers published in the last few weeks may not be indexed yet. And the Consensus Meter is described as a heuristic, not a formal meta-analysis.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/IkmX_A1VOgI</video:player_loc>
+    <video:publication_date>2026-07-24T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://officesoftwaremarketplace.com/contractor-foreman-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/_hHaaEqw4q8/hqdefault.jpg</video:thumbnail_loc>
