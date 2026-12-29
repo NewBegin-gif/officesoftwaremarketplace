@@ -389,6 +389,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/connecteam-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/connecteam.svg\" width=\"340\" height=\"115\" alt=\"Connecteam hands-on test by Office Software Marketplace, 29 Oct 2026: Vendor claims checked 2; 1 contradicted · 1 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
+  "slug": "consensus",
+  "name": "Consensus",
+  "review_url": "https://officesoftwaremarketplace.com/consensus-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/consensus.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#consensus",
+  "tested_on": "2026-11-06",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 7",
+   "6 confirmed · 1 contradicted",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Consensus hands-on test by Office Software Marketplace, 6 Nov 2026: Vendor claims checked 7; 6 confirmed · 1 contradicted; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/consensus-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/consensus.svg\" width=\"340\" height=\"115\" alt=\"Consensus hands-on test by Office Software Marketplace, 6 Nov 2026: Vendor claims checked 7; 6 confirmed · 1 contradicted; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "contractor-foreman",
   "name": "Contractor Foreman",
   "review_url": "https://officesoftwaremarketplace.com/contractor-foreman-review.html",
@@ -1453,6 +1469,20 @@
   ],
   "alt": "Softr hands-on test by Office Software Marketplace, 21 Oct 2026: No claim or export checks recorded",
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/softr-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/softr.svg\" width=\"340\" height=\"81\" alt=\"Softr hands-on test by Office Software Marketplace, 21 Oct 2026: No claim or export checks recorded\"></a>"
+ },
+ {
+  "slug": "staff-time-tracker",
+  "name": "Staff Time Tracker",
+  "review_url": "https://officesoftwaremarketplace.com/staff-time-tracker-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/staff-time-tracker.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#staff-time-tracker",
+  "tested_on": "2026-12-28",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Staff Time Tracker hands-on test by Office Software Marketplace, 28 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/staff-time-tracker-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/staff-time-tracker.svg\" width=\"340\" height=\"81\" alt=\"Staff Time Tracker hands-on test by Office Software Marketplace, 28 Dec 2026: No claim or export checks recorded\"></a>"
  },
  {
   "slug": "storelock",

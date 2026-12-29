@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 260 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-29.
+> All 261 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-29.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -1235,6 +1235,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: tested by us on 2026-10-21. Measured 2026-10-21: The trial runs on Business for 7 days and drops back to Free on its own: the plan panel in the app marked Free 'Automatic when trial ends'. The same panel listed Basic at $25, Pro at $119 and Business at…
 - Verdict: Softr: A free plan with unlimited apps, up to 3 builders, 5 app users, 5,000 database records, 500 workflow actions and 5 AI credits a month.
 - Price: (re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan with unlimited apps, up to 3 builders, 5 app users, 5,000 database records, 500 workflow actions and 5 AI credits a month. Paid on yearly billing: Basic $19/month, Pro $99/month and Business $329/month, with Enterprise on custom limits; the pricing page opens on the Yearly tab and advertises two months off, so month-to-month costs more: the plan…
+
+## Staff Time Tracker
+- Review: https://officesoftwaremarketplace.com/staff-time-tracker-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Staff Time Tracker: $7 with monthly billing, $6 quarterly, $4.50 yearly. Automatic tracking needs the desktop app, which we did not install.
+- Price: (read 2026-12-28 in the app after sign-up and on stafftimetracker.org/pricing, US dollars, per user per month) Starter: free for up to 10 users, with 3 projects and 1 month of timesheet history. Pro: $7 with monthly billing, $6 quarterly, $4.50 yearly.
 
 ## StoreLock
 - Review: https://officesoftwaremarketplace.com/storelock-review.html
