@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 261 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-29.
+> All 261 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-30.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -651,7 +651,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Hostinger
 - Review: https://officesoftwaremarketplace.com/hostinger-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Hostinger: Cloud Startup is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99. The headline price only holds if you prepay years up front.
+- Verdict: Hostinger: Shared and WordPress hosting runs three tiers on a 48-month term. The headline price only holds if you prepay years up front.
 - Price: (re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99.
 
 ## HostPapa
@@ -1413,7 +1413,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## UPDF
 - Review: https://officesoftwaremarketplace.com/updf-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: UPDF: US$0 for the AI part today, then it renews at US$69 a year unless you cancel. The free version puts a trial watermark on edited files.
+- Verdict: UPDF: The free version lets you try everything, but edits. The prices on the pricing page are campaign prices that change with each sale.
 - Price: (read 2026-11-04 on updf.com/pricing-individuals and re-read there in a browser on 2026-12-26, US dollars) Both readings fell in a sale, so these are sale prices with the list price struck through. On 26 December the page ran "UPDF Holiday Savings": UPDF Pro, the full set of PDF tools on up to 4 devices, cost US$59.99 a year (list US$89.99, labelled 33% off) with 10 GB of cloud storage and 20 basic e-signatures a…
 
 ## Upwork
