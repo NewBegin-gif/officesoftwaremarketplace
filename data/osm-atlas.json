@@ -4181,7 +4181,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-30"
     },
     {
      "flag": "usage_metered",
@@ -4189,7 +4189,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-30"
     },
     {
      "flag": "free_tier",
@@ -4197,11 +4197,11 @@
      "evidence_excerpt": "The Free plan ($0 plus usage, one agent, 1,000 runs a month), listed on every reading from August to 5 October 2026, is no longer on the pricing page; whether a free account can still be opened is no…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-29",
+   "price_verified_at": "2026-12-30",
    "first_observed_at": null
   },
   {
@@ -8008,7 +8008,7 @@
    "entry_price": "$19.99",
    "entry_price_terms": "Professional · Free $0 with 100 tasks a month and two-step Zaps",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month. Paid yearly, Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. Paid monthly, they start from $29.99 and $103.50 (read 28 December 2026). Tasks above the plan limit are billed as overages by default, up to three times the limit. A new account gets a 14-day trial of Professional with no card. You can cancel at any time and keep the plan until the billing cycle ends. A task is any successful action. We have not paid for a plan.",
+   "price_note": "(read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps and Tables, two-step Zaps and 100 tasks a month. Forms is no longer on the pricing page and shuts down on 15 March 2027 (read 30 December 2026). Paid yearly, Professional starts from $19.99 a month and Team from $69 a month, with 1 seat on Professional and 25 on Team. Paid monthly, they start from $29.99 and $103.50 (read 28 December 2026). Tasks above the plan limit are billed as overages by default, up to three times the limit. A new account gets a 14-day trial of Professional with no card. You can cancel at any time and keep the plan until the billing cycle ends. A task is any successful action. We have not paid for a plan.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -8020,7 +8020,7 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month.",
+     "evidence": "Free costs $0 and includes unlimited Zaps and Tables, two-step Zaps and 100 tasks a month.",
      "evidence_excerpt": null,
      "source_url": "https://zapier.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
