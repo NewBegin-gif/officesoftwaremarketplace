@@ -1534,7 +1534,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/zapier-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: The Copilot said the form was titled with three required fields but only set the title. The fields name, email and type were added by hand, about 12 clicks with a few failed tries, because the label was…
 - Verdict: Zapier: Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month. Free allows only two-step Zaps.
-- Price: (read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps, Tables and Forms, two-step Zaps and 100 tasks a month.
+- Price: (read 2026-11-16 on zapier.com/pricing, US dollars a month) Zapier connects apps with automations called Zaps. Free costs $0 and includes unlimited Zaps and Tables, two-step Zaps and 100 tasks a month.
 
 ## zastech
 - Review: https://officesoftwaremarketplace.com/zastech-review.html
