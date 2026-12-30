@@ -574,7 +574,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/glide-review.html
 - Hands-on: tested by us on 2026-09-07
 - Verdict: Glide: On the business tab, Business starts at $199 per month billed yearly or $249 monthly, with unlimited apps. Glide meters updates, not just seats.
-- Price: (GlideOS plans and the classic Business tab re-read 2026-10-17 and unchanged; the classic Explorer and Maker amounts were not printed in the page we fetched that day and were last read 2026-09-03 in a live browser session on both tabs and both billing toggles) The classic spreadsheet-to-app builder still has a genuinely free tier: unlimited drafts, one editor, up to 25k rows. Its paid plans are unchanged, but…
+- Price: (GlideOS plans and the classic Business tab re-read 2026-10-17 and unchanged; the classic Explorer and Maker amounts were not printed in the page we fetched that day and were last read 2026-09-03 in a live browser session on both tabs and both billing toggles) The classic spreadsheet-to-app builder still has a genuinely free tier: unlimited drafts, one editor, up to 25k rows. The paid plans of that classic…
 
 ## Goflow
 - Review: https://officesoftwaremarketplace.com/goflow-review.html
@@ -1155,7 +1155,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## ShopRaise Workplace Giving
 - Review: https://officesoftwaremarketplace.com/shopraise-workplace-giving-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: ShopRaise Workplace Giving: ShopRaise sells a single package called All-In at $2 per employee per month. We could not read ShopRaise's own pricing page.
+- Verdict: ShopRaise Workplace Giving: ShopRaise sells a single package called All-In at $2 per employee per month, with no setup fees and no hidden costs.
 - Price: (read 2026-12-28 on wpgiving.shopraise.com/pricing; prices in US dollars) ShopRaise sells a single package called All-In at $2 per employee per month, with no setup fees and no hidden costs. An annual agreement is required.
 
 ## Shore
@@ -1437,7 +1437,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Velora
 - Review: https://officesoftwaremarketplace.com/velora-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Velora, Quote-only, with one exception: Velora Grant Management is $89 a month (read 24 December 2026). Costs also stack per product and per contact count.
+- Verdict: Velora: Raisely Pro at US$119 a month or US$714 a year. Velora is three acquired products (Keela, Aplos, Raisely) being unified into one platform.
 - Price: (read 25 September 2026 on joinvelora.com, which has no pricing page, and on the pricing pages of the products it is built on) Mostly quote-only. Fundraising is free to use, with no monthly fee, and Grant Management is $89 a month (read 28 December 2026).
 
 ## VideoScribe
@@ -1503,7 +1503,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Wrike
 - Review: https://officesoftwaremarketplace.com/wrike-review.html
 - Hands-on: tested by us on 2026-10-29. Measured 2026-10-29: The trial is a 'free 14-day Pinnacle trial', a plan with no listed price. It says you can 'continue on our Free plan' afterwards. The workspace came with a sample project already filled in.
-- Verdict: Wrike: A permanent free plan at $0 per user, with no user cap named on the plan card; Team $10 per user a month for 2 to 15 users.
+- Verdict: Wrike: A permanent free plan at $0 per user, with no user cap named on the plan card; Team $10 per user a month for 2 to 15 users billed yearly.
 - Price: (price re-verified 2026-09-25 and re-read 2026-11-27, every amount the same) A permanent free plan at $0 per user, with no user cap named on the plan card; Team $10 per user a month for 2 to 15 users billed yearly; Business $25 per user a month for 5 to 200 users. Pinnacle and Apex publish no amount at all — both carry only a Contact us button and the line "Connect with us for pricing".
 
 ## Xero
