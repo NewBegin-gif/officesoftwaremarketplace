@@ -327,7 +327,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Databox
 - Review: https://officesoftwaremarketplace.com/databox-review.html
 - Hands-on: tested by us on 2026-09-25
-- Verdict: Databox: The page no longer shows a Free plan, Analyst, Team Core or Team Scale, and its FAQ answers 'Do you offer a free plan?' with 'No.
+- Verdict: Databox: Agency is $79 a month billed annually plus $20 a month per account pack (1 account, 5 data sources, 50 AI credits). The pricing has moved upmarket.
 - Price: (read 2026-11-12 on their own pricing page) NEW: the page now sells one self-serve plan, Business, at $399 a month billed annually ($4,788 a year) or $499 billed monthly, with up to 10 users, up to 30 data sources, 1,500 AI credits a month and email support. Agency is $79 a month billed annually plus $20 a month per account pack (1 account, 5 data sources, 50 AI credits); add-ons are unchanged at $200, $80, $40,…
 
 ## Datarails
@@ -459,7 +459,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Evolve
 - Review: https://officesoftwaremarketplace.com/evolve-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Evolve, No public price list: /pricing and /llms.txt still return 404. It's built for large organizations.
+- Verdict: Evolve: Training employees starts at $3.50 per employee a month, skills assessment at $2.50. Every amount on the pricing page is a starting price.
 - Price: (re-verified 2026-12-29 on evolveplatform.ai/pricing) Evolve now publishes prices. The platform fee starts at $400 a month and covers course creation: Evolve Generate, the Studio course editor, AI SCORM and simulations with export to SCORM, three course authors, 200 video minutes and 500 audio minutes a month, and AI course and image generation without credits (the plan card limits 'unlimited' to microlearning…
 
 ## ExpertEx
