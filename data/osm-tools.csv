@@ -11,7 +11,7 @@ Alohi,Operations & Workflow,alohi.com,,per_seat|annual_lock|free_tier,https://ai
 Alvys,Operations & Workflow,alvys.com,,quote_only|usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/alvys-review/,2026-07,,,quote_only,2026-11-23
 AML Watcher,Financial Operations,amlwatcher.com,,usage_metered,https://aibuildermarketplace.com/b2b/aml-watcher-review/,2026-07,,,see_details,2026-11-07
 Aplos,Finance & Accounting,aplos.com,79.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/aplos-review/,2026-07,$79,"Lite · billed monthly, as published for all three tiers",public,2026-12-04
-Arbor,Financial Operations,joinarbor.com,,free_tier,https://aibuildermarketplace.com/b2b/arbor-review/,2026-07,,,see_details,2026-10-09
+Arbor,Financial Operations,joinarbor.com,,,https://aibuildermarketplace.com/b2b/arbor-review/,2026-07,,,see_details,2026-10-09
 Aspire,Financial Operations,aspireapp.com,,per_seat|free_tier,https://aibuildermarketplace.com/b2b/aspire-review/,2026-07,S$25,a month (2 months free at launch),public,2026-12-23
 Assembly,Business Operations,assembly.com,39.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/assembly-review/,2026-07,$39,"a month, billed annually ($69 billed monthly)",public,2026-12-23
 Atto,Operations & Workflow,attotime.com,5.65,per_seat|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/atto-review/,2026-07,$5.65,per user a month billed annually (Starter),public,2026-11-19
@@ -72,7 +72,7 @@ DocSend,IT & Productivity,docsend.com,10.0,per_seat|addons_extra,https://aibuild
 doola,Financial Operations,doola.com,,,https://aibuildermarketplace.com/b2b/doola-review/,2026-07,$297,per year,public,2026-11-15
 Dryground AI,IT & Productivity,dryground.ai,,addons_extra,https://aibuildermarketplace.com/b2b/dryground-ai-review/,2026-07,,,see_details,2026-12-14
 EasyBrise,Financial Operations,easybrise.com,,addons_extra,https://aibuildermarketplace.com/b2b/easybrise-review/,2026-07,$295,"Global Launch · one-time setup fee, plus the state filing fee",public,2026-12-05
-EasyDMARC,Security,easydmarc.com,,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/easydmarc-review/,2026-07,€35.99,DMARC Plus · per month billed annually at the smallest volume bracket…,public,2026-12-13
+EasyDMARC,Security,easydmarc.com,,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/easydmarc-review/,2026-07,€35.99,DMARC Plus · per month billed annually at the smallest volume bracket…,public,2026-12-31
 eBillity,Finance & Accounting,ebillity.com,8.0,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/ebillity-review/,2026-07,$8,"Time Tracker Billing · per user a month, billed annually and paid in full at activation, no…",public,2026-12-12
 ElevateForward,Operations & Workflow,elevateforward.ai,250.0,usage_metered,https://aibuildermarketplace.com/b2b/elevateforward-review/,2026-07,$250,a month (page markup also shows an unlabeled alternate $8 figure),public,2026-11-16
 Emergent,IT & Productivity,emergent.sh,20.0,usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/emergent-review/,2026-07,$20,per month ($17 yearly) for 100 credits,public,2026-12-12
@@ -222,12 +222,12 @@ Softr,IT & Productivity,softr.io,19.0,usage_metered|addons_extra|free_tier,https
 Staff Time Tracker,HR & People,stafftimetracker.org,7.0,per_seat|free_tier,https://aibuildermarketplace.com/b2b/staff-time-tracker-review/,2026-07,$7,"Pro · per user per month with monthly billing, shown in the app after sign-up",public,2026-12-28
 StoreLock,Security,storelock.app,19.0,free_tier,https://aibuildermarketplace.com/b2b/storelock-review/,2026-07,$19,Premium · per month,public,2026-12-23
 Sucuri,IT & Productivity,sucuri.net,,,https://aibuildermarketplace.com/b2b/sucuri-review/,2026-07,$229,"Basic Platform · one website, billed yearly",public,2026-12-23
-Sunsama,Operations & Workflow,sunsama.com,17.0,annual_lock,https://aibuildermarketplace.com/b2b/sunsama-review/,2026-07,$17,per month billed yearly ($204),public,2026-12-23
+Sunsama,Operations & Workflow,sunsama.com,17.0,annual_lock,https://aibuildermarketplace.com/b2b/sunsama-review/,2026-07,$17,per month billed yearly ($204),public,2026-12-31
 SurveyMonkey,Operations & Workflow,surveymonkey.com,30.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/surveymonkey-review/,2026-07,$30,"per user a month, billed annually",public,2026-12-07
-Survicate,Operations & Workflow,survicate.com,56.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/survicate-review/,2026-07,$56,"Growth (100 responses) · per month, billed annually",public,2026-12-23
+Survicate,Operations & Workflow,survicate.com,56.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/survicate-review/,2026-07,$56,"Growth (100 responses) · per month, billed annually",public,2026-12-31
 SurvIQ,IT & Productivity,surviqapp.com,9.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/surviq-review/,2026-07,$9,"Basic · 1,000 responses a month and 1 user",public,2026-11-18
 Switcher Studio,Operations & Workflow,switcherstudio.com,65.0,annual_lock,https://aibuildermarketplace.com/b2b/switcher-studio-review/,2026-07,$65,"a month month-to-month, or $45 a month billed annually",public,2026-11-17
-Synthesia,Operations & Workflow,synthesia.io,,usage_metered|renewal_jump|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/synthesia-review/,2026-07,$19,"a month for Starter, or $14 billed yearly",public,2026-12-23
+Synthesia,Operations & Workflow,synthesia.io,,usage_metered|renewal_jump|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/synthesia-review/,2026-07,$19,"a month for Starter, or $14 billed yearly",public,2026-12-31
 Tally,Productivity,tally.so,,free_tier,https://aibuildermarketplace.com/b2b/tally-review/,2026-07,€20,"Pro · per month, Pro billed yearly, as the pricing page and the in-app upgrade screen…",public,2026-11-21
 Tax1099,Financial Operations,tax1099.com,,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/tax1099-review/,2026-07,$249,"a year (multi-user access, 250 free TIN matches)",public,2026-12-04
 TaxCycle,Financial Operations,taxcycle.com,,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/taxcycle-review/,2026-07,C$618,a year,public,2026-12-23
@@ -244,7 +244,7 @@ Top Echelon,HR & People,topechelon.com,79.0,per_seat|addons_extra|annual_lock,ht
 Tradify,Operations & Workflow,tradifyhq.com,47.0,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/tradify-review/,2026-07,$47,per user a month,public,2026-12-28
 Trainerize,Operations & Workflow,trainerize.com,9.0,addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/trainerize-review/,2026-07,$9,per month billed annually (2 clients),public,2026-10-22
 Trainual,Operations & Workflow,trainual.com,,per_seat|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/trainual-review/,2026-07,$5,"$3,000 a year minimum, per user a month, billed annually",public,2026-12-23
-Tresorit,IT & Productivity,tresorit.com,,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/tresorit-review/,2026-07,€36,"Professional, 1 user · billed monthly",public,2026-12-23
+Tresorit,IT & Productivity,tresorit.com,,per_seat|addons_extra,https://aibuildermarketplace.com/b2b/tresorit-review/,2026-07,€36,"Professional, 1 user · billed monthly",public,2026-12-31
 Turbotic,Operations & Workflow,turbotic.com,14.99,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/turbotic-review/,2026-07,$14.99,"a month, billed annually ($19.99 billed monthly)",public,2026-11-21
 UltaHost,IT & Productivity,ultahost.com,,renewal_jump,https://aibuildermarketplace.com/b2b/ultahost-review/,2026-07,$3.44,per month on the 2-year term,public,2026-11-28
 Unleashed Software,Operations & Workflow,unleashedsoftware.com,399.0,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/unleashed-software-review/,2026-07,$399,"Core · per month excluding tax, and it includes only 3 users and 100 sales…",public,2026-11-28
