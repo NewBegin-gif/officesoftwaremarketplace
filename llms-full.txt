@@ -1029,8 +1029,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Proton
 - Review: https://officesoftwaremarketplace.com/proton-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Proton: Free is $0.00 a month for 1 GB and one address. Storage is the axis, and the jump from Drive Plus to Unlimited is not really about storage at all.
-- Price: (read 2026-08-26 on proton.me/pricing over a US connection, on the Mail tab with yearly billing) Free is $0.00 a month for 1 GB and one address. Mail Plus is $3.99 a month, marked 20% off $4.99 and billed at $47.88 every twelve months, for 15 GB, ten addresses and one custom domain.
+- Verdict: Proton: Free is $0.00 a month for 500 MB of mail storage, up to 1 GB after a setup checklist (read 31 December 2026), and one address.
+- Price: (read 2026-08-26 on proton.me/pricing over a US connection, on the Mail tab with yearly billing) Free is $0.00 a month for 500 MB of mail storage, up to 1 GB after a setup checklist (read 31 December 2026), and one address. Mail Plus is $3.99 a month, marked 20% off $4.99 and billed at $47.88 every twelve months, for 15 GB, ten addresses and one custom domain.
 
 ## Proton Drive
 - Review: https://officesoftwaremarketplace.com/proton-drive-review.html
