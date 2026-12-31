@@ -429,7 +429,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## EasyDMARC
 - Review: https://officesoftwaremarketplace.com/easydmarc-review.html
 - Hands-on: tested by us on 2026-11-15. Measured 2026-11-15: EasyDMARC reported DKIM as No Record with Selectors N/A, while our domain has a valid DKIM key published by CNAME (our own dig check). The DMARC policy None and SPF Valid were right, and the Infrastructure…
-- Verdict: EasyDMARC: €44.99 there is $44.99 here. You are buying domains, history and some features (EasySPF and AI agents need Premium), no longer seats.
+- Verdict: EasyDMARC: The page no longer lists a Free plan. You are buying domains and history, not features.
 - Price: (re-read 2026-10-04, 2026-10-21 and 2026-12-13 on easydmarc.com/pricing/businesses; the four amounts are unchanged since 26 August 2026, the plan structure around them changed by 4 October and was the same on 21 October and 13 December, when the cards were named DMARC Plus and DMARC Premium) Plus is 44.99 a month, or 35.99 billed annually, for 2 domains, three months of report history and a monthly volume…
 
 ## eBillity
