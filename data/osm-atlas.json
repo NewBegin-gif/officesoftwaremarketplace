@@ -556,9 +556,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/bavn-review/",
    "from_price_usd_mo": null,
    "entry_price": "€19",
-   "entry_price_terms": "Starter · per month excluding VAT on bavnscan.com/pricing, read 27 December…",
+   "entry_price_terms": "Starter · per month excluding VAT on bavnscan.com/pricing, read 1 January…",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-27 on bavnscan.com/pricing, euros, excluding VAT) Free: EUR 0, 2 websites, quick scans every 7 days, deep scans every 30 days. Starter: EUR 19 a month or EUR 190 a year, 10 websites, quick scans once a day, deep scans every 7 days, scans behind a login. Pro: EUR 49 a month or EUR 490 a year, 40 websites, 5 cloud accounts, privileged agent checks. Extra websites EUR 2 a month or EUR 20 a year on Starter and Pro. We used only the Free plan and stopped before payment.",
+   "price_note": "(read 2026-12-27 on bavnscan.com/pricing, euros, excluding VAT) Free: EUR 0, 2 websites, quick scans every 7 days, deep scans every 30 days. Starter: EUR 19 a month or EUR 190 a year, 10 websites, quick scans once a day, deep scans every 7 days, scans behind a login. Pro: EUR 49 a month or EUR 490 a year, 40 websites, 5 cloud accounts, privileged agent checks. Extra websites EUR 2 a month or EUR 20 a year on Starter and Pro. We used only the Free plan and stopped before payment. Re-read 1 January 2027: all prices unchanged, but Free now includes 10 scans a week that you start yourself, on any target. The 7 and 30 day intervals now apply to scheduled scans. Starter and Pro have no weekly limit on scans you start by hand.",
    "flags": [
     {
      "flag": "free_tier",
@@ -566,11 +566,11 @@
      "evidence_excerpt": null,
      "source_url": "https://bavnscan.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-27"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-27",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-12-27"
   },
   {
@@ -2085,7 +2085,7 @@
    "entry_price": "€35.99",
    "entry_price_terms": "DMARC Plus · per month billed annually at the smallest volume bracket…",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-10-04, 2026-10-21 and 2026-12-13 on easydmarc.com/pricing/businesses; the four amounts are unchanged since 26 August 2026, the plan structure around them changed by 4 October and was the same on 21 October and 13 December, when the cards were named DMARC Plus and DMARC Premium) Plus is 44.99 a month, or 35.99 billed annually, for 2 domains, three months of report history and a monthly volume selector of 100,000, 500,000 or 1,000,000 messages. Premium is 89.99, or 71.99 annually, for 4 domains, a year of history and up to 5,000,000 messages, adding AI agents that read the reports, proactive DMARC alerts, EasySPF, email support and a dedicated CS manager on the yearly plan only. Both open with a free trial and no credit card. Users are now unlimited on every tier, where on 17 September Plus allowed one invited user. The former Enterprise tier is split into two quoted plans: Deliverability (up to unlimited domains, custom volume, up to three years of history, DNS Manager and Sender Insights, delivery analytics, reputation monitoring and inbox placement tests, a dedicated DMARC engineer as a paid add-on) and Enterprise: Email Trust (adding Threat Intelligence, an included DMARC engineer, SSO, API access and audit logs). The page no longer lists a Free plan. Subdomains are detected automatically and do not count toward the domain limit, unless you add one as a separate domain for Managed DMARC, EasySPF or Managed DKIM. Past the monthly quota, the page's own tooltip says additional reports are not processed until the next billing cycle. The volume selector carries its own prices (read 26 December 2026, in euros): Plus €74.99 a month or €59.99 annually at 500,000 messages; Premium €139.99 or €111.99 at 500,000. At 1,000,000 messages and above the page shows no price and asks you to contact sales. Annual billing is marked Save 20% plus bonus features, and MSPs get a separate tab. On the currency: read from the Netherlands the page prints these as euro amounts and read over a US connection as the identical dollar figures, so €44.99 there is $44.99 here: the symbol changes and the number does not.",
+   "price_note": "(re-read 2026-10-04, 2026-10-21 and 2026-12-13 on easydmarc.com/pricing/businesses; the four amounts are unchanged since 26 August 2026, the plan structure around them changed by 4 October and was the same on 21 October and 13 December, when the cards were named DMARC Plus and DMARC Premium) Plus is 44.99 a month, or 35.99 billed annually, for 2 domains, three months of report history and a monthly volume selector of 100,000, 500,000 or 1,000,000 messages. Premium is 89.99, or 71.99 annually, for 4 domains, a year of history and up to 5,000,000 messages, adding AI agents that read the reports, proactive DMARC alerts, EasySPF, email support and a dedicated CS manager on the yearly plan only. Both open with a free trial and no credit card. Users are now unlimited on every tier, where on 17 September Plus allowed one invited user. The former Enterprise tier is split into two quoted plans: Deliverability (up to unlimited domains, custom volume, up to three years of history, DNS Manager and Sender Insights, delivery analytics, reputation monitoring and inbox placement tests, a dedicated DMARC engineer as a paid add-on) and Enterprise: Email Trust (adding Threat Intelligence, an included DMARC engineer, SSO, API access and audit logs). The page no longer lists a Free plan. Subdomains are detected automatically and do not count toward the domain limit, unless you add one as a separate domain for Managed DMARC, EasySPF or Managed DKIM. Past the monthly quota, the page's own tooltip says additional reports are not processed until the next billing cycle. The volume selector carries its own prices (read 26 December 2026, in euros): Plus €74.99 a month or €59.99 annually at 500,000 messages; Premium €139.99 or €111.99 at 500,000. At 1,000,000 messages and above the page shows no price and asks you to contact sales. Annual billing is marked Save 20% plus bonus features, and MSPs get a separate tab. On the currency: the amounts on this page are in euros, as we read them on 1 January 2027; an earlier reading over a US connection showed the same numbers in dollars.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -3342,7 +3342,7 @@
    "entry_price": "$2.99",
    "entry_price_terms": "a month (48-month prepaid term, $143.52 upfront), renews at $10.99/mo",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99. Unlimited is $3.99 ($191.52, regular $911.52; unlimited websites, 50 GB NVMe, daily backups) renewing at $16.99. Pro, which we listed as Cloud Startup until November, is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99 (read 28 December 2026). The Business tier we listed in August is no longer on the page. VPS is a separate ladder on a 24-month term — KVM 1 at $6.49/mo (1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth) renewing at $11.99, then KVM 2 $8.99 renewing $14.99, KVM 4 $12.99 renewing $28.99 and KVM 8 $25.99 renewing $49.99. Every plan is paid upfront for the whole term, the monthly figure being the total divided by the months, and every plan is sold with a 30-day money-back guarantee whose conditions sit in the refund policy: the free domain is not refunded, and a VPS refund needs 180 days since your last one. Both the shared plans and the VPS plans include a free domain for one year; the shared plans' mailboxes are free for one year. On 29 November 2026, during the Black Friday sale, the same pages showed Premium at $1.99 a month ($95.52 for 48 months, list price $11.99), Unlimited at $2.79 ($133.92, list $18.99) and Cloud Startup unchanged at $7.99 ($383.52, list $27.99), all three still renewing at $10.99, $16.99 and $25.99. A countdown on the page showed about 14 hours left when we read it, so these are sale prices for a few more hours, not the new baseline. On VPS, KVM 1 stayed at $6.49 ($155.76 for 24 months) and KVM 4 and KVM 8 at $12.99 and $25.99, while KVM 2 read $8.79 ($210.96 for 24 months) where the October reading had $8.99; renewals $11.99, $14.99, $28.99 and $49.99 were unchanged.",
+   "price_note": "(re-verified 2026-10-09 and 2026-11-29, read on their own web-hosting and VPS pages) Shared and WordPress hosting runs three tiers on a 48-month term. Premium is $2.99/mo ($143.52 up front, regular price $575.52; 3 websites, 20 GB SSD, weekly backups) renewing at $10.99. Unlimited is $3.99 ($191.52, regular $911.52; unlimited websites, 50 GB NVMe, daily backups) renewing at $16.99. Pro, which we listed as Cloud Startup until November, is $7.99 ($383.52, regular $1,343.52; 100 GB NVMe) renewing at $25.99 (read 28 December 2026). The Business tier we listed in August is no longer on the page. VPS is a separate ladder on a 24-month term — KVM 1 at $6.49/mo (1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth) renewing at $11.99, then KVM 2 $8.79 renewing $14.99, KVM 4 $12.99 renewing $28.99 and KVM 8 $25.99 renewing $49.99. Every plan is paid upfront for the whole term, the monthly figure being the total divided by the months, and every plan is sold with a 30-day money-back guarantee whose conditions sit in the refund policy: the free domain is not refunded, and a VPS refund needs 180 days since your last one. Both the shared plans and the VPS plans include a free domain for one year; the shared plans' mailboxes are free for one year. On 29 November 2026, during the Black Friday sale, the same pages showed Premium at $1.99 a month ($95.52 for 48 months, list price $11.99), Unlimited at $2.79 ($133.92, list $18.99) and Cloud Startup unchanged at $7.99 ($383.52, list $27.99), all three still renewing at $10.99, $16.99 and $25.99. A countdown on the page showed about 14 hours left when we read it, so these are sale prices for a few more hours, not the new baseline. On VPS, KVM 1 stayed at $6.49 ($155.76 for 24 months) and KVM 4 and KVM 8 at $12.99 and $25.99, while KVM 2 read $8.79 ($210.96 for 24 months) where the October reading had $8.99; renewals $11.99, $14.99, $28.99 and $49.99 were unchanged.",
    "flags": [
     {
      "flag": "renewal_jump",
@@ -5568,7 +5568,7 @@
    "entry_price": "$5",
    "entry_price_terms": "per user a month ($48/yr), unlimited documents",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17, re-read 2026-09-27 and 2026-10-20, and read again on 2026-11-13 on QuickSigner's redesigned pricing page) Free, shown as 'Personal Plan (free)' inside the app: 5 documents a month, 3 signers and 1 document per request, PDF or Word up to 2 MB (read 24 December 2026), signature and text fields (the pricing page puts stamp fields on Business while llms.txt still lists them on the free plan, read 26 December 2026), certificate and diploma sealing, and uploads from Google Drive. Business is $5 per user a month ($48 a year, so $4 a month billed yearly) and is where documents become unlimited: 10 signers and 3 documents per request, PDF or Word up to 10 MB, 10 reusable templates, signing order, reminders, a saved signature, and search, filters, tags and reports. Professional is $15 per user a month ($144 a year): 50 signers and 10 documents per request, 15 MB, unlimited templates, OTP verification by SMS, editing a request after sending, bulk send, teams, priority support and the eSignature API (the pricing page names SMS only for the code while llms.txt also names WhatsApp, read 26 December 2026). Enterprise is priced on a custom quote for high API volume, custom approval flows and large teams. Annual billing saves 20%, and Business and Professional carry a 14-day free trial. The API has a free developer account with unlimited test requests; going live requires Professional, which includes the first 50 production sign requests free, then $0.30 per request, with a lower rate above 500 requests a month. llms.txt adds that completed test documents are watermarked. ISO/IEC 27001:2022-certified and AATL, legally binding under the ESIGN Act, UETA and eIDAS.",
+   "price_note": "(re-verified 2026-08-17, re-read 2026-09-27 and 2026-10-20, and read again on 2026-11-13 on QuickSigner's redesigned pricing page) Free, shown as 'Personal Plan (free)' inside the app: 5 documents a month, 3 signers and 1 document per request, PDF or Word up to 2 MB (read 24 December 2026), signature and text fields (the pricing page puts stamp fields on Business while llms.txt still lists them on the free plan, read 26 December 2026), certificate and diploma sealing, and uploads from Google Drive. Business is $5 per user a month ($48 a year, so $4 a month billed yearly) and is where documents become unlimited: 10 signers and 3 documents per request, PDF or Word up to 10 MB, 10 reusable templates, signing order, reminders, a saved signature, and search, filters, tags and reports. Professional is $15 per user a month ($144 a year): 50 signers and 10 documents per request, 15 MB, unlimited templates, OTP verification by SMS, editing a request after sending, bulk send, teams, priority support and the eSignature API (the pricing page names SMS only for the code while llms.txt also names WhatsApp, read 26 December 2026). Enterprise is priced on a custom quote for high API volume, custom approval flows and large teams. Annual billing saves 20%, and Business and Professional carry a 14-day free trial. The API has a free developer account with unlimited test requests; going live requires Professional, which includes the first 50 production sign requests free, then $0.30 per request, with a lower rate above 500 requests a month. llms.txt adds that completed test documents are watermarked. ISO/IEC 27001:2022-certified and AATL, legally binding under the ESIGN Act, UETA and eIDAS. Re-read 1 January 2027 on the pricing page: Free, Business $5 ($48 a year), Professional $15 ($144 a year) and the API at $0.30 after the first 50 production requests are unchanged. llms.txt (last updated 24 November 2026) gives different free limits, PDF only and 5 MB, where the pricing page says PDF or Word up to 2 MB.",
    "flags": [
     {
      "flag": "per_seat",
@@ -5576,7 +5576,7 @@
      "evidence_excerpt": "Business is $5 per user a month ($48 a year, so $4 a month billed yearly) and is where documents become unlimited: 10 signers and 3 documents per request, PDF or Word up to 10 MB, 10 reusable templat…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-13"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "annual_lock",
@@ -5584,7 +5584,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-13"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "free_tier",
@@ -5592,11 +5592,11 @@
      "evidence_excerpt": "(re-verified 2026-08-17, re-read 2026-09-27 and 2026-10-20, and read again on 2026-11-13 on QuickSigner's redesigned pricing page) Free, shown as 'Personal Plan (free)' inside the app: 5 documents a …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-13"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-13",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-08-17"
   },
   {
@@ -6763,7 +6763,7 @@
    "entry_price": "€20",
    "entry_price_terms": "Pro · per month, Pro billed yearly, as the pricing page and the in-app upgrade screen…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-21 on tally.so/pricing and in the Tally app) The free plan lists unlimited forms and submissions as long as you stay within the fair usage guidelines. Pro is EUR 20 a month billed yearly (EUR 250 a year) or EUR 25 a month billed monthly. Business is EUR 65 a month billed yearly (EUR 790 a year) or EUR 79 a month billed monthly. Tally rounds the yearly rate down: EUR 250 a year is EUR 20.83 a month, and EUR 790 is EUR 65.83. We paid nothing and stopped at the plan screen.",
+   "price_note": "(read 2026-11-21 on tally.so/pricing and in the Tally app) The free plan lists unlimited forms and submissions as long as you stay within the fair usage guidelines. Pro is EUR 20 a month billed yearly (EUR 250 a year) or EUR 25 a month billed monthly. Business is EUR 65 a month billed yearly (EUR 790 a year) or EUR 79 a month billed monthly. Tally shows the yearly rates as whole euros a month. We paid nothing and stopped at the plan screen.",
    "flags": [
     {
      "flag": "free_tier",
