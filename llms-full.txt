@@ -28,7 +28,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/acronis-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Acronis: For 1 computer it is €124.99 a year with 1 TB of cloud storage and goes up to €559.99 a year with 10 TB. Essentials has no cloud storage at all.
-- Price: (read 2026-11-02 on the True Image purchasing page, shown in euros to a visitor in Europe; we did not see a US-dollar price list) This review covers Acronis True Image, the home and home-office backup product. Acronis' business and MSP products (Cyber Protect) are priced separately and are not covered here.
+- Price: (read 2027-01-01 on the True Image purchasing page, shown in euros to a visitor in Europe; we did not see a US-dollar price list) This review covers Acronis True Image, the home and home-office backup product. Acronis' business and MSP products (Cyber Protect) are priced separately and are not covered here.
 
 ## ADP
 - Review: https://officesoftwaremarketplace.com/adp-review.html
@@ -663,7 +663,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## HostPapa
 - Review: https://officesoftwaremarketplace.com/hostpapa-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: HostPapa: Growth renews at $17.99, $15.99, $14.99 or $13.99. The $2.95 is a first-term price on a 3-year term for new customers only.
+- Verdict: HostPapa: $2.95, $5.95, $6.95 and $9.95 a month on the 3-year first term. Automated backups and the domain are free for the first year only.
 - Price: (plan prices re-read 1 January 2027 on hostpapa.com/web-hosting-plan: $2.95, $5.95, $6.95 and $9.95 a month on the 3-year first term. The lower Black Friday prices ended on 7 December 2026.
 
 ## Housecall Pro
@@ -946,7 +946,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/parallels-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Parallels: €54.99, €65.99 and €97.49 a year. Your Windows licence is a separate cost and is not included in any edition.
-- Price: (read 2026-11-08 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Three editions are sold as yearly subscriptions.
+- Price: (read 2027-01-01 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Three editions are sold as yearly subscriptions.
 
 ## Parim
 - Review: https://officesoftwaremarketplace.com/parim-review.html
