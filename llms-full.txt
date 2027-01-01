@@ -82,7 +82,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/aspire-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Aspire, Four plans, in Singapore dollars and excluding GST: Starter S$0 a month, Scale S$25 a month, Max S$75 a month and Enterprise custom.
-- Price: (price read 23 December 2026 on aspireapp.com/en-sg/pricing) Four plans, in Singapore dollars and excluding GST: Starter S$0 a month, Scale S$25 a month, Max S$75 a month and Enterprise custom. The launch offer gives 2 months free on Scale to eligible customers and Max at S$49 a month for 3 months if you apply by 31 December 2026.
+- Price: (price read 23 December 2026 on aspireapp.com/en-sg/pricing) Four plans, in Singapore dollars and excluding GST: Starter S$0 a month, Scale S$25 a month, Max S$75 a month and Enterprise custom. A launch offer (2 months free on Scale for eligible customers, Max at S$49 a month for 3 months) had to be applied for by 31 December 2026.
 
 ## Assembly
 - Review: https://officesoftwaremarketplace.com/assembly-review.html
@@ -237,8 +237,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## ChemiCloud
 - Review: https://officesoftwaremarketplace.com/chemicloud-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: ChemiCloud: Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026. The headline price covers the first term.
-- Price: Shared hosting starts at $1.95/mo on the 36-month Year-End Sale, verified 9 December 2026. Starter, Pro and Turbo cost $1.95, $2.95 and $3.95 a month for the first 36 months, or $3.49, $4.49 and $5.49 on 12-month plans.
+- Verdict: ChemiCloud: Shared hosting starts at $1.95/mo on the 36-month plan, verified 1 January 2027. The headline price covers the first term.
+- Price: Shared hosting starts at $1.95/mo on the 36-month plan, verified 1 January 2027. Starter, Pro and Turbo cost $1.95, $2.95 and $3.95 a month for the first 36 months, or $3.49, $4.49 and $5.49 on 12-month plans.
 
 ## ChristianSteven
 - Review: https://officesoftwaremarketplace.com/christiansteven-review.html
@@ -658,7 +658,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/hostpapa-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: HostPapa: Growth renews at $17.99, $15.99, $14.99 or $13.99. The $2.95 is a first-term price on a 3-year term for new customers only.
-- Price: (re-read 2026-11-22 in a headless browser: the renewal rates below are unchanged. Until 7 December 2026 the plans page runs a Black Friday offer on the 3-year first term for new customers: Essentials $1.25 a month, Growth $3.25, Premium $3.25 and Elite $5.25, each renewing at the regular rate.
+- Price: (plan prices re-read 1 January 2027 on hostpapa.com/web-hosting-plan: $2.95, $5.95, $6.95 and $9.95 a month on the 3-year first term. The lower Black Friday prices ended on 7 December 2026.
 
 ## Housecall Pro
 - Review: https://officesoftwaremarketplace.com/housecall-pro-review.html
@@ -1012,7 +1012,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/plesk-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Plesk: $69.99/month, or $64.16 on the yearly term. The domain caps are the real tier-driver: growing past 10 or 30 domains bumps you up a license.
-- Price: (read 2026-08-30 on plesk.com/pricing from a US exit; re-verified 2026-09-20 and, for the euro figures, 2026-11-11 from the Netherlands against the page's own PleskPricing rate card, which carries every currency; the US-dollar table re-read unchanged on 2026-12-27) Per-server licences, priced per edition by domain count. On a VPS: Web Admin $16.99/month (10 domains), Web Pro $29.99 (30 domains), Web Host $62.99…
+- Price: (read 2027-01-01 on plesk.com/pricing; dollar figures from the rate card inside the page) Per-server licences, priced per edition by domain count: Web Admin $18.99/month (10 domains), Web Pro $33.99 (30 domains), Web Host $73.99 (unlimited domains). A 12-month term takes 8% off, to $17.41, $31.16 and $67.82 a month, paid annually.
 
 ## Prezi
 - Review: https://officesoftwaremarketplace.com/prezi-review.html
