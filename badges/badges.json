@@ -1393,6 +1393,22 @@
   "snippet": "<a href=\"https://officesoftwaremarketplace.com/signable-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/signable.svg\" width=\"340\" height=\"132\" alt=\"Signable sign-up attempt by Office Software Marketplace, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 7; 2 confirmed · 1 not comparable · 4 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "signeasy",
+  "name": "Signeasy",
+  "review_url": "https://officesoftwaremarketplace.com/signeasy-review.html",
+  "badge_svg": "https://officesoftwaremarketplace.com/badges/signeasy.svg",
+  "badge_page": "https://officesoftwaremarketplace.com/badges/#signeasy",
+  "tested_on": "2026-10-24",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 not testable",
+   "Data export: file opened, re-import not tested"
+  ],
+  "alt": "Signeasy hands-on test by Office Software Marketplace, 24 Oct 2026: Vendor claims checked 1; 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://officesoftwaremarketplace.com/signeasy-review.html\"><img src=\"https://officesoftwaremarketplace.com/badges/signeasy.svg\" width=\"340\" height=\"115\" alt=\"Signeasy hands-on test by Office Software Marketplace, 24 Oct 2026: Vendor claims checked 1; 1 not testable; Data export: file opened, re-import not tested\"></a>"
+ },
+ {
   "slug": "signnow",
   "name": "SignNow",
   "review_url": "https://officesoftwaremarketplace.com/signnow-review.html",
