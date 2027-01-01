@@ -1,6 +1,6 @@
 # Office Software Marketplace
 
-> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 262 full reviews live here as the canonical version, 99 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2027-01-01.
+> Independent reviews of office, finance, HR and IT software for small and mid-sized teams. 263 full reviews live here as the canonical version, 99 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2027-01-01.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -123,7 +123,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [FreshBooks](https://officesoftwaremarketplace.com/freshbooks-review.html): tested 2026-09-07
 - [Glide](https://officesoftwaremarketplace.com/glide-review.html): tested 2026-09-07
 
-## Reviews (262) — canonical versions
+## Reviews (263) — canonical versions
 - [1Password Review (2026): No Free Tier, From $3.99/mo Yearly](https://officesoftwaremarketplace.com/1password-review.html): 1Password: Business about $8.99/user/mo (billed annually, $10.99 month-to-month), plus custom Enterprise. For a business, that's usually worth it.
 - [accessiBe Review (2026): Widget and Scanner Tested](https://officesoftwaremarketplace.com/accessibe-review.html): accessiBe: $490 is the first figure a visitor sees. The thing you most need to know about this product is not on its pricing page, it is on the FTC’s.
 - [AccuWeb Hosting Review (2026): Cheap VPS That Renews at 2-4x](https://officesoftwaremarketplace.com/accuweb-hosting-review.html): AccuWeb Hosting: On a 24-month term, VPS starts at $4.95 a month ($118.80 upfront) and renews at $9.99 a month. Power rises from $9.95 to $39.99.
@@ -218,6 +218,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Gamma Review (Tested 2026): 400 Credits Free, Then Metered](https://officesoftwaremarketplace.com/gamma-review.html) (tested hands-on): Gamma: Plus is €10 / €8 with 1,500 monthly credits and Gamma branding removed. The credit model means heavy generation eats your monthly allowance.
 - [GCheck Review (2026): Per-Check Pricing, Sales-Led Sign-Up](https://officesoftwaremarketplace.com/gcheck-review.html): GCheck: Drug tests cost $37.95 for a 5-panel lab or DOT test and $42.95 for a 10-panel lab test. The pricing page reads like self-serve and is not.
 - [Getscreen Review (Tested Nov 2026): Free Tier, Then $4.17/mo](https://officesoftwaremarketplace.com/getscreen-review.html) (tested hands-on): Getscreen: Free plan (2 devices); paid tiers add one-time quick connections (Advanced) and white-label, roles and mass-device management (Enterprise).
+- [GhostShield VPN Review: $6.99 a Month, Card Needed for Trial](https://officesoftwaremarketplace.com/ghostshield-vpn-review.html): GhostShield VPN: $59.88 billed once a year, about $4.99 a month. We did not test GhostShield, so we cannot say how fast or stable it is.
 - [Glide Review (Tested 2026): Two Products, Two Pricing Pages](https://officesoftwaremarketplace.com/glide-review.html) (tested hands-on): Glide: On the business tab, Business starts at $199 per month billed yearly or $249 monthly, with unlimited apps. Glide meters updates, not just seats
 - [Goflow Review (Tested 2026): From $499/mo, Free Plan Closed to New Signups](https://officesoftwaremarketplace.com/goflow-review.html) (tested hands-on): Goflow Core is free forever at $0/mo with no credit card. Core is free forever but no longer the whole platform.
 - [Gravity Forms Review (2026): Elite Wins From Five Sites](https://officesoftwaremarketplace.com/gravity-forms-review.html): Gravity Forms, Annual WordPress licences, unchanged since 1 Sep 2026: Basic $59/yr (1 site, standard support), Pro $159/yr (3 sites, standard support)
@@ -291,7 +292,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Petty Cash Manager Review (2026): From $3.50/mo Billed Yearly](https://officesoftwaremarketplace.com/petty-cash-manager-review.html) (tested hands-on): Petty Cash Manager: 3 months is $16.99 ($5.66 a month) on 3 devices. Without the Cloud sync add-on, your records live in the browser on each device.
 - [Planday Review (2026): Priced Per Seat, Checked Nov 2026](https://officesoftwaremarketplace.com/planday-review.html): Planday: Three tiers, all priced on the euro page (read 25 December 2026). The €25 monthly platform fee on Plus is the line most comparisons miss.
 - [Plansom Review (2026): Free Without AI, Starter at €10 a User](https://officesoftwaremarketplace.com/plansom-review.html): Plansom, Free Plan: €0, 'Full access, free forever. The price list changed completely between 30 November and 24 December 2026.
-- [Plesk Review (2026): From $16.99/mo, Checked Nov 2026](https://officesoftwaremarketplace.com/plesk-review.html): Plesk: $69.99/month, or $64.16 on the yearly term. The domain caps are the real tier-driver: growing past 10 or 30 domains bumps you up a license.
+- [Plesk Review (2026): From $18.99/mo, Checked Jan 2027](https://officesoftwaremarketplace.com/plesk-review.html): Plesk: Web Admin $18.99/month (10 domains), Web Pro $33.99 (30 domains), Web Host $73.99 (unlimited domains). The domain caps are the real tier-driver
 - [Prezi Review (2026): PDF Export Starts at Plus, Not Standard](https://officesoftwaremarketplace.com/prezi-review.html) (tested hands-on): Prezi has a free plan called Basic. The pricing table puts PDF export and portable presentations at Plus, not Standard.
 - [Process Street Review (Tested): No Public Price, Quote Only](https://officesoftwaremarketplace.com/process-street-review.html) (tested hands-on): Process Street publishes no prices. Built for operations-driven teams that run recurring, checklist-based processes and want them tracked and auditabl
 - [Proton Review (2026): Personal From $3.99, Business Priced Per User](https://officesoftwaremarketplace.com/proton-review.html): Proton: Free is $0.00 a month for 500 MB of mail storage, up to 1 GB after a setup checklist (read 31 December 2026), and one address.
