@@ -964,7 +964,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://officesoftwaremarketplace.com/payoneer-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Payoneer: Free to open; the cost is in the fees. The conversion and cross-currency withdrawal markups are where it quietly costs you.
-- Price: (re-verified 2026-10-02 on payoneer.com/pricing/, where the older payoneer.com/about/pricing/ address now redirects; the page itself carries "Last updated on 1 January 2026") Free to open; the cost is in the fees. Receiving into a receiving account in your local currency is free, in a currency that is not your local currency 1% (minimum $1).
+- Price: (re-verified 2026-10-02 on payoneer.com/pricing/, where the older payoneer.com/about/pricing/ address now redirects; the page itself carries "Last updated on 1 January 2026") Free to open, though a registration fee may apply in some countries and some account types need an annual plan (checked 2 January 2027); the cost is in the fees. Receiving into a receiving account in your local currency is free, in a…
 
 ## PayRewards
 - Review: https://officesoftwaremarketplace.com/payrewards-review.html
