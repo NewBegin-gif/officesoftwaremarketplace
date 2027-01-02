@@ -945,7 +945,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Parallels
 - Review: https://officesoftwaremarketplace.com/parallels-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Parallels: €54.99, €65.99 and €97.49 a year. Your Windows licence is a separate cost and is not included in any edition.
+- Verdict: Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Your Windows licence is a separate cost and is not included in any edition.
 - Price: (read 2027-01-01 in a live browser on parallels.com/products/desktop/buy, euros from a Netherlands connection) Parallels Desktop runs Windows, Linux or macOS in a virtual machine on a Mac. Three editions are sold as yearly subscriptions.
 
 ## Parim
@@ -1443,7 +1443,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## VEA
 - Review: https://officesoftwaremarketplace.com/vea-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: VEA: Business Class $30 / $25, First Class $50 / $40, Private Jet $150 / $120 and Owners Club $597 / $497. If yes, it earns the next month.
+- Verdict: VEA: On 1 January 2027 vea.ai/pricing redirected to the homepage. The pitch is unusually bold: an AI that learns your business the way a great employee would.
 - Price: (re-verified 2027-01-01 on vea.ai) On 1 January 2027 vea.ai/pricing redirected to the homepage, which showed no plan prices and no trial. The last prices we read on the pricing page were per user per month, monthly against annual: Business Class $30 / $25, First Class $50 / $40, Private Jet $150 / $120 and Owners Club $597 / $497 (amounts unchanged on 15 November 2026).
 
 ## Velora
