@@ -1,6 +1,6 @@
 # Office Software Marketplace — Full Review Catalog
 
-> All 263 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2027-01-01.
+> All 263 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2027-01-02.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -1443,7 +1443,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## VEA
 - Review: https://officesoftwaremarketplace.com/vea-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: VEA: On 1 January 2027 vea.ai/pricing redirected to the homepage. The pitch is unusually bold: an AI that learns your business the way a great employee would.
+- Verdict: VEA: Business Class $30 / $25, First Class $50 / $40, Private Jet $150 / $120 and Owners Club $597 / $497. If yes, it earns the next month.
 - Price: (re-verified 2027-01-01 on vea.ai) On 1 January 2027 vea.ai/pricing redirected to the homepage, which showed no plan prices and no trial. The last prices we read on the pricing page were per user per month, monthly against annual: Business Class $30 / $25, First Class $50 / $40, Private Jet $150 / $120 and Owners Club $597 / $497 (amounts unchanged on 15 November 2026).
 
 ## Velora
